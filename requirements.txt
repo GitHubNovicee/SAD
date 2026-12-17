@@ -1,0 +1,19 @@
+# Core app
+pandas
+numpy
+matplotlib
+openpyxl
+
+# Optional analytical tabs
+statsmodels
+mlxtend
+
+# Optional rich document & chart exports
+reportlab
+python-docx
+python-pptx
+pillow
+
+# Optional interactive maps & geocoding (Lab 4.3)
+plotly
+geopy

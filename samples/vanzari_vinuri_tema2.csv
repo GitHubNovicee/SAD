@@ -1,0 +1,447 @@
+Order_ID,Date,Product_Name,Category,Customer_Segment,Region,Price,Quantity,Sales
+CMD-1001,2024-01-15,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Transilvania,35.29,6,211.74
+CMD-1001,2024-01-15,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Transilvania,37.35,7,261.45
+CMD-1002,2024-01-24,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Transilvania,34.83,7,243.81
+CMD-1002,2024-01-24,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Transilvania,36.62,7,256.34
+CMD-1003,2024-01-12,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Moldova,34.97,7,244.79
+CMD-1003,2024-01-12,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Moldova,35.51,6,213.06
+CMD-1004,2024-01-19,Bordeaux-line Personality,Rosu Sec,Barbati 25-54 ani,Muntenia,35.5,6,213.0
+CMD-1004,2024-01-19,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Muntenia,36.82,7,257.74
+CMD-1005,2024-01-08,Murfatlar Cabernet Sauvignon,Rosu Sec,Femei 25-54 ani,Moldova,37.52,7,262.64
+CMD-1006,2024-01-15,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,35.96,6,215.76
+CMD-1006,2024-01-15,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,37.24,6,223.44
+CMD-1006,2024-01-15,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Moldova,35.65,7,249.55
+CMD-1007,2024-01-09,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,35.98,6,215.88
+CMD-1007,2024-01-09,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,34.87,6,209.22
+CMD-1007,2024-01-09,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Moldova,36.9,7,258.3
+CMD-1008,2024-01-27,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Moldova,37.34,7,261.38
+CMD-1008,2024-01-27,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Moldova,35.79,6,214.74
+CMD-1009,2024-01-23,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Transilvania,35.63,7,249.41
+CMD-1009,2024-01-23,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Transilvania,35.94,7,251.58
+CMD-1010,2024-02-05,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Muntenia,42.85,5,214.25
+CMD-1010,2024-02-05,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Muntenia,41.15,4,164.6
+CMD-1011,2024-02-07,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Muntenia,41.54,5,207.7
+CMD-1011,2024-02-07,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Muntenia,42.91,4,171.64
+CMD-1012,2024-02-13,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Moldova,44.24,5,221.2
+CMD-1012,2024-02-13,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Moldova,43.23,5,216.15
+CMD-1013,2024-02-12,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Moldova,41.09,5,205.45
+CMD-1013,2024-02-12,Pinot Gris-ly Bear,Alb Demisec,Peste 55 ani,Moldova,42.49,4,169.96
+CMD-1014,2024-02-19,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,42.97,5,214.85
+CMD-1014,2024-02-19,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,41.28,5,206.4
+CMD-1014,2024-02-19,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Moldova,41.91,5,209.55
+CMD-1015,2024-02-03,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Moldova,43.15,5,215.75
+CMD-1015,2024-02-03,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Moldova,41.24,5,206.2
+CMD-1016,2024-03-19,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Transilvania,43.77,5,218.85
+CMD-1016,2024-03-19,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Transilvania,42.12,5,210.6
+CMD-1017,2024-03-17,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Transilvania,44.05,5,220.25
+CMD-1017,2024-03-17,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Transilvania,42.16,5,210.8
+CMD-1018,2024-03-27,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Moldova,41.9,5,209.5
+CMD-1018,2024-03-27,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Moldova,42.63,5,213.15
+CMD-1019,2024-03-20,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Dobrogea,44.76,5,223.8
+CMD-1019,2024-03-20,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Dobrogea,44.41,4,177.64
+CMD-1020,2024-03-10,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Moldova,43.78,5,218.9
+CMD-1020,2024-03-10,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Moldova,42.68,4,170.72
+CMD-1021,2024-03-12,Tears of My Ex Reserve,Rose Demisec,Tineri 18-24 ani,Muntenia,43.87,5,219.35
+CMD-1022,2024-03-25,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Transilvania,44.25,5,221.25
+CMD-1022,2024-03-25,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Transilvania,42.62,5,213.1
+CMD-1022,2024-03-25,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Transilvania,42.67,5,213.35
+CMD-1023,2024-03-20,Sarica Niculitel Caii de la Letea,Rose Sec,Tineri 18-24 ani,Muntenia,42.92,5,214.6
+CMD-1023,2024-03-20,Tears of My Ex Reserve,Rose Demisec,Tineri 18-24 ani,Muntenia,43.62,5,218.1
+CMD-1024,2024-03-22,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Moldova,43.84,5,219.2
+CMD-1025,2024-04-12,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Dobrogea,30.97,8,247.76
+CMD-1025,2024-04-12,Cabernet Frank-enstein,Rosu Sec,Barbati 25-54 ani,Dobrogea,31.72,8,253.76
+CMD-1026,2024-04-10,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Dobrogea,30.73,8,245.84
+CMD-1026,2024-04-10,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Dobrogea,33.0,7,231.0
+CMD-1027,2024-04-27,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Moldova,30.83,9,277.47
+CMD-1027,2024-04-27,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Moldova,31.89,8,255.12
+CMD-1028,2024-04-26,Bucium Feteasca Neagra,Rosu Sec,Tineri 18-24 ani,Transilvania,31.96,8,255.68
+CMD-1028,2024-04-26,Tears of My Ex Reserve,Rose Demisec,Tineri 18-24 ani,Transilvania,32.19,8,257.52
+CMD-1029,2024-04-26,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Muntenia,30.56,7,213.92
+CMD-1029,2024-04-26,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Muntenia,32.58,8,260.64
+CMD-1030,2024-04-05,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Muntenia,32.07,7,224.49
+CMD-1030,2024-04-05,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Muntenia,30.62,8,244.96
+CMD-1031,2024-04-15,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Transilvania,32.3,7,226.1
+CMD-1031,2024-04-15,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Transilvania,31.5,8,252.0
+CMD-1031,2024-04-15,Crama Ceptura Cervus Magnus,Rosu Sec,Peste 55 ani,Transilvania,32.38,8,259.04
+CMD-1032,2024-04-26,Chardonnay-vous Tonight,Alb Sec,Tineri 18-24 ani,Dobrogea,31.89,8,255.12
+CMD-1032,2024-04-26,Cotnari Grasa de Cotnari,Alb Dulce,Tineri 18-24 ani,Dobrogea,31.55,8,252.4
+CMD-1033,2024-04-16,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,30.73,8,245.84
+CMD-1033,2024-04-16,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,32.97,7,230.79
+CMD-1034,2024-04-16,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Moldova,30.93,8,247.44
+CMD-1034,2024-04-16,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Moldova,31.5,8,252.0
+CMD-1035,2024-05-02,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,39.97,6,239.82
+CMD-1035,2024-05-02,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,40.22,6,241.32
+CMD-1036,2024-05-02,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Moldova,40.09,5,200.45
+CMD-1036,2024-05-02,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Moldova,40.3,5,201.5
+CMD-1037,2024-05-19,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Transilvania,40.33,5,201.65
+CMD-1037,2024-05-19,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Transilvania,39.13,5,195.65
+CMD-1038,2024-05-14,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,39.27,6,235.62
+CMD-1038,2024-05-14,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,38.33,6,229.98
+CMD-1039,2024-05-09,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Muntenia,41.24,5,206.2
+CMD-1039,2024-05-09,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Muntenia,39.59,6,237.54
+CMD-1040,2024-05-04,Sarica Niculitel Caii de la Letea,Rose Sec,Tineri 18-24 ani,Moldova,41.41,5,207.05
+CMD-1040,2024-05-04,Tears of My Ex Reserve,Rose Demisec,Tineri 18-24 ani,Moldova,39.44,6,236.64
+CMD-1041,2024-05-24,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Dobrogea,40.42,6,242.52
+CMD-1041,2024-05-24,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Dobrogea,39.01,5,195.05
+CMD-1042,2024-05-17,Purcari Rara Neagra,Rosu Demisec,Tineri 18-24 ani,Muntenia,39.68,5,198.4
+CMD-1043,2024-05-25,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Muntenia,38.62,6,231.72
+CMD-1043,2024-05-25,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Muntenia,41.36,6,248.16
+CMD-1044,2024-05-26,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Muntenia,38.72,6,232.32
+CMD-1045,2024-06-08,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Muntenia,35.58,8,284.64
+CMD-1045,2024-06-08,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Muntenia,35.05,7,245.35
+CMD-1046,2024-06-19,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Transilvania,35.47,6,212.82
+CMD-1046,2024-06-19,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Transilvania,34.33,6,205.98
+CMD-1047,2024-06-26,Sarica Niculitel Caii de la Letea,Rose Sec,Tineri 18-24 ani,Transilvania,35.02,8,280.16
+CMD-1047,2024-06-26,Tears of My Ex Reserve,Rose Demisec,Tineri 18-24 ani,Transilvania,33.63,7,235.41
+CMD-1048,2024-06-17,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Moldova,35.18,8,281.44
+CMD-1048,2024-06-17,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Moldova,34.5,7,241.5
+CMD-1049,2024-06-16,Bordeaux-line Personality,Rosu Sec,Tineri 18-24 ani,Muntenia,35.0,8,280.0
+CMD-1050,2024-06-10,Recas Sole Chardonnay,Alb Sec,Tineri 18-24 ani,Dobrogea,35.69,8,285.52
+CMD-1050,2024-06-10,Cotnari Grasa de Cotnari,Alb Dulce,Tineri 18-24 ani,Dobrogea,34.45,7,241.15
+CMD-1051,2024-06-20,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Muntenia,35.56,7,248.92
+CMD-1051,2024-06-20,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Muntenia,34.57,8,276.56
+CMD-1051,2024-06-20,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Muntenia,33.2,8,265.6
+CMD-1052,2024-06-27,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Moldova,35.69,6,214.14
+CMD-1052,2024-06-27,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Moldova,34.61,7,242.27
+CMD-1053,2024-06-22,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Transilvania,33.08,6,198.48
+CMD-1053,2024-06-22,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Transilvania,33.01,6,198.06
+CMD-1054,2024-07-05,Bucium Feteasca Neagra,Rosu Sec,Tineri 18-24 ani,Dobrogea,39.74,6,238.44
+CMD-1054,2024-07-05,Jidvei Dry Muscat,Alb Sec,Tineri 18-24 ani,Dobrogea,41.01,5,205.05
+CMD-1055,2024-07-08,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Moldova,41.7,5,208.5
+CMD-1055,2024-07-08,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Moldova,41.65,6,249.9
+CMD-1056,2024-07-27,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Muntenia,41.01,6,246.06
+CMD-1056,2024-07-27,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Muntenia,39.69,5,198.45
+CMD-1056,2024-07-27,Crama Ceptura Cervus Magnus,Rosu Sec,Peste 55 ani,Muntenia,39.05,5,195.25
+CMD-1057,2024-07-02,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Muntenia,41.36,5,206.8
+CMD-1057,2024-07-02,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Muntenia,40.46,6,242.76
+CMD-1058,2024-07-23,Sarica Niculitel Caii de la Letea,Rose Sec,Tineri 18-24 ani,Muntenia,40.49,6,242.94
+CMD-1058,2024-07-23,Tears of My Ex Reserve,Rose Demisec,Tineri 18-24 ani,Muntenia,41.5,5,207.5
+CMD-1059,2024-07-05,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Dobrogea,41.06,5,205.3
+CMD-1059,2024-07-05,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Dobrogea,39.24,5,196.2
+CMD-1060,2024-08-11,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Moldova,32.51,9,292.59
+CMD-1060,2024-08-11,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Moldova,32.84,8,262.72
+CMD-1061,2024-08-18,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Muntenia,32.51,7,227.57
+CMD-1061,2024-08-18,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Muntenia,33.04,8,264.32
+CMD-1062,2024-08-12,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Moldova,33.41,7,233.87
+CMD-1062,2024-08-12,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Moldova,33.7,8,269.6
+CMD-1063,2024-08-15,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Muntenia,33.88,7,237.16
+CMD-1063,2024-08-15,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Muntenia,33.17,9,298.53
+CMD-1064,2024-08-15,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Muntenia,32.57,8,260.56
+CMD-1064,2024-08-15,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Muntenia,33.56,7,234.92
+CMD-1065,2024-08-24,Sarica Niculitel Caii de la Letea,Rose Sec,Tineri 18-24 ani,Moldova,33.57,7,234.99
+CMD-1065,2024-08-24,Tears of My Ex Reserve,Rose Demisec,Tineri 18-24 ani,Moldova,33.88,7,237.16
+CMD-1066,2024-09-25,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Transilvania,35.39,6,212.34
+CMD-1066,2024-09-25,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Transilvania,35.81,6,214.86
+CMD-1067,2024-09-25,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Transilvania,35.38,6,212.28
+CMD-1067,2024-09-25,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Transilvania,36.85,7,257.95
+CMD-1068,2024-09-17,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Muntenia,37.76,7,264.32
+CMD-1068,2024-09-17,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Muntenia,35.84,6,215.04
+CMD-1069,2024-09-06,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Muntenia,35.85,6,215.1
+CMD-1069,2024-09-06,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Muntenia,35.68,6,214.08
+CMD-1069,2024-09-06,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Muntenia,35.64,7,249.48
+CMD-1070,2024-09-23,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Moldova,37.75,7,264.25
+CMD-1070,2024-09-23,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Moldova,37.82,5,189.1
+CMD-1071,2024-09-22,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Moldova,36.76,7,257.32
+CMD-1071,2024-09-22,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Moldova,35.95,7,251.65
+CMD-1072,2024-09-06,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Dobrogea,37.28,6,223.68
+CMD-1072,2024-09-06,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Dobrogea,37.2,7,260.4
+CMD-1073,2024-09-06,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Muntenia,35.28,6,211.68
+CMD-1073,2024-09-06,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Muntenia,35.52,6,213.12
+CMD-1074,2024-09-12,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Moldova,35.54,5,177.7
+CMD-1074,2024-09-12,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Moldova,35.47,6,212.82
+CMD-1075,2024-10-03,Cabernet Frank-enstein,Rosu Sec,Tineri 18-24 ani,Moldova,40.34,6,242.04
+CMD-1075,2024-10-03,Recas Sole Chardonnay,Alb Sec,Tineri 18-24 ani,Moldova,40.24,6,241.44
+CMD-1076,2024-10-03,Sarica Niculitel Caii de la Letea,Rose Sec,Tineri 18-24 ani,Moldova,39.52,5,197.6
+CMD-1076,2024-10-03,Tears of My Ex Reserve,Rose Demisec,Tineri 18-24 ani,Moldova,40.64,5,203.2
+CMD-1077,2024-10-08,Sarica Niculitel Caii de la Letea,Rose Sec,Tineri 18-24 ani,Muntenia,39.84,6,239.04
+CMD-1077,2024-10-08,Tears of My Ex Reserve,Rose Demisec,Tineri 18-24 ani,Muntenia,39.26,6,235.56
+CMD-1078,2024-10-17,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Dobrogea,40.73,6,244.38
+CMD-1078,2024-10-17,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Dobrogea,38.24,6,229.44
+CMD-1079,2024-10-07,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Transilvania,40.65,6,243.9
+CMD-1079,2024-10-07,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Transilvania,40.21,6,241.26
+CMD-1080,2024-10-06,Sarica Niculitel Caii de la Letea,Rose Sec,Tineri 18-24 ani,Transilvania,38.33,5,191.65
+CMD-1080,2024-10-06,Tears of My Ex Reserve,Rose Demisec,Tineri 18-24 ani,Transilvania,40.13,6,240.78
+CMD-1081,2024-10-10,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Moldova,39.76,6,238.56
+CMD-1082,2024-10-26,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Moldova,40.74,6,244.44
+CMD-1082,2024-10-26,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Moldova,39.14,6,234.84
+CMD-1083,2024-10-14,Beciul Domnesc Merlot,Rosu Demisec,Barbati 25-54 ani,Muntenia,39.21,6,235.26
+CMD-1084,2024-10-08,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Transilvania,38.05,5,190.25
+CMD-1085,2024-11-21,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Muntenia,43.57,6,261.42
+CMD-1085,2024-11-21,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Muntenia,42.08,7,294.56
+CMD-1086,2024-11-11,Chardonnay-vous Tonight,Alb Sec,Barbati 25-54 ani,Moldova,41.06,7,287.42
+CMD-1087,2024-11-17,Bucium Feteasca Neagra,Rosu Sec,Femei 25-54 ani,Muntenia,43.28,6,259.68
+CMD-1087,2024-11-17,Zghihara de Husi,Alb Sec,Femei 25-54 ani,Muntenia,41.45,7,290.15
+CMD-1088,2024-11-18,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Muntenia,42.34,6,254.04
+CMD-1088,2024-11-18,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Muntenia,41.07,7,287.49
+CMD-1089,2024-11-07,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Transilvania,43.16,7,302.12
+CMD-1089,2024-11-07,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Transilvania,43.29,7,303.03
+CMD-1090,2024-11-08,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Moldova,40.52,6,243.12
+CMD-1090,2024-11-08,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Moldova,43.15,6,258.9
+CMD-1090,2024-11-08,Crama Ceptura Cervus Magnus,Rosu Sec,Peste 55 ani,Moldova,42.66,6,255.96
+CMD-1091,2024-11-02,Zghihara de Husi,Alb Sec,Barbati 25-54 ani,Transilvania,40.55,6,243.3
+CMD-1091,2024-11-02,Chardonnay-vous Tonight,Alb Sec,Barbati 25-54 ani,Transilvania,42.42,6,254.52
+CMD-1092,2024-11-02,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Dobrogea,43.24,6,259.44
+CMD-1092,2024-11-02,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Dobrogea,40.57,7,283.99
+CMD-1093,2024-11-05,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Muntenia,41.45,7,290.15
+CMD-1093,2024-11-05,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Muntenia,43.03,6,258.18
+CMD-1094,2024-11-10,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Muntenia,41.04,6,246.24
+CMD-1094,2024-11-10,Sarica Niculitel Caii de la Letea,Rose Sec,Barbati 25-54 ani,Muntenia,40.52,7,283.64
+CMD-1095,2024-11-21,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Transilvania,41.82,6,250.92
+CMD-1095,2024-11-21,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Transilvania,42.89,6,257.34
+CMD-1096,2024-11-22,Cabernet Frank-enstein,Rosu Sec,Femei 25-54 ani,Moldova,42.95,6,257.7
+CMD-1096,2024-11-22,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Moldova,42.49,6,254.94
+CMD-1097,2024-11-21,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Transilvania,42.89,6,257.34
+CMD-1097,2024-11-21,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Transilvania,43.66,6,261.96
+CMD-1098,2024-12-22,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Transilvania,44.55,5,222.75
+CMD-1098,2024-12-22,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Transilvania,44.2,6,265.2
+CMD-1098,2024-12-22,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Transilvania,43.63,6,261.78
+CMD-1099,2024-12-21,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Moldova,44.94,6,269.64
+CMD-1099,2024-12-21,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Moldova,44.07,5,220.35
+CMD-1100,2024-12-18,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Transilvania,44.53,6,267.18
+CMD-1100,2024-12-18,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Transilvania,42.77,7,299.39
+CMD-1101,2024-12-17,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Dobrogea,44.36,6,266.16
+CMD-1101,2024-12-17,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Dobrogea,45.03,6,270.18
+CMD-1102,2024-12-23,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Transilvania,45.64,6,273.84
+CMD-1102,2024-12-23,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Transilvania,44.9,5,224.5
+CMD-1103,2024-12-26,Sarica Niculitel Caii de la Letea,Rose Sec,Tineri 18-24 ani,Moldova,43.08,6,258.48
+CMD-1103,2024-12-26,Tears of My Ex Reserve,Rose Demisec,Tineri 18-24 ani,Moldova,45.68,5,228.4
+CMD-1104,2024-12-21,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Transilvania,45.26,6,271.56
+CMD-1104,2024-12-21,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Transilvania,42.64,6,255.84
+CMD-1104,2024-12-21,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Transilvania,44.29,6,265.74
+CMD-1105,2024-12-14,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Muntenia,44.91,6,269.46
+CMD-1105,2024-12-14,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Muntenia,45.01,5,225.05
+CMD-1105,2024-12-14,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Muntenia,43.56,6,261.36
+CMD-1106,2024-12-22,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Moldova,44.62,5,223.1
+CMD-1106,2024-12-22,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Moldova,42.53,6,255.18
+CMD-1107,2024-12-27,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Dobrogea,45.27,7,316.89
+CMD-1107,2024-12-27,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Dobrogea,43.68,6,262.08
+CMD-1108,2024-12-21,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Muntenia,43.85,5,219.25
+CMD-1108,2024-12-21,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Muntenia,43.63,6,261.78
+CMD-1109,2024-12-01,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,43.49,5,217.45
+CMD-1109,2024-12-01,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,42.59,5,212.95
+CMD-1110,2024-12-14,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,45.83,6,274.98
+CMD-1110,2024-12-14,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,43.36,6,260.16
+CMD-1111,2025-01-14,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Muntenia,42.95,5,214.75
+CMD-1111,2025-01-14,Murfatlar Cabernet Sauvignon,Rosu Sec,Femei 25-54 ani,Muntenia,45.76,5,228.8
+CMD-1112,2025-01-22,Beciul Domnesc Merlot,Rosu Demisec,Barbati 25-54 ani,Dobrogea,43.61,5,218.05
+CMD-1112,2025-01-22,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Dobrogea,44.93,5,224.65
+CMD-1113,2025-01-02,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Muntenia,44.52,4,178.08
+CMD-1113,2025-01-02,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Muntenia,45.85,4,183.4
+CMD-1114,2025-01-15,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Transilvania,44.27,4,177.08
+CMD-1114,2025-01-15,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Transilvania,43.74,5,218.7
+CMD-1115,2025-01-26,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Muntenia,44.67,5,223.35
+CMD-1116,2025-01-01,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,46.13,4,184.52
+CMD-1116,2025-01-01,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,45.31,4,181.24
+CMD-1117,2025-01-05,Crama Ceptura Cervus Magnus,Rosu Sec,Tineri 18-24 ani,Dobrogea,43.11,4,172.44
+CMD-1118,2025-01-09,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Muntenia,45.6,4,182.4
+CMD-1118,2025-01-09,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Muntenia,45.53,5,227.65
+CMD-1119,2025-01-02,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Moldova,43.18,5,215.9
+CMD-1119,2025-01-02,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Moldova,45.27,4,181.08
+CMD-1120,2025-02-17,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Transilvania,34.03,6,204.18
+CMD-1120,2025-02-17,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Transilvania,36.27,8,290.16
+CMD-1121,2025-02-15,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Dobrogea,36.01,6,216.06
+CMD-1121,2025-02-15,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Dobrogea,33.93,6,203.58
+CMD-1122,2025-02-15,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Transilvania,35.19,8,281.52
+CMD-1122,2025-02-15,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Transilvania,34.15,8,273.2
+CMD-1122,2025-02-15,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Transilvania,35.35,7,247.45
+CMD-1123,2025-02-11,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Moldova,34.64,8,277.12
+CMD-1123,2025-02-11,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Moldova,34.29,7,240.03
+CMD-1124,2025-02-21,Crama Ceptura Cervus Magnus,Rosu Sec,Tineri 18-24 ani,Dobrogea,34.91,8,279.28
+CMD-1124,2025-02-21,Bordeaux-line Personality,Rosu Sec,Tineri 18-24 ani,Dobrogea,35.2,8,281.6
+CMD-1125,2025-02-14,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,35.36,6,212.16
+CMD-1125,2025-02-14,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,36.11,6,216.66
+CMD-1125,2025-02-14,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Moldova,36.44,8,291.52
+CMD-1126,2025-03-15,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Muntenia,33.51,7,234.57
+CMD-1126,2025-03-15,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Muntenia,33.67,6,202.02
+CMD-1126,2025-03-15,Crama Ceptura Cervus Magnus,Rosu Sec,Peste 55 ani,Muntenia,33.92,7,237.44
+CMD-1127,2025-03-24,Beciul Domnesc Merlot,Rosu Demisec,Barbati 25-54 ani,Muntenia,33.0,8,264.0
+CMD-1128,2025-03-15,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Muntenia,33.86,6,203.16
+CMD-1128,2025-03-15,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Muntenia,33.23,7,232.61
+CMD-1129,2025-03-01,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Dobrogea,33.22,8,265.76
+CMD-1129,2025-03-01,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Dobrogea,32.89,8,263.12
+CMD-1130,2025-03-15,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,34.25,6,205.5
+CMD-1130,2025-03-15,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,34.87,6,209.22
+CMD-1130,2025-03-15,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Moldova,33.81,8,270.48
+CMD-1131,2025-03-08,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Dobrogea,34.0,7,238.0
+CMD-1131,2025-03-08,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Dobrogea,34.13,7,238.91
+CMD-1132,2025-03-06,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Transilvania,33.77,8,270.16
+CMD-1132,2025-03-06,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Transilvania,32.57,6,195.42
+CMD-1133,2025-03-23,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Transilvania,33.24,7,232.68
+CMD-1133,2025-03-23,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Transilvania,34.36,8,274.88
+CMD-1134,2025-03-21,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Transilvania,34.29,7,240.03
+CMD-1134,2025-03-21,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Transilvania,35.04,8,280.32
+CMD-1135,2025-04-10,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Muntenia,41.15,5,205.75
+CMD-1135,2025-04-10,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Muntenia,41.53,5,207.65
+CMD-1136,2025-04-24,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Muntenia,41.62,5,208.1
+CMD-1136,2025-04-24,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Muntenia,41.23,6,247.38
+CMD-1137,2025-04-04,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Moldova,40.37,6,242.22
+CMD-1137,2025-04-04,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Moldova,40.55,6,243.3
+CMD-1138,2025-04-26,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Dobrogea,40.8,5,204.0
+CMD-1138,2025-04-26,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Dobrogea,40.75,6,244.5
+CMD-1139,2025-04-23,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Muntenia,39.78,5,198.9
+CMD-1139,2025-04-23,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Muntenia,39.86,5,199.3
+CMD-1140,2025-04-15,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Muntenia,38.76,6,232.56
+CMD-1140,2025-04-15,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Muntenia,39.45,5,197.25
+CMD-1141,2025-04-03,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Transilvania,38.87,6,233.22
+CMD-1141,2025-04-03,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Transilvania,39.91,5,199.55
+CMD-1142,2025-04-03,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Muntenia,40.6,5,203.0
+CMD-1142,2025-04-03,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Muntenia,39.89,6,239.34
+CMD-1143,2025-04-12,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Transilvania,40.81,6,244.86
+CMD-1143,2025-04-12,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Transilvania,39.98,6,239.88
+CMD-1143,2025-04-12,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Transilvania,41.04,6,246.24
+CMD-1144,2025-04-15,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Muntenia,41.62,5,208.1
+CMD-1144,2025-04-15,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Muntenia,39.19,5,195.95
+CMD-1145,2025-05-03,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Muntenia,40.17,5,200.85
+CMD-1146,2025-05-11,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Muntenia,38.41,5,192.05
+CMD-1146,2025-05-11,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Muntenia,40.57,5,202.85
+CMD-1147,2025-05-23,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,39.07,6,234.42
+CMD-1147,2025-05-23,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,39.13,6,234.78
+CMD-1148,2025-05-23,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Dobrogea,40.29,6,241.74
+CMD-1148,2025-05-23,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Dobrogea,40.14,5,200.7
+CMD-1149,2025-05-08,Cotnari Grasa de Cotnari,Alb Dulce,Barbati 25-54 ani,Transilvania,40.82,6,244.92
+CMD-1149,2025-05-08,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Transilvania,40.68,6,244.08
+CMD-1150,2025-05-06,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Moldova,40.75,6,244.5
+CMD-1150,2025-05-06,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Moldova,39.71,6,238.26
+CMD-1151,2025-05-24,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Moldova,40.33,6,241.98
+CMD-1151,2025-05-24,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Moldova,40.12,5,200.6
+CMD-1152,2025-05-25,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Muntenia,38.37,6,230.22
+CMD-1152,2025-05-25,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Muntenia,38.86,6,233.16
+CMD-1153,2025-05-02,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Muntenia,39.98,5,199.9
+CMD-1153,2025-05-02,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Muntenia,38.4,5,192.0
+CMD-1154,2025-05-12,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Moldova,39.84,5,199.2
+CMD-1154,2025-05-12,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Moldova,40.07,6,240.42
+CMD-1155,2025-06-11,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,42.25,5,211.25
+CMD-1155,2025-06-11,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,42.35,5,211.75
+CMD-1155,2025-06-11,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Moldova,42.37,5,211.85
+CMD-1156,2025-06-02,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Moldova,41.51,6,249.06
+CMD-1156,2025-06-02,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Moldova,41.05,5,205.25
+CMD-1157,2025-06-10,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Muntenia,40.66,5,203.3
+CMD-1157,2025-06-10,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Muntenia,39.9,6,239.4
+CMD-1158,2025-06-10,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Transilvania,39.92,6,239.52
+CMD-1158,2025-06-10,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Transilvania,40.7,5,203.5
+CMD-1158,2025-06-10,Crama Ceptura Cervus Magnus,Rosu Sec,Peste 55 ani,Transilvania,41.98,5,209.9
+CMD-1159,2025-06-13,Jidvei Dry Muscat,Alb Sec,Tineri 18-24 ani,Muntenia,40.47,5,202.35
+CMD-1159,2025-06-13,Cotnari Grasa de Cotnari,Alb Dulce,Tineri 18-24 ani,Muntenia,41.87,5,209.35
+CMD-1160,2025-06-19,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Dobrogea,41.82,5,209.1
+CMD-1160,2025-06-19,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Dobrogea,40.7,5,203.5
+CMD-1161,2025-06-17,Chardonnay-vous Tonight,Alb Sec,Tineri 18-24 ani,Transilvania,39.76,6,238.56
+CMD-1162,2025-06-03,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Muntenia,39.36,5,196.8
+CMD-1162,2025-06-03,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Muntenia,41.99,5,209.95
+CMD-1163,2025-06-06,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Muntenia,42.24,5,211.2
+CMD-1163,2025-06-06,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Muntenia,40.37,5,201.85
+CMD-1163,2025-06-06,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Muntenia,40.47,5,202.35
+CMD-1164,2025-07-02,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Transilvania,38.54,6,231.24
+CMD-1164,2025-07-02,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Transilvania,37.44,6,224.64
+CMD-1165,2025-07-22,Chardonnay-vous Tonight,Alb Sec,Peste 55 ani,Transilvania,37.35,6,224.1
+CMD-1165,2025-07-22,Bordeaux-line Personality,Rosu Sec,Peste 55 ani,Transilvania,37.03,6,222.18
+CMD-1166,2025-07-16,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Moldova,38.18,6,229.08
+CMD-1166,2025-07-16,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Moldova,37.1,7,259.7
+CMD-1167,2025-07-22,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Dobrogea,36.92,5,184.6
+CMD-1167,2025-07-22,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Dobrogea,37.43,6,224.58
+CMD-1168,2025-07-09,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,37.93,6,227.58
+CMD-1168,2025-07-09,Tears of My Ex Reserve,Rose Demisec,Barbati 25-54 ani,Moldova,37.95,6,227.7
+CMD-1169,2025-07-13,Murfatlar Cabernet Sauvignon,Rosu Sec,Femei 25-54 ani,Muntenia,38.69,7,270.83
+CMD-1169,2025-07-13,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Muntenia,37.14,7,259.98
+CMD-1170,2025-08-14,Beciul Domnesc Merlot,Rosu Demisec,Barbati 25-54 ani,Moldova,43.96,5,219.8
+CMD-1170,2025-08-14,Pinot Gris-ly Bear,Alb Demisec,Barbati 25-54 ani,Moldova,43.55,4,174.2
+CMD-1171,2025-08-14,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Dobrogea,42.09,5,210.45
+CMD-1171,2025-08-14,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Dobrogea,43.31,5,216.55
+CMD-1172,2025-08-05,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Transilvania,45.52,4,182.08
+CMD-1172,2025-08-05,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Transilvania,44.47,5,222.35
+CMD-1173,2025-08-19,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,42.65,5,213.25
+CMD-1173,2025-08-19,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,44.2,5,221.0
+CMD-1174,2025-08-08,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Transilvania,44.22,5,221.1
+CMD-1174,2025-08-08,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Transilvania,43.52,4,174.08
+CMD-1175,2025-08-20,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Muntenia,43.87,5,219.35
+CMD-1175,2025-08-20,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Muntenia,42.65,5,213.25
+CMD-1176,2025-09-23,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Muntenia,43.49,5,217.45
+CMD-1176,2025-09-23,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Muntenia,43.06,5,215.3
+CMD-1177,2025-09-01,Bordeaux-line Personality,Rosu Sec,Femei 25-54 ani,Moldova,43.02,5,215.1
+CMD-1177,2025-09-01,Zghihara de Husi,Alb Sec,Femei 25-54 ani,Moldova,43.44,5,217.2
+CMD-1178,2025-09-03,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Muntenia,45.36,5,226.8
+CMD-1178,2025-09-03,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Muntenia,45.96,5,229.8
+CMD-1179,2025-09-09,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Dobrogea,43.56,5,217.8
+CMD-1179,2025-09-09,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Dobrogea,43.47,5,217.35
+CMD-1180,2025-09-11,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Muntenia,43.38,5,216.9
+CMD-1180,2025-09-11,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Muntenia,44.17,5,220.85
+CMD-1181,2025-09-05,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Transilvania,42.72,4,170.88
+CMD-1181,2025-09-05,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Transilvania,45.11,4,180.44
+CMD-1182,2025-09-24,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,44.21,5,221.05
+CMD-1182,2025-09-24,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,46.02,5,230.1
+CMD-1183,2025-09-19,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Moldova,45.28,4,181.12
+CMD-1183,2025-09-19,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Moldova,42.65,4,170.6
+CMD-1183,2025-09-19,Crama Ceptura Cervus Magnus,Rosu Sec,Peste 55 ani,Moldova,46.0,4,184.0
+CMD-1184,2025-09-08,Cotnari Grasa de Cotnari,Alb Dulce,Peste 55 ani,Muntenia,43.0,5,215.0
+CMD-1184,2025-09-08,Beciul Domnesc Merlot,Rosu Demisec,Peste 55 ani,Muntenia,45.32,5,226.6
+CMD-1185,2025-10-18,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,38.37,7,268.59
+CMD-1185,2025-10-18,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,38.48,6,230.88
+CMD-1186,2025-10-02,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Moldova,37.57,6,225.42
+CMD-1186,2025-10-02,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Moldova,38.21,6,229.26
+CMD-1187,2025-10-25,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Moldova,38.4,5,192.0
+CMD-1187,2025-10-25,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Moldova,39.93,6,239.58
+CMD-1188,2025-10-23,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Dobrogea,37.56,7,262.92
+CMD-1188,2025-10-23,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Dobrogea,39.18,6,235.08
+CMD-1189,2025-10-23,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Transilvania,39.76,5,198.8
+CMD-1189,2025-10-23,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Transilvania,37.38,5,186.9
+CMD-1190,2025-10-15,Jidvei Dry Muscat,Alb Sec,Peste 55 ani,Moldova,38.65,7,270.55
+CMD-1190,2025-10-15,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Moldova,38.21,5,191.05
+CMD-1191,2025-10-26,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Moldova,37.18,6,223.08
+CMD-1191,2025-10-26,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Moldova,39.34,5,196.7
+CMD-1192,2025-10-10,Sarica Niculitel Caii de la Letea,Rose Sec,Tineri 18-24 ani,Transilvania,38.99,6,233.94
+CMD-1192,2025-10-10,Tears of My Ex Reserve,Rose Demisec,Tineri 18-24 ani,Transilvania,38.53,6,231.18
+CMD-1193,2025-10-10,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Transilvania,39.82,6,238.92
+CMD-1193,2025-10-10,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Transilvania,37.88,5,189.4
+CMD-1194,2025-10-23,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Muntenia,38.06,6,228.36
+CMD-1194,2025-10-23,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Muntenia,39.28,5,196.4
+CMD-1195,2025-11-06,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Muntenia,33.36,9,300.24
+CMD-1195,2025-11-06,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Muntenia,33.82,8,270.56
+CMD-1196,2025-11-23,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Dobrogea,32.0,9,288.0
+CMD-1196,2025-11-23,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Dobrogea,33.58,8,268.64
+CMD-1197,2025-11-24,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Transilvania,33.9,10,339.0
+CMD-1197,2025-11-24,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Transilvania,31.93,8,255.44
+CMD-1198,2025-11-13,Zghihara de Husi,Alb Sec,Peste 55 ani,Transilvania,33.66,9,302.94
+CMD-1199,2025-11-01,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Muntenia,32.04,9,288.36
+CMD-1199,2025-11-01,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Muntenia,33.94,9,305.46
+CMD-1200,2025-11-09,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Dobrogea,32.16,10,321.6
+CMD-1200,2025-11-09,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Dobrogea,33.27,10,332.7
+CMD-1201,2025-11-06,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Muntenia,32.41,9,291.69
+CMD-1201,2025-11-06,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Muntenia,34.03,10,340.3
+CMD-1202,2025-11-05,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Muntenia,33.59,10,335.9
+CMD-1202,2025-11-05,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Muntenia,31.86,11,350.46
+CMD-1203,2025-11-03,Sarica Niculitel Caii de la Letea,Rose Sec,Tineri 18-24 ani,Muntenia,32.14,10,321.4
+CMD-1203,2025-11-03,Tears of My Ex Reserve,Rose Demisec,Tineri 18-24 ani,Muntenia,32.08,10,320.8
+CMD-1204,2025-11-24,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Muntenia,31.82,9,286.38
+CMD-1204,2025-11-24,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Muntenia,32.45,10,324.5
+CMD-1204,2025-11-24,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Muntenia,34.3,9,308.7
+CMD-1205,2025-11-10,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Transilvania,31.85,10,318.5
+CMD-1205,2025-11-10,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Transilvania,33.21,9,298.89
+CMD-1205,2025-11-10,Crama Ceptura Cervus Magnus,Rosu Sec,Peste 55 ani,Transilvania,32.56,10,325.6
+CMD-1206,2025-11-06,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Dobrogea,33.2,11,365.2
+CMD-1206,2025-11-06,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Dobrogea,31.86,9,286.74
+CMD-1207,2025-11-14,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Transilvania,32.12,9,289.08
+CMD-1208,2025-12-07,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Transilvania,33.84,9,304.56
+CMD-1208,2025-12-07,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Transilvania,34.71,10,347.1
+CMD-1209,2025-12-17,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Muntenia,33.67,10,336.7
+CMD-1209,2025-12-17,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Muntenia,35.56,9,320.04
+CMD-1210,2025-12-02,Cotnari Grasa de Cotnari,Alb Dulce,Femei 25-54 ani,Dobrogea,34.01,10,340.1
+CMD-1210,2025-12-02,Beciul Domnesc Merlot,Rosu Demisec,Femei 25-54 ani,Dobrogea,33.52,8,268.16
+CMD-1211,2025-12-03,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Moldova,33.93,8,271.44
+CMD-1211,2025-12-03,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Moldova,34.12,9,307.08
+CMD-1212,2025-12-22,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,33.92,10,339.2
+CMD-1212,2025-12-22,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,34.76,9,312.84
+CMD-1213,2025-12-17,Murfatlar Cabernet Sauvignon,Rosu Sec,Peste 55 ani,Moldova,34.7,9,312.3
+CMD-1213,2025-12-17,Bucium Feteasca Neagra,Rosu Sec,Peste 55 ani,Moldova,33.5,9,301.5
+CMD-1214,2025-12-25,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Muntenia,33.73,8,269.84
+CMD-1214,2025-12-25,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Muntenia,34.2,9,307.8
+CMD-1215,2025-12-05,Sarica Niculitel Caii de la Letea,Rose Sec,Femei 25-54 ani,Muntenia,35.74,9,321.66
+CMD-1215,2025-12-05,Tears of My Ex Reserve,Rose Demisec,Femei 25-54 ani,Muntenia,33.65,9,302.85
+CMD-1216,2025-12-12,Purcari Rara Neagra,Rosu Demisec,Barbati 25-54 ani,Moldova,35.69,8,285.52
+CMD-1216,2025-12-12,Recas Sole Chardonnay,Alb Sec,Barbati 25-54 ani,Moldova,34.61,9,311.49
+CMD-1217,2025-12-23,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,35.06,9,315.54
+CMD-1217,2025-12-23,Crama Ceptura Cervus Magnus,Rosu Sec,Barbati 25-54 ani,Moldova,33.67,10,336.7
+CMD-1218,2025-12-27,Murfatlar Cabernet Sauvignon,Rosu Sec,Barbati 25-54 ani,Moldova,35.2,10,352.0
+CMD-1218,2025-12-27,Bucium Feteasca Neagra,Rosu Sec,Barbati 25-54 ani,Moldova,33.43,9,300.87
+CMD-1219,2025-12-09,Purcari Rara Neagra,Rosu Demisec,Femei 25-54 ani,Transilvania,34.08,9,306.72
+CMD-1219,2025-12-09,Recas Sole Chardonnay,Alb Sec,Femei 25-54 ani,Transilvania,35.48,9,319.32
+CMD-1220,2025-12-21,Sarica Niculitel Caii de la Letea,Rose Sec,Tineri 18-24 ani,Moldova,34.66,8,277.28
+CMD-1220,2025-12-21,Tears of My Ex Reserve,Rose Demisec,Tineri 18-24 ani,Moldova,33.52,8,268.16

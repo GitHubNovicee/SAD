@@ -1,0 +1,126 @@
+CustomerKey,Gender,Name,City,State Code,State,Zip Code,Country,Continent,Birthday
+1,Male,Client Sibiu #03 (Barbati 25-54 ani),Sibiu,SB,Transilvania,33393,Romania,Europe,1995-03-02
+2,Male,Client Brașov #02 (Peste 55 ani),Brașov,BV,Transilvania,35991,Romania,Europe,1949-12-01
+3,Male,Client Piatra Neamț #12 (Barbati 25-54 ani),Piatra Neamț,NT,Moldova,57754,Romania,Europe,1980-04-26
+4,Male,Client Buzău #12 (Barbati 25-54 ani),Buzău,BZ,Muntenia,95582,Romania,Europe,1986-07-02
+5,Female,Client Suceava #06 (Femei 25-54 ani),Suceava,SV,Moldova,66815,Romania,Europe,1992-09-10
+6,Male,Client Bacău #03 (Barbati 25-54 ani),Bacău,BC,Moldova,29062,Romania,Europe,1973-02-01
+7,Male,Client Iași #05 (Barbati 25-54 ani),Iași,IS,Moldova,37727,Romania,Europe,1975-10-21
+8,Male,Client Piatra Neamț #08 (Peste 55 ani),Piatra Neamț,NT,Moldova,57754,Romania,Europe,1959-02-27
+9,Female,Client Cluj-Napoca #05 (Femei 25-54 ani),Cluj-Napoca,CJ,Transilvania,21079,Romania,Europe,1986-03-02
+10,Female,Client Ploiești #10 (Femei 25-54 ani),Ploiești,PH,Muntenia,90418,Romania,Europe,1988-07-22
+11,Female,Client București #01 (Femei 25-54 ani),București,B,Muntenia,64131,Romania,Europe,1979-12-01
+12,Male,Client Piatra Neamț #12 (Peste 55 ani),Piatra Neamț,NT,Moldova,57754,Romania,Europe,1949-08-23
+13,Male,Client Piatra Neamț #04 (Peste 55 ani),Piatra Neamț,NT,Moldova,57754,Romania,Europe,1951-04-16
+14,Female,Client Suceava #02 (Peste 55 ani),Suceava,SV,Moldova,66815,Romania,Europe,1966-07-12
+15,Male,Client Târgu Mureș #08 (Barbati 25-54 ani),Târgu Mureș,MS,Transilvania,34143,Romania,Europe,1973-09-18
+16,Female,Client Cluj-Napoca #01 (Femei 25-54 ani),Cluj-Napoca,CJ,Transilvania,21079,Romania,Europe,1987-04-24
+17,Male,Client Bacău #11 (Peste 55 ani),Bacău,BC,Moldova,29062,Romania,Europe,1951-01-21
+18,Female,Client Tulcea #12 (Peste 55 ani),Tulcea,TL,Dobrogea,65704,Romania,Europe,1962-12-06
+19,Female,Client Piatra Neamț #12 (Femei 25-54 ani),Piatra Neamț,NT,Moldova,57754,Romania,Europe,1977-06-22
+20,Female,Client Pitești #07 (Tineri 18-24 ani),Pitești,AG,Muntenia,31481,Romania,Europe,1998-01-13
+21,Male,Client Brașov #10 (Barbati 25-54 ani),Brașov,BV,Transilvania,35991,Romania,Europe,1989-10-06
+22,Male,Client București #01 (Tineri 18-24 ani),București,B,Muntenia,64131,Romania,Europe,2001-07-15
+23,Male,Client Suceava #10 (Peste 55 ani),Suceava,SV,Moldova,66815,Romania,Europe,1957-07-21
+24,Male,Client Tulcea #02 (Barbati 25-54 ani),Tulcea,TL,Dobrogea,65704,Romania,Europe,1976-06-27
+25,Female,Client Constanța #03 (Femei 25-54 ani),Constanța,CT,Dobrogea,45566,Romania,Europe,1988-06-25
+26,Female,Client Piatra Neamț #04 (Femei 25-54 ani),Piatra Neamț,NT,Moldova,57754,Romania,Europe,1984-11-16
+27,Male,Client Brașov #10 (Tineri 18-24 ani),Brașov,BV,Transilvania,35991,Romania,Europe,2001-02-02
+28,Female,Client Buzău #12 (Peste 55 ani),Buzău,BZ,Muntenia,95582,Romania,Europe,1954-07-10
+29,Female,Client Buzău #12 (Femei 25-54 ani),Buzău,BZ,Muntenia,95582,Romania,Europe,1985-11-01
+30,Male,Client Cluj-Napoca #05 (Peste 55 ani),Cluj-Napoca,CJ,Transilvania,21079,Romania,Europe,1957-01-10
+31,Male,Client Tulcea #04 (Tineri 18-24 ani),Tulcea,TL,Dobrogea,65704,Romania,Europe,2001-04-03
+32,Male,Client Iași #01 (Barbati 25-54 ani),Iași,IS,Moldova,37727,Romania,Europe,1977-01-10
+33,Male,Client Iași #09 (Barbati 25-54 ani),Iași,IS,Moldova,37727,Romania,Europe,1974-07-17
+34,Male,Client Bacău #11 (Barbati 25-54 ani),Bacău,BC,Moldova,29062,Romania,Europe,1990-05-22
+35,Female,Client Pitești #07 (Femei 25-54 ani),Pitești,AG,Muntenia,31481,Romania,Europe,1977-05-27
+36,Female,Client Bacău #11 (Tineri 18-24 ani),Bacău,BC,Moldova,29062,Romania,Europe,2000-02-08
+37,Male,Client Tulcea #08 (Barbati 25-54 ani),Tulcea,TL,Dobrogea,65704,Romania,Europe,1985-10-20
+38,Male,Client București #05 (Tineri 18-24 ani),București,B,Muntenia,64131,Romania,Europe,1999-04-18
+39,Female,Client Ploiești #02 (Peste 55 ani),Ploiești,PH,Muntenia,90418,Romania,Europe,1964-11-26
+40,Female,Client București #05 (Femei 25-54 ani),București,B,Muntenia,64131,Romania,Europe,1990-11-27
+41,Male,Client Sibiu #11 (Barbati 25-54 ani),Sibiu,SB,Transilvania,33393,Romania,Europe,1978-04-08
+42,Male,Client Cluj-Napoca #09 (Tineri 18-24 ani),Cluj-Napoca,CJ,Transilvania,21079,Romania,Europe,1997-06-09
+43,Male,Client Buzău #12 (Tineri 18-24 ani),Buzău,BZ,Muntenia,95582,Romania,Europe,1997-11-20
+44,Male,Client Tulcea #12 (Tineri 18-24 ani),Tulcea,TL,Dobrogea,65704,Romania,Europe,2001-11-21
+45,Male,Client București #01 (Barbati 25-54 ani),București,B,Muntenia,64131,Romania,Europe,1997-06-26
+46,Male,Client Iași #05 (Peste 55 ani),Iași,IS,Moldova,37727,Romania,Europe,1951-05-07
+47,Male,Client Cluj-Napoca #05 (Barbati 25-54 ani),Cluj-Napoca,CJ,Transilvania,21079,Romania,Europe,1973-08-25
+48,Male,Client Constanța #05 (Tineri 18-24 ani),Constanța,CT,Dobrogea,45566,Romania,Europe,2001-10-14
+49,Female,Client Pitești #07 (Peste 55 ani),Pitești,AG,Muntenia,31481,Romania,Europe,1968-03-08
+50,Male,Client Ploiești #06 (Barbati 25-54 ani),Ploiești,PH,Muntenia,90418,Romania,Europe,1973-11-19
+51,Male,Client Constanța #01 (Peste 55 ani),Constanța,CT,Dobrogea,45566,Romania,Europe,1953-05-01
+52,Male,Client Pitești #07 (Barbati 25-54 ani),Pitești,AG,Muntenia,31481,Romania,Europe,1983-02-07
+53,Female,Client Ploiești #02 (Femei 25-54 ani),Ploiești,PH,Muntenia,90418,Romania,Europe,1977-03-27
+54,Female,Client Iași #05 (Tineri 18-24 ani),Iași,IS,Moldova,37727,Romania,Europe,2000-03-11
+55,Male,Client Brașov #10 (Peste 55 ani),Brașov,BV,Transilvania,35991,Romania,Europe,1965-02-23
+56,Female,Client Sibiu #07 (Femei 25-54 ani),Sibiu,SB,Transilvania,33393,Romania,Europe,1987-01-18
+57,Male,Client Buzău #08 (Barbati 25-54 ani),Buzău,BZ,Muntenia,95582,Romania,Europe,1994-12-15
+58,Male,Client Suceava #06 (Peste 55 ani),Suceava,SV,Moldova,66815,Romania,Europe,1955-08-16
+59,Male,Client București #09 (Barbati 25-54 ani),București,B,Muntenia,64131,Romania,Europe,1983-10-03
+60,Female,Client Iași #01 (Femei 25-54 ani),Iași,IS,Moldova,37727,Romania,Europe,1994-02-13
+61,Female,Client Suceava #02 (Tineri 18-24 ani),Suceava,SV,Moldova,66815,Romania,Europe,1998-06-09
+62,Female,Client Tulcea #02 (Peste 55 ani),Tulcea,TL,Dobrogea,65704,Romania,Europe,1964-11-07
+63,Female,Client Sibiu #11 (Femei 25-54 ani),Sibiu,SB,Transilvania,33393,Romania,Europe,1995-05-12
+64,Female,Client Târgu Mureș #08 (Tineri 18-24 ani),Târgu Mureș,MS,Transilvania,34143,Romania,Europe,2002-02-24
+65,Male,Client Pitești #03 (Peste 55 ani),Pitești,AG,Muntenia,31481,Romania,Europe,1949-11-04
+66,Female,Client Ploiești #06 (Peste 55 ani),Ploiești,PH,Muntenia,90418,Romania,Europe,1956-05-06
+67,Male,Client Constanța #01 (Barbati 25-54 ani),Constanța,CT,Dobrogea,45566,Romania,Europe,1995-11-07
+68,Male,Client Pitești #11 (Barbati 25-54 ani),Pitești,AG,Muntenia,31481,Romania,Europe,1990-10-15
+69,Female,Client Brașov #06 (Peste 55 ani),Brașov,BV,Transilvania,35991,Romania,Europe,1966-01-25
+70,Female,Client Iași #09 (Femei 25-54 ani),Iași,IS,Moldova,37727,Romania,Europe,1986-10-19
+71,Male,Client Târgu Mureș #12 (Barbati 25-54 ani),Târgu Mureș,MS,Transilvania,34143,Romania,Europe,1996-02-27
+72,Male,Client Bacău #07 (Peste 55 ani),Bacău,BC,Moldova,29062,Romania,Europe,1967-09-08
+73,Female,Client Cluj-Napoca #09 (Femei 25-54 ani),Cluj-Napoca,CJ,Transilvania,21079,Romania,Europe,1979-05-18
+74,Female,Client Piatra Neamț #04 (Tineri 18-24 ani),Piatra Neamț,NT,Moldova,57754,Romania,Europe,2004-03-01
+75,Male,Client Brașov #02 (Barbati 25-54 ani),Brașov,BV,Transilvania,35991,Romania,Europe,1978-06-04
+76,Female,Client Tulcea #08 (Femei 25-54 ani),Tulcea,TL,Dobrogea,65704,Romania,Europe,1985-07-21
+77,Female,Client Pitești #03 (Femei 25-54 ani),Pitești,AG,Muntenia,31481,Romania,Europe,1979-10-10
+78,Male,Client Tulcea #04 (Barbati 25-54 ani),Tulcea,TL,Dobrogea,65704,Romania,Europe,1989-10-12
+79,Male,Client Tulcea #10 (Tineri 18-24 ani),Tulcea,TL,Dobrogea,65704,Romania,Europe,2000-03-03
+80,Female,Client Suceava #10 (Femei 25-54 ani),Suceava,SV,Moldova,66815,Romania,Europe,1978-10-23
+81,Female,Client Brașov #02 (Femei 25-54 ani),Brașov,BV,Transilvania,35991,Romania,Europe,1997-06-04
+82,Female,Client Tulcea #10 (Femei 25-54 ani),Tulcea,TL,Dobrogea,65704,Romania,Europe,1996-09-21
+83,Male,Client Cluj-Napoca #09 (Barbati 25-54 ani),Cluj-Napoca,CJ,Transilvania,21079,Romania,Europe,1991-01-25
+84,Female,Client Tulcea #08 (Tineri 18-24 ani),Tulcea,TL,Dobrogea,65704,Romania,Europe,2001-08-16
+85,Male,Client Suceava #02 (Barbati 25-54 ani),Suceava,SV,Moldova,66815,Romania,Europe,1991-11-03
+86,Female,Client București #01 (Peste 55 ani),București,B,Muntenia,64131,Romania,Europe,1953-04-08
+87,Male,Client Pitești #03 (Barbati 25-54 ani),Pitești,AG,Muntenia,31481,Romania,Europe,1976-12-09
+88,Female,Client Buzău #08 (Femei 25-54 ani),Buzău,BZ,Muntenia,95582,Romania,Europe,1979-11-26
+89,Male,Client Constanța #03 (Barbati 25-54 ani),Constanța,CT,Dobrogea,45566,Romania,Europe,1991-11-12
+90,Male,Client Suceava #10 (Barbati 25-54 ani),Suceava,SV,Moldova,66815,Romania,Europe,1974-01-08
+91,Female,Client Constanța #05 (Femei 25-54 ani),Constanța,CT,Dobrogea,45566,Romania,Europe,1990-07-27
+92,Female,Client Sibiu #03 (Femei 25-54 ani),Sibiu,SB,Transilvania,33393,Romania,Europe,1982-05-02
+93,Female,Client Târgu Mureș #12 (Femei 25-54 ani),Târgu Mureș,MS,Transilvania,34143,Romania,Europe,1980-07-04
+94,Male,Client Târgu Mureș #04 (Peste 55 ani),Târgu Mureș,MS,Transilvania,34143,Romania,Europe,1956-01-25
+95,Male,Client Tulcea #12 (Barbati 25-54 ani),Tulcea,TL,Dobrogea,65704,Romania,Europe,1985-07-27
+96,Male,Client Ploiești #10 (Peste 55 ani),Ploiești,PH,Muntenia,90418,Romania,Europe,1968-01-02
+97,Male,Client Târgu Mureș #04 (Barbati 25-54 ani),Târgu Mureș,MS,Transilvania,34143,Romania,Europe,1977-01-03
+98,Male,Client Ploiești #10 (Barbati 25-54 ani),Ploiești,PH,Muntenia,90418,Romania,Europe,1989-01-07
+99,Female,Client Tulcea #06 (Femei 25-54 ani),Tulcea,TL,Dobrogea,65704,Romania,Europe,1976-12-18
+100,Male,Client Brașov #06 (Barbati 25-54 ani),Brașov,BV,Transilvania,35991,Romania,Europe,1986-07-14
+101,Male,Client Piatra Neamț #04 (Barbati 25-54 ani),Piatra Neamț,NT,Moldova,57754,Romania,Europe,1980-04-21
+102,Female,Client Bacău #07 (Femei 25-54 ani),Bacău,BC,Moldova,29062,Romania,Europe,1984-01-09
+103,Female,Client Sibiu #03 (Peste 55 ani),Sibiu,SB,Transilvania,33393,Romania,Europe,1951-09-07
+104,Male,Client Târgu Mureș #04 (Tineri 18-24 ani),Târgu Mureș,MS,Transilvania,34143,Romania,Europe,2002-09-14
+105,Male,Client Ploiești #02 (Barbati 25-54 ani),Ploiești,PH,Muntenia,90418,Romania,Europe,1985-10-20
+106,Male,Client Cluj-Napoca #01 (Barbati 25-54 ani),Cluj-Napoca,CJ,Transilvania,21079,Romania,Europe,1994-02-24
+107,Female,Client Tulcea #02 (Femei 25-54 ani),Tulcea,TL,Dobrogea,65704,Romania,Europe,1974-02-23
+108,Male,Client Bacău #07 (Barbati 25-54 ani),Bacău,BC,Moldova,29062,Romania,Europe,1973-09-03
+109,Male,Client Piatra Neamț #08 (Barbati 25-54 ani),Piatra Neamț,NT,Moldova,57754,Romania,Europe,1975-05-03
+110,Male,Client Constanța #11 (Barbati 25-54 ani),Constanța,CT,Dobrogea,45566,Romania,Europe,1988-07-18
+111,Male,Client București #05 (Barbati 25-54 ani),București,B,Muntenia,64131,Romania,Europe,1982-01-23
+112,Female,Client Bacău #11 (Femei 25-54 ani),Bacău,BC,Moldova,29062,Romania,Europe,1993-01-06
+113,Male,Client București #05 (Peste 55 ani),București,B,Muntenia,64131,Romania,Europe,1958-12-13
+114,Female,Client Pitești #11 (Peste 55 ani),Pitești,AG,Muntenia,31481,Romania,Europe,1969-02-25
+115,Female,Client Târgu Mureș #08 (Femei 25-54 ani),Târgu Mureș,MS,Transilvania,34143,Romania,Europe,1978-07-26
+116,Male,Client Buzău #04 (Peste 55 ani),Buzău,BZ,Muntenia,95582,Romania,Europe,1960-04-16
+117,Male,Client Suceava #06 (Barbati 25-54 ani),Suceava,SV,Moldova,66815,Romania,Europe,1985-02-13
+118,Female,Client Constanța #11 (Femei 25-54 ani),Constanța,CT,Dobrogea,45566,Romania,Europe,1986-06-14
+119,Female,Client Constanța #07 (Peste 55 ani),Constanța,CT,Dobrogea,45566,Romania,Europe,1963-09-07
+120,Female,Client Ploiești #06 (Tineri 18-24 ani),Ploiești,PH,Muntenia,90418,Romania,Europe,2001-11-23
+121,Female,Client Sibiu #07 (Peste 55 ani),Sibiu,SB,Transilvania,33393,Romania,Europe,1955-07-20
+122,Female,Client Brașov #06 (Femei 25-54 ani),Brașov,BV,Transilvania,35991,Romania,Europe,1979-08-24
+123,Female,Client Piatra Neamț #08 (Femei 25-54 ani),Piatra Neamț,NT,Moldova,57754,Romania,Europe,1975-07-15
+124,Female,Client București #09 (Femei 25-54 ani),București,B,Muntenia,64131,Romania,Europe,1996-07-08
+125,Female,Client Iași #09 (Tineri 18-24 ani),Iași,IS,Moldova,37727,Romania,Europe,2003-06-22

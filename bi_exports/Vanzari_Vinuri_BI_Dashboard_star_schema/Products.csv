@@ -1,0 +1,16 @@
+ProductKey,Product Name,Brand,Color,Unit Cost USD,Unit Price USD,SubcategoryKey,Subcategory,CategoryKey,Category
+1,Purcari Rara Neagra,Purcari,Roșu Rubiniu,25.5,38.64,001,Purcari,01,Rosu Demisec
+2,Recas Sole Chardonnay,Recas,Alb Auriu,23.96,38.64,002,Recas,02,Alb Sec
+3,Murfatlar Cabernet Sauvignon,Murfatlar,Roșu Rubiniu,23.0,37.7,003,Murfatlar,03,Rosu Sec
+4,Bucium Feteasca Neagra,Bucium,Roșu Rubiniu,22.8,37.37,004,Bucium,03,Rosu Sec
+5,Bordeaux-line Personality,Bordeaux-line,Roșu Rubiniu,22.4,36.72,005,Bordeaux-line,03,Rosu Sec
+6,Crama Ceptura Cervus Magnus,Crama,Roșu Rubiniu,23.13,37.91,006,Crama,03,Rosu Sec
+7,Cotnari Grasa de Cotnari,Cotnari,Alb Auriu,22.26,38.37,007,Cotnari,04,Alb Dulce
+8,Beciul Domnesc Merlot,Beciul,Roșu Rubiniu,25.31,38.35,008,Beciul,01,Rosu Demisec
+9,Sarica Niculitel Caii de la Letea,Sarica,Rosé Somon,24.63,37.32,009,Sarica,05,Rose Sec
+10,Tears of My Ex Reserve,Tears,Rosé Somon,21.03,36.89,010,Tears,06,Rose Demisec
+11,Pinot Gris-ly Bear,Pinot,Alb Auriu,28.39,43.02,011,Pinot,07,Alb Demisec
+12,Cabernet Frank-enstein,Cabernet,Roșu Rubiniu,22.98,37.67,012,Cabernet,03,Rosu Sec
+13,Chardonnay-vous Tonight,Chardonnay-vous,Alb Auriu,23.67,38.17,013,Chardonnay-vous,02,Alb Sec
+14,Jidvei Dry Muscat,Jidvei,Alb Auriu,24.73,39.88,014,Jidvei,02,Alb Sec
+15,Zghihara de Husi,Zghihara,Alb Auriu,24.19,39.02,015,Zghihara,02,Alb Sec

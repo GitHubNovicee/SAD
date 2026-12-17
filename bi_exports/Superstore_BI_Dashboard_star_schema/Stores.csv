@@ -1,0 +1,51 @@
+StoreKey,Country,State,Square Meters,Open Date
+0,Online,Online,0,2014-01-01
+1,United States,Kentucky,180,2015-03-15
+2,United States,California,360,2012-03-15
+3,United States,Florida,540,2012-03-15
+4,United States,North Carolina,180,2015-03-15
+5,United States,Washington,900,2013-03-15
+6,United States,Texas,405,2013-03-15
+7,United States,Wisconsin,270,2010-03-15
+8,United States,Utah,675,2012-03-15
+9,United States,Nebraska,765,2014-03-15
+10,United States,Pennsylvania,180,2013-03-15
+11,United States,Delaware,855,2012-03-15
+12,United States,New York,495,2012-03-15
+13,United States,Virginia,630,2010-03-15
+14,United States,Michigan,585,2014-03-15
+15,United States,Tennessee,360,2012-03-15
+16,United States,South Carolina,855,2012-03-15
+17,United States,Minnesota,585,2013-03-15
+18,United States,Oregon,765,2012-03-15
+19,United States,Illinois,450,2011-03-15
+20,United States,Colorado,360,2010-03-15
+21,United States,Ohio,585,2010-03-15
+22,United States,Arizona,810,2013-03-15
+23,United States,Missouri,180,2012-03-15
+24,United States,Louisiana,855,2013-03-15
+25,United States,New Jersey,495,2014-03-15
+26,United States,Massachusetts,540,2014-03-15
+27,United States,Connecticut,810,2013-03-15
+28,United States,Indiana,360,2016-03-15
+29,United States,Oklahoma,225,2015-03-15
+30,United States,Arkansas,720,2010-03-15
+31,United States,Georgia,180,2010-03-15
+32,United States,Montana,540,2013-03-15
+33,United States,Alabama,900,2013-03-15
+34,United States,Iowa,225,2011-03-15
+35,United States,Mississippi,675,2010-03-15
+36,United States,New Hampshire,180,2012-03-15
+37,United States,Maryland,675,2014-03-15
+38,United States,New Mexico,315,2016-03-15
+39,United States,District of Columbia,720,2010-03-15
+40,United States,Rhode Island,630,2016-03-15
+41,United States,Nevada,450,2011-03-15
+42,United States,Kansas,360,2013-03-15
+43,United States,Vermont,765,2016-03-15
+44,United States,South Dakota,765,2016-03-15
+45,United States,Idaho,405,2011-03-15
+46,United States,Maine,675,2014-03-15
+47,United States,Wyoming,630,2011-03-15
+48,United States,North Dakota,180,2011-03-15
+49,United States,West Virginia,630,2016-03-15

@@ -1,0 +1,1851 @@
+ProductKey,Product Name,Brand,Color,Unit Cost USD,Unit Price USD,SubcategoryKey,Subcategory,CategoryKey,Category
+1,Bush Somerset Collection Bookcase,Bush,Silver,75.84,105.33,001,Bookcases,01,Furniture
+2,"Hon Deluxe Fabric Upholstered Stacking Chairs, Rounded Back",Hon,Amber,170.79,208.58,002,Chairs,01,Furniture
+3,Self-Adhesive Address Labels for Typewriters by Universal,Self-Adhesive,Gold,3.87,6.67,003,Labels,02,Office Supplies
+4,Bretford CR4500 Series Slim Rectangular Table,Bretford,White,179.82,249.75,004,Tables,01,Furniture
+5,Eldon Fold 'N Roll Cart System,Eldon,Amber,9.93,12.58,005,Storage,02,Office Supplies
+6,"Eldon Expressions Wood and Plastic Desk Accessories, Cherry Wood",Eldon,Black,4.96,6.98,006,Furnishings,01,Furniture
+7,Newell 322,Newell,White,1.33,1.7,007,Art,02,Office Supplies
+8,Mitel 5320 IP Phone VoIP phone,Mitel,Blue,136.07,151.19,008,Phones,03,Technology
+9,DXL Angle-View Binders with Locking Rings by Samsill,DXL,Ruby,4.24,6.15,009,Binders,02,Office Supplies
+10,Belkin F5C206VTEL 6 Outlet Surge,Belkin,Black,16.09,21.1,010,Appliances,02,Office Supplies
+11,Chromcraft Rectangular Conference Tables,Chromcraft,Gold,118.86,165.09,004,Tables,01,Furniture
+12,Konftel 250 Conference phone - Charcoal black,Konftel,Amber,210.77,246.84,008,Phones,03,Technology
+13,Xerox 1967,Xerox,Blue,3.37,5.96,011,Paper,02,Office Supplies
+14,Fellowes PB200 Plastic Comb Binding Machine,Fellowes,Silver,91.79,110.05,009,Binders,02,Office Supplies
+15,"Holmes Replacement Filter for HEPA Air Cleaner, Very Large Room, HEPA Filter",Holmes,Ruby,38.53,53.2,010,Appliances,02,Office Supplies
+16,Storex DuraTech Recycled Plastic Frosted Binders,Storex,Amber,2.12,2.41,009,Binders,02,Office Supplies
+17,"Stur-D-Stor Shelving, Vertical 5-Shelf: 72""H x 36""W x 18 1/2""D",Stur-D-Stor,Blue,108.76,110.98,005,Storage,02,Office Supplies
+18,Fellowes Super Stor/Drawer,Fellowes,Gold,22.75,26.52,005,Storage,02,Office Supplies
+19,Newell 341,Newell,Amber,3.04,4.21,007,Art,02,Office Supplies
+20,Cisco SPA 501G IP Phone,Cisco,Ruby,65.82,71.16,008,Phones,03,Technology
+21,"Wilson Jones Hanging View Binder, White, 1""",Wilson,Blue,3.83,6.24,009,Binders,02,Office Supplies
+22,Newell 318,Newell,Silver,2.06,2.68,007,Art,02,Office Supplies
+23,"Acco Six-Outlet Power Strip, 4' Cord Length",Acco,Gold,6.38,8.37,010,Appliances,02,Office Supplies
+24,"Global Deluxe Stacking Chair, Gray",Global,Blue,36.2,40.25,002,Chairs,01,Furniture
+25,Wilson Jones Active Use Binders,Wilson,Black,3.71,5.48,009,Binders,02,Office Supplies
+26,Imation 8GB Mini TravelDrive USB 2.0 Flash Drive,Imation,Black,26.27,26.94,012,Accessories,03,Technology
+27,"Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish",Riverside,Ruby,468.33,650.46,001,Bookcases,01,Furniture
+28,Avery Recycled Flexi-View Covers for Binding Systems,Avery,Gold,4.44,6.16,009,Binders,02,Office Supplies
+29,"Howard Miller 13-3/4"" Diameter Brushed Chrome Round Wall Clock",Howard,Silver,36.22,42.74,006,Furnishings,01,Furniture
+30,Poly String Tie Envelopes,Poly,Blue,1.08,1.95,013,Envelopes,02,Office Supplies
+31,"BOSTON Model 1800 Electric Pencil Sharpeners, Putty/Woodgrain",BOSTON,White,12.77,16.54,007,Art,02,Office Supplies
+32,"Acco Pressboard Covers with Storage Hooks, 14 7/8"" x 11"", Executive Red",Acco,Gold,1.24,1.72,009,Binders,02,Office Supplies
+33,Lumber Crayons,Lumber,White,6.11,9.02,007,Art,02,Office Supplies
+34,Easy-staple paper,Easy-staple,White,9.39,16.69,011,Paper,02,Office Supplies
+35,GE 30524EE4,GE,Amber,139.15,165.37,008,Phones,03,Technology
+36,"Electrix Architect's Clamp-On Swing Arm Lamp, Black",Electrix,Amber,67.78,86.78,006,Furnishings,01,Furniture
+37,"#10-4 1/8"" x 9 1/2"" Premium Diagonal Seam Envelopes",#10-4,Ruby,8.66,13.56,013,Envelopes,02,Office Supplies
+38,"Atlantic Metals Mobile 3-Shelf Bookcases, Custom Colors",Atlantic,Amber,193.13,215.42,001,Bookcases,01,Furniture
+39,"Global Fabric Manager's Chair, Dark Gray",Global,Black,75.73,90.02,002,Chairs,01,Furniture
+40,Plantronics HL10 Handset Lifter,Plantronics,Silver,82.35,92.79,008,Phones,03,Technology
+41,Panasonic Kx-TS550,Panasonic,Black,32.65,36.79,008,Phones,03,Technology
+42,"Eldon Base for stackable storage shelf, platinum",Eldon,Blue,25.12,34.89,005,Storage,02,Office Supplies
+43,"Advantus 10-Drawer Portable Organizer, Chrome Metal Frame, Smoke Drawers",Advantus,Silver,43.03,58.43,005,Storage,02,Office Supplies
+44,"Verbatim 25 GB 6x Blu-ray Single Layer Recordable Disc, 25/Pack",Verbatim,Black,13.1,20.69,012,Accessories,03,Technology
+45,Wilson Jones Leather-Like Binders with DublLock Round Rings,Wilson,White,4.63,5.18,009,Binders,02,Office Supplies
+46,"Gould Plastics 9-Pocket Panel Bin, 18-3/8w x 5-1/4d x 20-1/2h, Black",Gould,Silver,34.34,47.69,005,Storage,02,Office Supplies
+47,Imation 8gb Micro Traveldrive Usb 2.0 Flash Drive,Imation,Ruby,13.35,14.28,012,Accessories,03,Technology
+48,"LF Elite 3D Dazzle Designer Hard Case Cover, Lf Stylus Pen and Wiper For Apple Iphone 5c Mini Lite",LF,White,7.85,9.34,008,Phones,03,Technology
+49,"C-Line Peel & Stick Add-On Filing Pockets, 8-3/4 x 5-1/8, 10/Pack",C-Line,Ruby,3.38,4.1,009,Binders,02,Office Supplies
+50,Avery 485,Avery,White,6.64,12.53,003,Labels,02,Office Supplies
+51,Longer-Life Soft White Bulbs,Longer-Life,Silver,1.6,2.62,006,Furnishings,01,Furniture
+52,"Global Leather Task Chair, Black",Global,Amber,72.89,76.25,002,Chairs,01,Furniture
+53,Advantus Push Pins,Advantus,Gold,1.29,2.03,014,Fasteners,02,Office Supplies
+54,AT&T CL83451 4-Handset Telephone,AT&T,White,146.25,193.63,008,Phones,03,Technology
+55,Home/Office Personal File Carts,Home/Office,Silver,26.07,32.67,005,Storage,02,Office Supplies
+56,Xerox 232,Xerox,Black,3.37,6.34,011,Paper,02,Office Supplies
+57,Novimex Turbo Task Chair,Novimex,Ruby,43.91,60.98,002,Chairs,01,Furniture
+58,"Array Parchment Paper, Assorted Colors",Array,Silver,3.79,7.09,011,Paper,02,Office Supplies
+59,Plastic Binding Combs,Plastic,White,8.03,11.72,009,Binders,02,Office Supplies
+60,Prang Dustless Chalk Sticks,Prang,Amber,0.84,1.62,007,Art,02,Office Supplies
+61,"Verbatim 25 GB 6x Blu-ray Single Layer Recordable Disc, 3/Pack",Verbatim,White,3.91,6.15,012,Accessories,03,Technology
+62,"Acco PRESSTEX Data Binder with Storage Hooks, Dark Blue, 14 7/8"" X 11""",Acco,Black,2.74,4.74,009,Binders,02,Office Supplies
+63,Xerox 1943,Xerox,Silver,25.92,46.46,011,Paper,02,Office Supplies
+64,Luxo Economy Swing Arm Lamp,Luxo,Blue,14.36,19.94,006,Furnishings,01,Furniture
+65,"Global Value Mid-Back Manager's Chair, Gray",Global,Gold,45.67,50.74,002,Chairs,01,Furniture
+66,"Hunt BOSTON Model 1606 High-Volume Electric Pencil Sharpener, Beige",Hunt,Gold,125.22,139.13,007,Art,02,Office Supplies
+67,netTALK DUO VoIP Telephone Service,netTALK,Gold,26.25,42.8,008,Phones,03,Technology
+68,"Snap-A-Way Black Print Carbonless Ruled Speed Letter, Triplicate",Snap-A-Way,Black,20.11,36.31,011,Paper,02,Office Supplies
+69,Avery Binding System Hidden Tab Executive Style Index Sets,Avery,Silver,2.88,3.53,009,Binders,02,Office Supplies
+70,"Telephone Message Books with Fax/Mobile Section, 5 1/2"" x 3 3/16""",Telephone,Black,3.43,5.83,011,Paper,02,Office Supplies
+71,High-Back Leather Manager's Chair,High-Back,Ruby,81.78,113.59,002,Chairs,01,Furniture
+72,"Tenex Traditional Chairmats for Medium Pile Carpet, Standard Lip, 36"" x 48""",Tenex,Amber,47.91,55.09,006,Furnishings,01,Furniture
+73,Safco Industrial Wire Shelving System,Safco,Gold,60.26,83.7,005,Storage,02,Office Supplies
+74,Economy Binders,Economy,Silver,1.06,1.58,009,Binders,02,Office Supplies
+75,"6"" Cubicle Wall Clock, Black","6""",White,5.18,6.56,006,Furnishings,01,Furniture
+76,"SimpliFile Personal File, Black Granite, 15w x 6-15/16d x 11-1/4h",SimpliFile,White,8.17,10.85,005,Storage,02,Office Supplies
+77,"Eldon Expressions Desk Accessory, Wood Pencil Holder, Oak",Eldon,White,6.75,7.21,006,Furnishings,01,Furniture
+78,"1.7 Cubic Foot Compact ""Cube"" Office Refrigerators",1.7,Black,151.96,193.29,010,Appliances,02,Office Supplies
+79,Avery Heavy-Duty EZD Binder With Locking Rings,Avery,Black,2.9,3.95,009,Binders,02,Office Supplies
+80,"Premium Writing Pencils, Soft, #2 by Central Association for the Blind",Premium,White,2.15,2.82,007,Art,02,Office Supplies
+81,"Sortfiler Multipurpose Personal File Organizer, Black",Sortfiler,Blue,15.19,20.14,005,Storage,02,Office Supplies
+82,Jet-Pak Recycled Peel 'N' Seal Padded Mailers,Jet-Pak,Silver,19.74,29.09,013,Envelopes,02,Office Supplies
+83,Safco Industrial Wire Shelving,Safco,Amber,61.34,85.19,005,Storage,02,Office Supplies
+84,Novimex Swivel Fabric Task Chair,Novimex,Blue,83.92,116.56,002,Chairs,01,Furniture
+85,Logitech LS21 Speaker System - PC Multimedia - 2.1-CH - Wired,Logitech,Gold,13.19,18.9,012,Accessories,03,Technology
+86,Avery 511,Avery,White,1.6,2.83,003,Labels,02,Office Supplies
+87,Eldon Portable Mobile Manager,Eldon,Silver,20.64,26.45,005,Storage,02,Office Supplies
+88,Turquoise Lead Holder with Pocket Clip,Turquoise,Gold,4.49,6.25,007,Art,02,Office Supplies
+89,Xerox 1995,Xerox,Gold,3.37,5.54,011,Paper,02,Office Supplies
+90,Xerox 1999,Xerox,Ruby,3.37,5.79,011,Paper,02,Office Supplies
+91,"Seth Thomas 13 1/2"" Wall Clock",Seth,White,12.27,15.82,006,Furnishings,01,Furniture
+92,Ibico Standard Transparent Covers,Ibico,Black,8.4,11.49,009,Binders,02,Office Supplies
+93,Flexible Leather- Look Classic Collection Ring Binder,Flexible,Blue,9.47,10.93,009,Binders,02,Office Supplies
+94,9-3/4 Diameter Round Wall Clock,9-3/4,Amber,8.0,13.38,006,Furnishings,01,Furniture
+95,Trimflex Flexible Post Binders,Trimflex,Gold,11.12,16.49,009,Binders,02,Office Supplies
+96,Fellowes Basic Home/Office Series Surge Protectors,Fellowes,Gold,9.22,10.64,010,Appliances,02,Office Supplies
+97,Avery Personal Creations Heavyweight Cards,Avery,Black,6.0,9.44,011,Paper,02,Office Supplies
+98,SanDisk Ultra 64 GB MicroSDHC Class 10 Memory Card,SanDisk,White,35.59,37.11,012,Accessories,03,Technology
+99,Avery Hidden Tab Dividers for Binding Systems,Avery,Ruby,0.95,1.32,009,Binders,02,Office Supplies
+100,Universal Premium White Copier/Laser Paper (20Lb. and 87 Bright),Universal,White,3.05,5.38,011,Paper,02,Office Supplies
+101,Logitech K350 2.4Ghz Wireless Keyboard,Logitech,Amber,44.3,46.19,012,Accessories,03,Technology
+102,"Deflect-o DuraMat Lighweight, Studded, Beveled Mat for Low Pile Carpeting",Deflect-o,Silver,35.4,39.64,006,Furnishings,01,Furniture
+103,"Avery Trapezoid Ring Binder, 3"" Capacity, Black, 1040 sheets",Avery,Black,20.9,24.77,009,Binders,02,Office Supplies
+104,Memorex Mini Travel Drive 8 GB USB 2.0 Flash Drive,Memorex,White,7.06,9.73,012,Accessories,03,Technology
+105,Speck Products Candyshell Flip Case,Speck,Blue,17.01,23.62,008,Phones,03,Technology
+106,Newell Chalk Holder,Newell,Amber,2.23,3.97,007,Art,02,Office Supplies
+107,Logitech Gaming G510s - Keyboard,Logitech,Ruby,54.39,76.22,012,Accessories,03,Technology
+108,Magnifier Swing Arm Lamp,Magnifier,Ruby,15.53,20.98,006,Furnishings,01,Furniture
+109,"Hunt PowerHouse Electric Pencil Sharpener, Blue",Hunt,Blue,26.59,36.77,007,Art,02,Office Supplies
+110,"Avery Durable Plastic 1"" Binders",Avery,White,2.32,3.42,009,Binders,02,Office Supplies
+111,"OIC Colored Binder Clips, Assorted Sizes",OIC,Amber,1.83,3.17,014,Fasteners,02,Office Supplies
+112,"Redi-Strip #10 Envelopes, 4 1/8 x 9 1/2",Redi-Strip,Silver,1.53,2.66,013,Envelopes,02,Office Supplies
+113,Xerox 1921,Xerox,Black,5.49,7.99,011,Paper,02,Office Supplies
+114,"Tyvek Top-Opening Peel & Seel Envelopes, Plain White",Tyvek,Blue,14.41,23.78,013,Envelopes,02,Office Supplies
+115,Hon Racetrack Conference Tables,Hon,Amber,129.73,180.18,004,Tables,01,Furniture
+116,GBC DocuBind 300 Electric Binding Machine,GBC,Ruby,273.51,295.01,009,Binders,02,Office Supplies
+117,Artistic Insta-Plaque,Artistic,Gold,9.56,15.68,006,Furnishings,01,Furniture
+118,"Companion Letter/Legal File, Black",Companion,Black,27.19,35.98,005,Storage,02,Office Supplies
+119,Globe Weis Peel & Seel First Class Envelopes,Globe,Ruby,7.03,12.52,013,Envelopes,02,Office Supplies
+120,KLD Oscar II Style Snap-on Ultra Thin Side Flip Synthetic Leather Cover Case for HTC One HTC M7,KLD,Silver,6.9,9.72,008,Phones,03,Technology
+121,Global Deluxe High-Back Manager's Chair,Global,Ruby,203.05,247.58,002,Chairs,01,Furniture
+122,Bevis 44 x 96 Conference Tables,Bevis,Black,117.12,162.66,004,Tables,01,Furniture
+123,"Avery Durable Slant Ring Binders, No Labels",Avery,Ruby,2.11,2.49,009,Binders,02,Office Supplies
+124,"Trav-L-File Heavy-Duty Shuttle II, Black",Trav-L-File,White,30.5,39.79,005,Storage,02,Office Supplies
+125,"Global Task Chair, Black",Global,Black,27.78,38.59,002,Chairs,01,Furniture
+126,Eldon Cleatmat Plus Chair Mats for High Pile Carpets,Eldon,Black,46.95,65.21,006,Furnishings,01,Furniture
+127,Anker 36W 4-Port USB Wall Charger Travel Power Adapter for iPhone 5s 5c 5,Anker,Ruby,14.39,15.45,008,Phones,03,Technology
+128,Xerox 1916,Xerox,White,24.47,41.6,011,Paper,02,Office Supplies
+129,Staples,Staples,White,2.15,3.51,014,Fasteners,02,Office Supplies
+130,Xerox 195,Xerox,Ruby,3.47,6.09,011,Paper,02,Office Supplies
+131,Xerox 1880,Xerox,Blue,18.78,34.65,011,Paper,02,Office Supplies
+132,"Sanford Colorific Colored Pencils, 12/Box",Sanford,Black,2.02,2.81,007,Art,02,Office Supplies
+133,Ideal Clamps,Ideal,White,1.03,1.78,014,Fasteners,02,Office Supplies
+134,GBC Wire Binding Strips,GBC,White,10.94,15.19,009,Binders,02,Office Supplies
+135,Fiskars Softgrip Scissors,Fiskars,Black,7.91,10.98,015,Supplies,02,Office Supplies
+136,Newell 343,Newell,Silver,2.15,2.72,007,Art,02,Office Supplies
+137,Convenience Packs of Business Envelopes,Convenience,White,1.92,3.26,013,Envelopes,02,Office Supplies
+138,Xerox 1911,Xerox,Silver,24.91,46.43,011,Paper,02,Office Supplies
+139,Sanyo 2.5 Cubic Foot Mid-Size Office Refrigerators,Sanyo,Blue,207.06,263.35,010,Appliances,02,Office Supplies
+140,"Seth Thomas 14"" Putty-Colored Wall Clock",Seth,White,20.24,27.53,006,Furnishings,01,Furniture
+141,Plantronics Cordless Phone Headset with In-line Volume - M214C,Plantronics,Silver,25.51,33.66,008,Phones,03,Technology
+142,Anker Astro 15000mAh USB Portable Charger,Anker,Amber,33.22,46.14,008,Phones,03,Technology
+143,GBC Prestige Therm-A-Bind Covers,GBC,Blue,18.18,27.54,009,Binders,02,Office Supplies
+144,Belkin 7 Outlet SurgeMaster Surge Protector with Phone Protection,Belkin,Blue,28.03,31.58,010,Appliances,02,Office Supplies
+145,Jabra BIZ 2300 Duo QD Duo Corded Headset,Jabra,Silver,93.97,101.59,008,Phones,03,Technology
+146,Southworth 25% Cotton Antique Laid Paper & Envelopes,Southworth,White,4.59,7.7,011,Paper,02,Office Supplies
+147,Xerox 1883,Xerox,Silver,14.25,23.81,011,Paper,02,Office Supplies
+148,"Tenex Personal Project File with Scoop Front Design, Black",Tenex,White,9.98,12.94,005,Storage,02,Office Supplies
+149,Newell 311,Newell,Gold,1.61,2.05,007,Art,02,Office Supplies
+150,Avery 519,Avery,Silver,3.87,6.74,003,Labels,02,Office Supplies
+151,Avaya 5420 Digital phone,Avaya,White,101.24,128.24,008,Phones,03,Technology
+152,Xerox 1920,Xerox,Black,3.29,5.98,011,Paper,02,Office Supplies
+153,Lenovo 17-Key USB Numeric Keypad,Lenovo,Gold,26.51,28.24,012,Accessories,03,Technology
+154,Staple envelope,Staple,Blue,5.5,9.92,013,Envelopes,02,Office Supplies
+155,Wilson Jones International Size A4 Ring Binders,Wilson,Amber,9.0,9.71,009,Binders,02,Office Supplies
+156,BIC Brite Liner Highlighters,BIC,White,2.4,3.74,007,Art,02,Office Supplies
+157,Lexmark MX611dhe Monochrome Laser Printer,Lexmark,Blue,673.19,934.99,016,Machines,03,Technology
+158,Space Solutions HD Industrial Steel Shelving.,Space,Silver,111.52,112.42,005,Storage,02,Office Supplies
+159,SAFCO Arco Folding Chair,SAFCO,Amber,196.1,218.35,002,Chairs,01,Furniture
+160,Sanford Liquid Accent Highlighters,Sanford,Ruby,4.21,6.23,007,Art,02,Office Supplies
+161,Kensington 7 Outlet MasterPiece Power Center,Kensington,Gold,126.37,137.3,010,Appliances,02,Office Supplies
+162,JBL Micro Wireless Portable Bluetooth Speaker,JBL,White,44.99,45.87,008,Phones,03,Technology
+163,"Adams Phone Message Book, Professional, 400 Message Capacity, 5 3/6” x 11”",Adams,Gold,3.7,6.78,011,Paper,02,Office Supplies
+164,Xerox 1913,Xerox,Black,28.85,50.91,011,Paper,02,Office Supplies
+165,"Global Value Steno Chair, Gray",Global,Blue,45.55,51.28,002,Chairs,01,Furniture
+166,Kensington 7 Outlet MasterPiece HOMEOFFICE Power Control Center,Kensington,Black,91.78,118.63,010,Appliances,02,Office Supplies
+167,Avery 51,Avery,Black,3.4,5.98,003,Labels,02,Office Supplies
+168,"Acco 7-Outlet Masterpiece Power Center, Wihtout Fax/Phone Line Protection",Acco,Black,85.11,98.05,010,Appliances,02,Office Supplies
+169,"Padded Folding Chairs, Black, 4/Carton",Padded,Black,58.31,61.0,002,Chairs,01,Furniture
+170,Acme Rosewood Handle Letter Opener,Acme,Ruby,2.62,3.64,015,Supplies,02,Office Supplies
+171,"Sanford Colorific Eraseable Coloring Pencils, 12 Count",Sanford,Silver,1.87,3.06,007,Art,02,Office Supplies
+172,"Tenex File Box, Personal Filing Tote with Lid, Black",Tenex,Silver,11.48,14.09,005,Storage,02,Office Supplies
+173,Imation Secure+ Hardware Encrypted USB 2.0 Flash Drive; 16GB,Imation,White,47.44,60.22,012,Accessories,03,Technology
+174,AT&T TR1909W,AT&T,Ruby,93.23,115.91,008,Phones,03,Technology
+175,Nokia Lumia 521 (T-Mobile),Nokia,Amber,21.59,25.79,008,Phones,03,Technology
+176,HP Standard 104 key PS/2 Keyboard,HP,Amber,10.88,13.78,012,Accessories,03,Technology
+177,Avery Poly Binder Pockets,Avery,Ruby,1.86,2.3,009,Binders,02,Office Supplies
+178,SanDisk Ultra 32 GB MicroSDHC Class 10 Memory Card,SanDisk,Silver,19.23,20.09,012,Accessories,03,Technology
+179,"Personal Filing Tote with Lid, Black/Gray",Personal,White,11.17,14.81,005,Storage,02,Office Supplies
+180,"Atlantic Metals Mobile 4-Shelf Bookcases, Custom Colors",Atlantic,Gold,138.24,192.0,001,Bookcases,01,Furniture
+181,I Need's 3d Hello Kitty Hybrid Silicone Case Cover for HTC One X 4g with 3d Hello Kitty Stylus Pen Green/pink,I,Ruby,8.61,10.44,008,Phones,03,Technology
+182,Xerox 205,Xerox,Amber,3.37,6.26,011,Paper,02,Office Supplies
+183,4009 Highlighters by Sanford,4009,Gold,2.67,3.89,007,Art,02,Office Supplies
+184,"Binney & Smith Crayola Metallic Colored Pencils, 8-Color Set",Binney,Gold,3.1,4.44,007,Art,02,Office Supplies
+185,"Binney & Smith inkTank Erasable Desk Highlighter, Chisel Tip, Yellow, 12/Box",Binney,Black,1.49,2.21,007,Art,02,Office Supplies
+186,Decoflex Hanging Personal Folder File,Decoflex,Silver,11.41,15.42,005,Storage,02,Office Supplies
+187,"Pressboard Covers with Storage Hooks, 9 1/2"" x 11"", Light Blue",Pressboard,Blue,1.68,2.33,009,Binders,02,Office Supplies
+188,"Wirebound Message Books, 5-1/2 x 4 Forms, 2 or 4 Forms per Page",Wirebound,Amber,3.41,6.02,011,Paper,02,Office Supplies
+189,Southworth 25% Cotton Linen-Finish Paper & Envelopes,Southworth,Blue,4.98,8.34,011,Paper,02,Office Supplies
+190,BoxOffice By Design Rectangular and Half-Moon Meeting Room Tables,BoxOffice,Blue,81.9,113.75,004,Tables,01,Furniture
+191,"Bravo II Megaboss 12-Amp Hard Body Upright, Replacement Belts, 2 Belts per Pack",Bravo,Amber,2.31,3.03,010,Appliances,02,Office Supplies
+192,Eureka Sanitaire Commercial Upright,Eureka,Gold,122.63,127.04,010,Appliances,02,Office Supplies
+193,"Eldon 200 Class Desk Accessories, Burgundy",Eldon,Ruby,3.64,5.43,006,Furnishings,01,Furniture
+194,Nortel Business Series Terminal T7208 Digital phone,Nortel,Ruby,100.07,111.19,008,Phones,03,Technology
+195,"Tennsco Lockers, Gray",Tennsco,Amber,13.18,18.31,005,Storage,02,Office Supplies
+196,Panasonic KX-TG6844B Expandable Digital Cordless Telephone,Panasonic,Blue,48.17,51.59,008,Phones,03,Technology
+197,"Advantus Push Pins, Aluminum Head",Advantus,Gold,4.01,5.81,014,Fasteners,02,Office Supplies
+198,"Gould Plastics 18-Pocket Panel Bin, 34w x 5-1/4d x 20-1/2h",Gould,White,59.13,82.13,005,Storage,02,Office Supplies
+199,Memorex Micro Travel Drive 8 GB,Memorex,Ruby,7.15,11.5,012,Accessories,03,Technology
+200,Avery 505,Avery,Gold,7.4,13.32,003,Labels,02,Office Supplies
+201,O'Sullivan 2-Door Barrister Bookcase in Odessa Pine,O'Sullivan,Ruby,139.35,157.63,001,Bookcases,01,Furniture
+202,Cisco 9971 IP Video Phone Charcoal,Cisco,Blue,237.6,266.75,016,Machines,03,Technology
+203,Sony Micro Vault Click 16 GB USB 2.0 Flash Drive,Sony,Black,42.55,51.36,012,Accessories,03,Technology
+204,Adtran 1202752G1,Adtran,Gold,93.23,110.59,008,Phones,03,Technology
+205,OIC Bulk Pack Metal Binder Clips,OIC,Ruby,1.88,3.07,014,Fasteners,02,Office Supplies
+206,"While You Were Out Pads, 50 per Pad, 4 x 5 1/4, Green Cycle",While,Black,2.41,3.86,011,Paper,02,Office Supplies
+207,"Executive Impressions 14"" Two-Color Numerals Wall Clock",Executive,Gold,13.4,19.31,006,Furnishings,01,Furniture
+208,Swingline SM12-08 MicroCut Jam Free Shredder,Swingline,White,130.7,181.53,016,Machines,03,Technology
+209,Stanley Bostitch Contemporary Electric Pencil Sharpeners,Stanley,Black,12.23,14.48,007,Art,02,Office Supplies
+210,"Sanford Uni-Blazer View Highlighters, Chisel Tip, Yellow",Sanford,Gold,1.23,2.2,007,Art,02,Office Supplies
+211,Bevis 36 x 72 Conference Tables,Bevis,White,97.1,108.31,004,Tables,01,Furniture
+212,Rogers Deluxe File Chest,Rogers,White,14.53,20.18,005,Storage,02,Office Supplies
+213,Global Low Back Tilter Chair,Global,Gold,59.9,83.19,002,Chairs,01,Furniture
+214,"Global Push Button Manager's Chair, Indigo",Global,Ruby,43.23,49.68,002,Chairs,01,Furniture
+215,GBC Instant Index System for Binding Systems,GBC,White,2.73,3.79,009,Binders,02,Office Supplies
+216,Bush Advantage Collection Round Conference Table,Bush,Ruby,167.95,179.03,004,Tables,01,Furniture
+217,Bretford Rectangular Conference Table Tops,Bretford,Gold,203.41,282.51,004,Tables,01,Furniture
+218,"Tenex Contemporary Contur Chairmats for Low and Medium Pile Carpet, Computer, 39"" x 49""",Tenex,Silver,86.02,101.08,006,Furnishings,01,Furniture
+219,Logitech P710e Mobile Speakerphone,Logitech,Blue,208.57,248.7,012,Accessories,03,Technology
+220,Xerox 4200 Series MultiUse Premium Copy Paper (20Lb. and 84 Bright),Xerox,White,2.9,4.65,011,Paper,02,Office Supplies
+221,Xerox 1957,Xerox,Ruby,3.3,5.64,011,Paper,02,Office Supplies
+222,Luxo Professional Fluorescent Magnifier Lamp with Clamp-Mount Base,Luxo,White,155.28,167.87,006,Furnishings,01,Furniture
+223,Staple-based wall hangings,Staple-based,Ruby,4.84,6.81,006,Furnishings,01,Furniture
+224,PureGear Roll-On Screen Protector,PureGear,Black,10.39,16.82,008,Phones,03,Technology
+225,KI Conference Tables,KI,Blue,35.04,48.66,004,Tables,01,Furniture
+226,Eldon 100 Class Desk Accessories,Eldon,Ruby,1.45,2.02,006,Furnishings,01,Furniture
+227,Safco Steel Mobile File Cart,Safco,Black,62.52,75.95,005,Storage,02,Office Supplies
+228,"Adams Telephone Message Book w/Frequently-Called Numbers Space, 400 Messages per Book",Adams,Black,3.99,7.98,011,Paper,02,Office Supplies
+229,Honeywell Enviracaire Portable HEPA Air Cleaner for 17' x 22' Room,Honeywell,Black,201.44,282.61,010,Appliances,02,Office Supplies
+230,"Global Leather Highback Executive Chair with Pneumatic Height Adjustment, Black",Global,Silver,146.72,153.57,002,Chairs,01,Furniture
+231,"Wirebound Message Books, Two 4 1/4"" x 5"" Forms per Page",Wirebound,Ruby,4.03,7.31,011,Paper,02,Office Supplies
+232,"Fellowes Personal Hanging Folder Files, Navy",Fellowes,Black,9.67,11.86,005,Storage,02,Office Supplies
+233,Tyvek Side-Opening Peel & Seel Expanding Envelopes,Tyvek,Blue,49.76,90.48,013,Envelopes,02,Office Supplies
+234,"Belkin 19"" Vented Equipment Shelf, Black",Belkin,White,32.52,45.17,005,Storage,02,Office Supplies
+235,Logitech Mobile Speakerphone P710e - speaker phone,Logitech,Amber,98.54,112.75,008,Phones,03,Technology
+236,Sabrent 4-Port USB 2.0 Hub,Sabrent,White,4.48,6.43,012,Accessories,03,Technology
+237,Safco Industrial Shelving,Safco,Gold,45.81,63.62,005,Storage,02,Office Supplies
+238,Acco 3-Hole Punch,Acco,Amber,2.28,3.82,009,Binders,02,Office Supplies
+239,Eureka Disposable Bags for Sanitaire Vibra Groomer I Upright Vac,Eureka,White,0.58,0.81,010,Appliances,02,Office Supplies
+240,Xerox WorkCentre 6505DN Laser Multifunction Printer,Xerox,White,259.19,359.99,016,Machines,03,Technology
+241,Cisco Small Business SPA 502G VoIP phone,Cisco,Ruby,74.88,80.19,008,Phones,03,Technology
+242,Microsoft Sculpt Comfort Mouse,Microsoft,White,22.37,37.48,012,Accessories,03,Technology
+243,"Quartet Omega Colored Chalk, 12/Pack",Quartet,Gold,3.1,5.37,007,Art,02,Office Supplies
+244,Bagged Rubber Bands,Bagged,White,1.21,1.22,014,Fasteners,02,Office Supplies
+245,Safco Commercial Shelving,Safco,Gold,31.66,43.97,005,Storage,02,Office Supplies
+246,"Recycled Interoffice Envelopes with String and Button Closure, 10 x 13",Recycled,Gold,11.99,21.59,013,Envelopes,02,Office Supplies
+247,Adjustable Depth Letter/Legal Cart,Adjustable,White,128.84,171.78,005,Storage,02,Office Supplies
+248,Logitech 910-002974 M325 Wireless Mouse for Web Scrolling,Logitech,Black,16.79,27.11,012,Accessories,03,Technology
+249,Regeneration Desk Collection,Regeneration,Silver,0.99,1.71,006,Furnishings,01,Furniture
+250,Presstex Flexible Ring Binders,Presstex,Blue,2.27,3.09,009,Binders,02,Office Supplies
+251,"Ampad Gold Fibre Wirebound Steno Books, 6"" x 9"", Gregg Ruled",Ampad,Silver,2.38,4.27,011,Paper,02,Office Supplies
+252,Newell 330,Newell,White,4.43,5.44,007,Art,02,Office Supplies
+253,"Post-it “Important Message” Note Pad, Neon Colors, 50 Sheets/Pad",Post-it,Silver,3.79,6.96,011,Paper,02,Office Supplies
+254,"Adams Write n' Stick Phone Message Book, 11"" X 5 1/4"", 200 Messages",Adams,Blue,3.07,5.11,011,Paper,02,Office Supplies
+255,Eldon Simplefile Box Office,Eldon,Gold,8.96,11.53,005,Storage,02,Office Supplies
+256,Avery 489,Avery,White,5.38,9.96,003,Labels,02,Office Supplies
+257,Round Ring Binders,Round,White,0.77,1.07,009,Binders,02,Office Supplies
+258,Bose SoundLink Bluetooth Speaker,Bose,Blue,105.47,159.2,008,Phones,03,Technology
+259,"Bevis Round Bullnose 29"" High Table Top",Bevis,Gold,136.35,189.37,004,Tables,01,Furniture
+260,Microsoft Arc Touch Mouse,Microsoft,Blue,38.37,51.39,012,Accessories,03,Technology
+261,Xerox 216,Xerox,White,3.37,5.68,011,Paper,02,Office Supplies
+262,GBC VeloBinder Electric Binding Machine,GBC,Ruby,23.81,33.07,009,Binders,02,Office Supplies
+263,Premier Automatic Letter Opener,Premier,Gold,145.87,202.6,015,Supplies,02,Office Supplies
+264,Advantus SlideClip Paper Clips,Advantus,Amber,1.77,3.09,014,Fasteners,02,Office Supplies
+265,Avery 512,Avery,Blue,1.53,2.64,003,Labels,02,Office Supplies
+266,Logitech Wireless Gaming Headset G930,Logitech,Amber,100.79,137.13,012,Accessories,03,Technology
+267,"Bush Westfield Collection Bookcases, Medium Cherry Finish",Bush,Silver,32.1,44.59,001,Bookcases,01,Furniture
+268,"Howard Miller 13"" Diameter Goldtone Round Wall Clock",Howard,Silver,27.69,38.6,006,Furnishings,01,Furniture
+269,Global Deluxe Office Fabric Chairs,Global,White,70.07,83.56,002,Chairs,01,Furniture
+270,Eldon ClusterMat Chair Mat with Cordless Antistatic Protection,Eldon,Black,48.04,66.72,006,Furnishings,01,Furniture
+271,Ibico Laser Imprintable Binding System Covers,Ibico,Gold,28.3,32.36,009,Binders,02,Office Supplies
+272,"Vinyl Coated Wire Paper Clips in Organizer Box, 800/Box",Vinyl,Gold,6.08,10.21,014,Fasteners,02,Office Supplies
+273,Xerox 223,Xerox,Silver,3.37,6.48,011,Paper,02,Office Supplies
+274,"Tennsco Stur-D-Stor Boltless Shelving, 5 Shelves, 24"" Deep, Sand",Tennsco,Blue,95.65,132.85,005,Storage,02,Office Supplies
+275,Xerox 1939,Xerox,Black,9.86,18.97,011,Paper,02,Office Supplies
+276,"Floodlight Indoor Halogen Bulbs, 1 Bulb per Pack, 60 Watts",Floodlight,Gold,9.89,18.11,006,Furnishings,01,Furniture
+277,Avery Premier Heavy-Duty Binder with Round Locking Rings,Avery,Amber,7.71,9.11,009,Binders,02,Office Supplies
+278,BPI Conference Tables,BPI,Amber,62.09,86.23,004,Tables,01,Furniture
+279,Electrix 20W Halogen Replacement Bulb for Zoom-In Desk Lamp,Electrix,Silver,6.97,12.99,006,Furnishings,01,Furniture
+280,Newell 350,Newell,Blue,2.33,3.12,007,Art,02,Office Supplies
+281,"GBC Clear Cover, 8-1/2 x 11, unpunched, 25 covers per pack",GBC,Black,8.19,9.1,009,Binders,02,Office Supplies
+282,Boston Heavy-Duty Trimline Electric Pencil Sharpeners,Boston,Ruby,34.22,46.66,007,Art,02,Office Supplies
+283,Faber Castell Col-Erase Pencils,Faber,Blue,2.89,4.65,007,Art,02,Office Supplies
+284,C-Line Cubicle Keepers Polyproplyene Holder With Velcro Backings,C-Line,Ruby,2.89,4.42,006,Furnishings,01,Furniture
+285,Hon 4070 Series Pagoda Armless Upholstered Stacking Chairs,Hon,Amber,207.13,247.97,002,Chairs,01,Furniture
+286,"Eldon Expressions Desk Accessory, Wood Photo Frame, Mahogany",Eldon,Silver,9.46,13.14,006,Furnishings,01,Furniture
+287,Avery 509,Avery,Amber,1.41,2.49,003,Labels,02,Office Supplies
+288,"Deflect-o SuperTray Unbreakable Stackable Tray, Letter, Black",Deflect-o,Ruby,16.63,24.32,006,Furnishings,01,Furniture
+289,AT&T 1070 Corded Phone,AT&T,Silver,78.04,89.19,008,Phones,03,Technology
+290,Xerox 21,Xerox,Silver,3.37,5.18,011,Paper,02,Office Supplies
+291,"Boston School Pro Electric Pencil Sharpener, 1670",Boston,Gold,22.62,27.3,007,Art,02,Office Supplies
+292,DMI Arturo Collection Mission-style Design Wood Chair,DMI,Gold,111.73,124.86,002,Chairs,01,Furniture
+293,Canon imageCLASS MF7460 Monochrome Digital Laser Multifunction Copier,Canon,Black,998.0,1995.99,016,Machines,03,Technology
+294,NETGEAR N750 Dual Band Wi-Fi Gigabit Router,NETGEAR,Silver,57.6,85.91,012,Accessories,03,Technology
+295,OIC Binder Clips,OIC,Gold,1.79,3.37,014,Fasteners,02,Office Supplies
+296,Logitech Wireless Headset h800,Logitech,Ruby,64.99,87.49,012,Accessories,03,Technology
+297,Telescoping Adjustable Floor Lamp,Telescoping,Silver,10.36,14.39,006,Furnishings,01,Furniture
+298,Aastra 57i VoIP phone,Aastra,Amber,119.59,141.72,008,Phones,03,Technology
+299,"File Shuttle II and Handi-File, Black",File,Ruby,25.42,33.09,005,Storage,02,Office Supplies
+300,Hon 2090 “Pillow Soft” Series Mid Back Swivel/Tilt Chairs,Hon,Black,158.47,220.1,002,Chairs,01,Furniture
+301,Round Specialty Laser Printer Labels,Round,White,6.64,10.8,003,Labels,02,Office Supplies
+302,GBC Premium Transparent Covers with Diagonal Lined Pattern,GBC,Gold,10.91,11.65,009,Binders,02,Office Supplies
+303,AT&T 841000 Phone,AT&T,Blue,51.75,57.66,008,Phones,03,Technology
+304,Ibico Recycled Grain-Textured Covers,Ibico,Ruby,17.27,17.7,009,Binders,02,Office Supplies
+305,Wilson Jones Custom Binder Spines & Labels,Wilson,Gold,1.35,1.88,009,Binders,02,Office Supplies
+306,Storex Dura Pro Binders,Storex,White,3.21,3.92,009,Binders,02,Office Supplies
+307,Hewlett Packard LaserJet 3310 Copier,Hewlett,Silver,311.99,495.78,017,Copiers,03,Technology
+308,Avery Non-Stick Binders,Avery,Ruby,2.45,3.06,009,Binders,02,Office Supplies
+309,Tuff Stuff Recycled Round Ring Binders,Tuff,Silver,2.46,3.5,009,Binders,02,Office Supplies
+310,Hon 5100 Series Wood Tables,Hon,White,165.19,229.43,004,Tables,01,Furniture
+311,"OIC Binder Clips, Mini, 1/4"" Capacity, Black",OIC,Silver,0.66,1.2,014,Fasteners,02,Office Supplies
+312,Newell 314,Newell,Blue,4.18,4.93,007,Art,02,Office Supplies
+313,"Square Credit Card Reader, 4 1/2"" x 4 1/2"" x 1"", White",Square,Silver,5.29,7.33,008,Phones,03,Technology
+314,"BIC Brite Liner Highlighters, Chisel Tip",BIC,Blue,4.41,5.86,007,Art,02,Office Supplies
+315,Xerox 1881,Xerox,Silver,6.51,11.96,011,Paper,02,Office Supplies
+316,Acco Hanging Data Binders,Acco,Blue,1.98,2.47,009,Binders,02,Office Supplies
+317,GBC DocuBind P400 Electric Binding System,GBC,Silver,479.07,665.37,009,Binders,02,Office Supplies
+318,Sauder Barrister Bookcases,Sauder,Silver,33.96,47.17,001,Bookcases,01,Furniture
+319,"#10 Gummed Flap White Envelopes, 100/Box",#10,White,2.23,3.75,013,Envelopes,02,Office Supplies
+320,"Dixon Prang Watercolor Pencils, 10-Color Set with Brush",Dixon,Black,2.51,4.1,007,Art,02,Office Supplies
+321,"Adams Phone Message Book, 200 Message Capacity, 8 1/16” x 11”",Adams,Amber,3.72,6.88,011,Paper,02,Office Supplies
+322,Belkin 8 Outlet SurgeMaster II Gold Surge Protector with Phone Protection,Belkin,Ruby,59.93,80.98,010,Appliances,02,Office Supplies
+323,"Avery Address/Shipping Labels for Typewriters, 4"" x 2""",Avery,Gold,5.38,9.91,003,Labels,02,Office Supplies
+324,Global Ergonomic Managers Chair,Global,White,133.93,154.07,002,Chairs,01,Furniture
+325,Newell 333,Newell,Gold,2.06,2.63,007,Art,02,Office Supplies
+326,Eldon Wave Desk Accessories,Eldon,Gold,2.75,4.37,006,Furnishings,01,Furniture
+327,Wilson Jones “Snap” Scratch Pad Binder Tool for Ring Binders,Wilson,Ruby,3.19,4.59,009,Binders,02,Office Supplies
+328,Staple remover,Staple,White,3.92,4.31,015,Supplies,02,Office Supplies
+329,Pizazz Global Quick File,Pizazz,Silver,10.78,14.72,005,Storage,02,Office Supplies
+330,Xerox 1930,Xerox,Blue,3.3,5.78,011,Paper,02,Office Supplies
+331,File Shuttle I and Handi-File,File,Silver,16.25,20.21,005,Storage,02,Office Supplies
+332,NETGEAR AC1750 Dual Band Gigabit Smart WiFi Router,NETGEAR,Amber,105.59,145.77,012,Accessories,03,Technology
+333,Newell 324,Newell,Amber,8.32,11.45,007,Art,02,Office Supplies
+334,Microsoft Natural Keyboard Elite,Microsoft,Black,50.9,51.62,012,Accessories,03,Technology
+335,Xerox 1960,Xerox,Black,17.04,27.49,011,Paper,02,Office Supplies
+336,"Office Impressions End Table, 20-1/2""H x 24""W x 20""D",Office,White,181.62,252.25,004,Tables,01,Furniture
+337,Holmes Odor Grabber,Holmes,Ruby,9.66,11.92,010,Appliances,02,Office Supplies
+338,Akro-Mils 12-Gallon Tote,Akro-Mils,Black,7.05,8.71,005,Storage,02,Office Supplies
+339,"GBC Twin Loop Wire Binding Elements, 9/16"" Spine, Black",GBC,Ruby,5.54,7.7,009,Binders,02,Office Supplies
+340,Southworth Structures Collection,Southworth,Amber,3.64,7.28,011,Paper,02,Office Supplies
+341,"Square Ring Data Binders, Rigid 75 Pt. Covers, 11"" x 14-7/8""",Square,Ruby,10.73,15.2,009,Binders,02,Office Supplies
+342,Sony 32GB Class 10 Micro SDHC R40 Memory Card,Sony,Amber,16.55,20.95,012,Accessories,03,Technology
+343,"Hon Practical Foundations 30 x 60 Training Table, Light Gray/Charcoal",Hon,Silver,177.49,197.04,004,Tables,01,Furniture
+344,Logitech Media Keyboard K200,Logitech,Gold,28.34,31.49,012,Accessories,03,Technology
+345,Lexmark MarkNet N8150 Wireless Print Server,Lexmark,Black,86.82,120.58,016,Machines,03,Technology
+346,3M Hangers With Command Adhesive,3M,Ruby,2.18,3.27,006,Furnishings,01,Furniture
+347,Crayola Colored Pencils,Crayola,White,2.2,3.02,007,Art,02,Office Supplies
+348,"Angle-D Binders with Locking Rings, Label Holders",Angle-D,Blue,3.87,4.71,009,Binders,02,Office Supplies
+349,Nortel Meridian M3904 Professional Digital phone,Nortel,Silver,109.33,138.59,008,Phones,03,Technology
+350,Canon PC1080F Personal Copier,Canon,Gold,365.99,545.45,017,Copiers,03,Technology
+351,Wilson Jones Century Plastic Molded Ring Binders,Wilson,Blue,11.01,12.16,009,Binders,02,Office Supplies
+352,Tuf-Vin Binders,Tuf-Vin,Blue,16.74,25.75,009,Binders,02,Office Supplies
+353,2300 Heavy-Duty Transfer File Systems by Perma,2300,Blue,20.23,21.55,005,Storage,02,Office Supplies
+354,Xerox 1958,Xerox,Ruby,3.37,6.48,011,Paper,02,Office Supplies
+355,"Acme 10"" Easy Grip Assistive Scissors",Acme,Black,12.27,17.26,015,Supplies,02,Office Supplies
+356,Super Decoflex Portable Personal File,Super,Silver,10.79,13.83,005,Storage,02,Office Supplies
+357,"Contico 72""H Heavy-Duty Storage System",Contico,White,26.92,37.39,005,Storage,02,Office Supplies
+358,Sony 64GB Class 10 Micro SDHC R40 Memory Card,Sony,Ruby,28.43,33.32,012,Accessories,03,Technology
+359,Xerox 1974,Xerox,Blue,3.05,5.74,011,Paper,02,Office Supplies
+360,"Avery Hi-Liter EverBold Pen Style Fluorescent Highlighters, 4/Pack",Avery,Silver,4.88,7.09,007,Art,02,Office Supplies
+361,Staple holder,Staple,Blue,7.9,10.17,010,Appliances,02,Office Supplies
+362,Sharp AL-1530CS Digital Copier,Sharp,Black,254.99,376.46,017,Copiers,03,Technology
+363,"Wirebound Message Book, 4 per Page",Wirebound,Black,2.77,5.27,011,Paper,02,Office Supplies
+364,"Bevis Round Conference Table Top, X-Base",Bevis,Black,96.17,133.57,004,Tables,01,Furniture
+365,"Wirebound Service Call Books, 5 1/2"" x 4""",Wirebound,Amber,5.03,9.68,011,Paper,02,Office Supplies
+366,Self-Adhesive Removable Labels,Self-Adhesive,Silver,1.64,3.15,003,Labels,02,Office Supplies
+367,Xerox 1908,Xerox,Silver,28.55,53.53,011,Paper,02,Office Supplies
+368,O'Sullivan 4-Shelf Bookcase in Odessa Pine,O'Sullivan,Gold,53.32,74.06,001,Bookcases,01,Furniture
+369,Novimex High-Tech Fabric Mesh Task Chair,Novimex,Ruby,41.52,57.67,002,Chairs,01,Furniture
+370,Xerox 191,Xerox,White,10.59,19.67,011,Paper,02,Office Supplies
+371,Bulldog Vacuum Base Pencil Sharpener,Bulldog,Black,8.75,10.67,007,Art,02,Office Supplies
+372,Bevis Steel Folding Chairs,Bevis,Silver,69.08,73.96,002,Chairs,01,Furniture
+373,Xerox 1987,Xerox,Blue,2.95,5.78,011,Paper,02,Office Supplies
+374,American Pencil,American,Amber,1.65,2.33,007,Art,02,Office Supplies
+375,"White Envelopes, White Envelopes with Clear Poly Window",White,Black,8.23,14.56,013,Envelopes,02,Office Supplies
+376,KeyTronic 6101 Series - Keyboard - Black,KeyTronic,White,23.36,36.07,012,Accessories,03,Technology
+377,"Westinghouse Mesh Shade Clip-On Gooseneck Lamp, Black",Westinghouse,White,10.46,14.14,006,Furnishings,01,Furniture
+378,Crate-A-Files,Crate-A-Files,Blue,8.07,9.81,005,Storage,02,Office Supplies
+379,Hon Multipurpose Stacking Arm Chairs,Hon,White,160.28,182.91,002,Chairs,01,Furniture
+380,Coloredge Poster Frame,Coloredge,Gold,8.66,14.2,006,Furnishings,01,Furniture
+381,GBC VeloBinder Manual Binding System,GBC,Blue,18.71,28.07,009,Binders,02,Office Supplies
+382,"Epson WorkForce WF-2530 All-in-One Printer, Copier Scanner",Epson,Black,39.89,69.99,016,Machines,03,Technology
+383,Design Ebony Sketching Pencil,Design,Gold,1.03,1.24,007,Art,02,Office Supplies
+384,GBC ProClick 150 Presentation Binding System,GBC,White,105.48,146.5,009,Binders,02,Office Supplies
+385,Woodgrain Magazine Files by Perma,Woodgrain,Amber,2.77,2.88,005,Storage,02,Office Supplies
+386,Letter Size Cart,Letter,White,101.43,139.4,005,Storage,02,Office Supplies
+387,Insertable Tab Post Binder Dividers,Insertable,Ruby,1.92,2.66,009,Binders,02,Office Supplies
+388,Belkin QODE FastFit Bluetooth Keyboard,Belkin,Black,53.28,55.07,012,Accessories,03,Technology
+389,"Canon Color ImageCLASS MF8580Cdw Wireless Laser All-In-One Printer, Copier, Scanner",Canon,Blue,321.59,335.99,016,Machines,03,Technology
+390,Xerox 1897,Xerox,Blue,2.54,4.23,011,Paper,02,Office Supplies
+391,Global Deluxe Steno Chair,Global,Amber,43.96,61.05,002,Chairs,01,Furniture
+392,Aluminum Document Frame,Aluminum,Amber,8.55,11.11,006,Furnishings,01,Furniture
+393,Fellowes Bankers Box Staxonsteel Drawer File/Stacking System,Fellowes,Silver,57.18,60.75,005,Storage,02,Office Supplies
+394,Eldon Mobile Mega Data Cart Mega Stackable Add-On Trays,Eldon,Black,16.79,23.65,005,Storage,02,Office Supplies
+395,"Xerox Color Copier Paper, 11"" x 17"", Ream",Xerox,Silver,12.33,21.99,011,Paper,02,Office Supplies
+396,Office Star - Ergonomically Designed Knee Chair,Office,Amber,49.72,69.05,002,Chairs,01,Furniture
+397,Avery 520,Avery,Blue,1.64,3.11,003,Labels,02,Office Supplies
+398,"GE General Purpose, Extra Long Life, Showcase & Floodlight Incandescent Bulbs",GE,Gold,1.54,2.27,006,Furnishings,01,Furniture
+399,Newell 345,Newell,Amber,14.68,18.31,007,Art,02,Office Supplies
+400,Fellowes Bankers Box Recycled Super Stor/Drawer,Fellowes,Blue,35.63,49.48,005,Storage,02,Office Supplies
+401,Boston 1645 Deluxe Heavier-Duty Electric Pencil Sharpener,Boston,White,32.11,39.74,007,Art,02,Office Supplies
+402,50 Colored Long Pencils,50,Blue,7.52,9.87,007,Art,02,Office Supplies
+403,Newell 342,Newell,Silver,2.33,3.28,007,Art,02,Office Supplies
+404,Belkin Grip Candy Sheer Case / Cover for iPhone 5 and 5S,Belkin,Ruby,6.5,8.12,008,Phones,03,Technology
+405,Deluxe Rollaway Locking File with Drawer,Deluxe,Ruby,299.43,398.06,005,Storage,02,Office Supplies
+406,Memorex Mini Travel Drive 16 GB USB 2.0 Flash Drive,Memorex,Gold,9.74,15.97,012,Accessories,03,Technology
+407,"Global Geo Office Task Chair, Gray",Global,Amber,50.61,70.29,002,Chairs,01,Furniture
+408,Hon 4700 Series Mobuis Mid-Back Task Chairs with Adjustable Arms,Hon,Ruby,281.22,315.93,002,Chairs,01,Furniture
+409,3M Office Air Cleaner,3M,Blue,16.89,25.98,010,Appliances,02,Office Supplies
+410,Logitech G700s Rechargeable Gaming Mouse,Logitech,Amber,57.99,93.59,012,Accessories,03,Technology
+411,Acco D-Ring Binder w/DublLock,Acco,Gold,5.46,7.59,009,Binders,02,Office Supplies
+412,Bush Advantage Collection Racetrack Conference Table,Bush,Silver,208.25,289.23,004,Tables,01,Furniture
+413,Poly Designer Cover & Back,Poly,White,9.87,12.91,009,Binders,02,Office Supplies
+414,Premier Electric Letter Opener,Premier,Gold,79.25,110.07,015,Supplies,02,Office Supplies
+415,"Fellowes Premier Superior Surge Suppressor, 10-Outlet, With Phone and Remote",Fellowes,Silver,36.2,44.26,010,Appliances,02,Office Supplies
+416,Bush Mission Pointe Library,Bush,Blue,120.78,124.81,001,Bookcases,01,Furniture
+417,Cardinal Hold-It CD Pocket,Cardinal,Gold,2.3,3.19,009,Binders,02,Office Supplies
+418,"Eaton Premium Continuous-Feed Paper, 25% Cotton, Letter Size, White, 1000 Shts/Box",Eaton,Gold,28.85,52.31,011,Paper,02,Office Supplies
+419,SAFCO Boltless Steel Shelving,SAFCO,Silver,73.64,102.28,005,Storage,02,Office Supplies
+420,"Sauder Mission Library with Doors, Fruitwood Finish",Sauder,Blue,67.33,93.52,001,Bookcases,01,Furniture
+421,Samsung Galaxy Note 3,Samsung,Silver,153.99,165.84,008,Phones,03,Technology
+422,"Decoflex Hanging Personal Folder File, Blue",Decoflex,Gold,11.26,14.8,005,Storage,02,Office Supplies
+423,"Recycled Desk Saver Line ""While You Were Out"" Book, 5 1/2"" X 4""",Recycled,White,4.83,8.95,011,Paper,02,Office Supplies
+424,Xerox 1912,Xerox,White,9.86,18.28,011,Paper,02,Office Supplies
+425,Cisco SPA525G2 IP Phone - Wireless,Cisco,Amber,14.76,16.42,008,Phones,03,Technology
+426,Prang Colored Pencils,Prang,Black,1.62,2.83,007,Art,02,Office Supplies
+427,"Fellowes Strictly Business Drawer File, Letter/Legal Size",Fellowes,Silver,123.95,135.73,005,Storage,02,Office Supplies
+428,Imation USB 2.0 Swivel Flash Drive USB flash drive - 4 GB - Pink,Imation,Ruby,2.39,3.03,012,Accessories,03,Technology
+429,Logitech G602 Wireless Gaming Mouse,Logitech,Gold,51.19,68.96,012,Accessories,03,Technology
+430,Alphabetical Labels for Top Tab Filing,Alphabetical,Gold,7.4,14.0,003,Labels,02,Office Supplies
+431,O'Sullivan Living Dimensions 2-Shelf Bookcases,O'Sullivan,White,76.37,106.07,001,Bookcases,01,Furniture
+432,iHome FM Clock Radio with Lightning Dock,iHome,Gold,52.49,53.84,008,Phones,03,Technology
+433,Apple iPhone 5S,Apple,White,398.99,445.63,008,Phones,03,Technology
+434,Square Credit Card Reader,Square,White,7.39,7.9,008,Phones,03,Technology
+435,Logitech M510 Wireless Mouse,Logitech,Amber,26.79,34.28,012,Accessories,03,Technology
+436,Fellowes Officeware Wire Shelving,Fellowes,Gold,59.03,81.99,005,Storage,02,Office Supplies
+437,Colored Envelopes,Colored,Silver,1.99,3.18,013,Envelopes,02,Office Supplies
+438,Sony Micro Vault Click 8 GB USB 2.0 Flash Drive,Sony,Black,40.41,44.82,012,Accessories,03,Technology
+439,Balt Solid Wood Rectangular Table,Balt,Silver,54.2,75.28,004,Tables,01,Furniture
+440,"Strathmore #10 Envelopes, Ultimate White",Strathmore,Ruby,26.88,52.71,013,Envelopes,02,Office Supplies
+441,Clear Mylar Reinforcing Strips,Clear,Black,9.91,13.02,009,Binders,02,Office Supplies
+442,"Howard Miller 14-1/2"" Diameter Chrome Round Wall Clock",Howard,Blue,43.48,56.44,006,Furnishings,01,Furniture
+443,Deflect-O Glasstique Clear Desk Accessories,Deflect-O,Silver,5.16,7.34,006,Furnishings,01,Furniture
+444,Vinyl Sectional Post Binders,Vinyl,Black,18.85,22.53,009,Binders,02,Office Supplies
+445,GBC Standard Therm-A-Bind Covers,GBC,Blue,13.46,13.71,009,Binders,02,Office Supplies
+446,Global Troy Executive Leather Low-Back Tilter,Global,Ruby,375.73,405.48,002,Chairs,01,Furniture
+447,Storex Flexible Poly Binders with Double Pockets,Storex,Black,0.86,1.2,009,Binders,02,Office Supplies
+448,"White Dual Perf Computer Printout Paper, 2700 Sheets, 1 Part, Heavyweight, 20 lbs., 14 7/8 x 11",White,Blue,20.9,37.92,011,Paper,02,Office Supplies
+449,Rogers Handheld Barrel Pencil Sharpener,Rogers,Silver,2.0,2.52,007,Art,02,Office Supplies
+450,Newell 344,Newell,Black,2.06,2.53,007,Art,02,Office Supplies
+451,Personal File Boxes with Fold-Down Carry Handle,Personal,Silver,11.69,14.8,005,Storage,02,Office Supplies
+452,Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind,Fellowes,Gold,635.5,885.59,009,Binders,02,Office Supplies
+453,Executive Impressions Supervisor Wall Clock,Executive,Black,28.63,41.3,006,Furnishings,01,Furniture
+454,SanDisk Cruzer 32 GB USB Flash Drive,SanDisk,Black,12.93,18.07,012,Accessories,03,Technology
+455,Newell 327,Newell,Blue,1.61,2.21,007,Art,02,Office Supplies
+456,Newell 317,Newell,Black,2.09,2.5,007,Art,02,Office Supplies
+457,Canon Image Class D660 Copier,Canon,Gold,323.99,565.7,017,Copiers,03,Technology
+458,Advantus Rolling Storage Box,Advantus,Ruby,12.52,15.88,005,Storage,02,Office Supplies
+459,Great White Multi-Use Recycled Paper (20Lb. and 84 Bright),Great,Ruby,3.29,5.31,011,Paper,02,Office Supplies
+460,Tennsco Single-Tier Lockers,Tennsco,Ruby,235.5,327.08,005,Storage,02,Office Supplies
+461,Carina Double Wide Media Storage Towers in Natural & Black,Carina,White,55.92,77.66,005,Storage,02,Office Supplies
+462,XtraLife ClearVue Slant-D Ring Binders by Cardinal,XtraLife,Amber,2.38,3.31,009,Binders,02,Office Supplies
+463,Motorola HK250 Universal Bluetooth Headset,Motorola,Silver,14.62,20.3,008,Phones,03,Technology
+464,Imation 16GB Mini TravelDrive USB 2.0 Flash Drive,Imation,Amber,19.55,29.62,012,Accessories,03,Technology
+465,Global Commerce Series High-Back Swivel/Tilt Chairs,Global,Amber,213.73,241.8,002,Chairs,01,Furniture
+466,Eldon Gobal File Keepers,Eldon,Gold,10.45,14.51,005,Storage,02,Office Supplies
+467,Martin Yale Chadless Opener Electric Letter Opener,Martin,Silver,545.11,757.1,015,Supplies,02,Office Supplies
+468,"White Business Envelopes with Contemporary Seam, Recycled White Business Envelopes",White,Ruby,5.47,9.91,013,Envelopes,02,Office Supplies
+469,Safco Contoured Stacking Chairs,Safco,Blue,178.8,211.03,002,Chairs,01,Furniture
+470,Tenex Chairmats For Use With Carpeted Floors,Tenex,Black,15.18,15.98,006,Furnishings,01,Furniture
+471,Panasonic KX-TG9471B,Panasonic,Amber,141.11,184.38,008,Phones,03,Technology
+472,Sterilite Officeware Hinged File Box,Sterilite,Ruby,7.65,9.88,005,Storage,02,Office Supplies
+473,"Premier Elliptical Ring Binder, Black",Premier,Gold,8.24,11.45,009,Binders,02,Office Supplies
+474,Cardinal Poly Pocket Divider Pockets for Ring Binders,Cardinal,Amber,1.85,2.69,009,Binders,02,Office Supplies
+475,Eureka The Boss Cordless Rechargeable Stick Vac,Eureka,Blue,37.22,49.91,010,Appliances,02,Office Supplies
+476,"Situations Contoured Folding Chairs, 4/Set",Situations,Gold,53.23,56.89,002,Chairs,01,Furniture
+477,Enermax Aurora Lite Keyboard,Enermax,Amber,43.76,78.15,012,Accessories,03,Technology
+478,LG Electronics Tone+ HBS-730 Bluetooth Headset,LG,Amber,42.85,50.25,008,Phones,03,Technology
+479,SanDisk Cruzer 64 GB USB Flash Drive,SanDisk,Amber,25.42,34.82,012,Accessories,03,Technology
+480,Xblue XB-1670-86 X16 Small Office Telephone - Titanium,Xblue,Gold,94.49,120.95,008,Phones,03,Technology
+481,"Deflect-o EconoMat Studded, No Bevel Mat for Low Pile Carpeting",Deflect-o,Gold,24.34,33.81,006,Furnishings,01,Furniture
+482,Avery Printable Repositionable Plastic Tabs,Avery,Amber,4.56,7.2,009,Binders,02,Office Supplies
+483,Xerox 1898,Xerox,Amber,3.47,6.1,011,Paper,02,Office Supplies
+484,HON 5400 Series Task Chairs for Big and Tall,HON,Amber,403.76,560.78,002,Chairs,01,Furniture
+485,"Howard Miller 11-1/2"" Diameter Grantwood Wall Clock",Howard,Blue,28.47,35.74,006,Furnishings,01,Furniture
+486,Advantus T-Pin Paper Clips,Advantus,Gold,2.75,4.0,014,Fasteners,02,Office Supplies
+487,Tennsco 16-Compartment Lockers with Coat Rack,Tennsco,Gold,492.4,578.12,005,Storage,02,Office Supplies
+488,Zebra Zazzle Fluorescent Highlighters,Zebra,Ruby,4.01,5.05,007,Art,02,Office Supplies
+489,Avery 473,Avery,White,5.38,10.35,003,Labels,02,Office Supplies
+490,Bretford “Just In Time” Height-Adjustable Multi-Task Work Tables,Bretford,Black,238.65,331.46,004,Tables,01,Furniture
+491,Xerox 226,Xerox,Black,3.37,6.31,011,Paper,02,Office Supplies
+492,"GBC Prepunched Paper, 19-Hole, for Binding Systems, 24-lb",GBC,Black,8.11,11.42,009,Binders,02,Office Supplies
+493,"Sanitaire Vibra Groomer IR Commercial Upright Vacuum, Replacement Belts",Sanitaire,Ruby,2.34,2.6,010,Appliances,02,Office Supplies
+494,Advantus Panel Wall Acrylic Frame,Advantus,Amber,3.12,4.38,006,Furnishings,01,Furniture
+495,"Alliance Big Bands Rubber Bands, 12/Pack",Alliance,Gold,1.43,1.98,014,Fasteners,02,Office Supplies
+496,Cisco SPA301,Cisco,Silver,109.19,139.35,008,Phones,03,Technology
+497,Personal Creations Ink Jet Cards and Labels,Personal,Black,5.85,11.48,011,Paper,02,Office Supplies
+498,"GBC White Gloss Covers, Plain Front",GBC,Amber,7.67,8.69,009,Binders,02,Office Supplies
+499,Xerox 222,Xerox,White,3.37,6.13,011,Paper,02,Office Supplies
+500,Hon Every-Day Series Multi-Task Chairs,Hon,Amber,150.38,156.94,002,Chairs,01,Furniture
+501,Cush Cases Heavy Duty Rugged Cover Case for Samsung Galaxy S5 - Purple,Cush,White,3.61,3.84,008,Phones,03,Technology
+502,Newell 332,Newell,White,2.15,2.79,007,Art,02,Office Supplies
+503,Rediform S.O.S. Phone Message Books,Rediform,Blue,2.54,4.98,011,Paper,02,Office Supplies
+504,Acme Value Line Scissors,Acme,Gold,2.56,3.48,015,Supplies,02,Office Supplies
+505,"Contract Clock, 14"", Brown",Contract,Ruby,14.51,15.91,006,Furnishings,01,Furniture
+506,Martin-Yale Premier Letter Opener,Martin-Yale,Amber,8.53,11.85,015,Supplies,02,Office Supplies
+507,AT&T SB67148 SynJ,AT&T,White,48.17,59.39,008,Phones,03,Technology
+508,Recycled Pressboard Report Cover with Reinforced Top Hinge,Recycled,Black,1.65,2.05,009,Binders,02,Office Supplies
+509,"Dot Matrix Printer Tape Reel Labels, White, 5000/Box",Dot,Silver,50.14,92.3,003,Labels,02,Office Supplies
+510,i.Sound Portable Power - 8000 mAh,i.Sound,Black,33.06,45.92,008,Phones,03,Technology
+511,Xerox 225,Xerox,Blue,3.37,5.97,011,Paper,02,Office Supplies
+512,Xerox 1894,Xerox,Black,3.37,6.29,011,Paper,02,Office Supplies
+513,Newell 312,Newell,Ruby,4.09,4.79,007,Art,02,Office Supplies
+514,Fellowes Superior 10 Outlet Split Surge Protector,Fellowes,Amber,27.02,28.93,010,Appliances,02,Office Supplies
+515,Dana Halogen Swing-Arm Architect Lamp,Dana,Blue,29.5,39.8,006,Furnishings,01,Furniture
+516,Acme Stainless Steel Office Snips,Acme,Amber,5.31,6.26,015,Supplies,02,Office Supplies
+517,Mophie Juice Pack Helium for iPhone,Mophie,Black,57.59,65.99,008,Phones,03,Technology
+518,GE 2-Jack Phone Line Splitter,GE,Amber,152.43,161.05,008,Phones,03,Technology
+519,"Hot File 7-Pocket, Floor Stand",Hot,Amber,124.93,166.09,005,Storage,02,Office Supplies
+520,Xerox 1889,Xerox,Blue,28.03,51.66,011,Paper,02,Office Supplies
+521,Angle-D Ring Binders,Angle-D,Blue,2.02,2.81,009,Binders,02,Office Supplies
+522,Motorola L804,Motorola,Black,23.0,31.95,008,Phones,03,Technology
+523,Avery 493,Avery,Amber,2.5,4.31,003,Labels,02,Office Supplies
+524,Xerox 1972,Xerox,Silver,2.9,4.65,011,Paper,02,Office Supplies
+525,Cisco 8x8 Inc. 6753i IP Business Phone System,Cisco,Gold,98.54,101.76,008,Phones,03,Technology
+526,Prestige Round Ring Binders,Prestige,Ruby,3.22,4.08,009,Binders,02,Office Supplies
+527,"DAX Metal Frame, Desktop, Stepped-Edge",DAX,Ruby,12.35,14.72,006,Furnishings,01,Furniture
+528,"DAX Value U-Channel Document Frames, Easel Back",DAX,White,3.43,4.89,006,Furnishings,01,Furniture
+529,Recycled Easel Ring Binders,Recycled,Black,8.21,8.82,009,Binders,02,Office Supplies
+530,Grandstream GXP1160 VoIP phone,Grandstream,Black,26.92,33.49,008,Phones,03,Technology
+531,"Cardinal Slant-D Ring Binder, Heavy Gauge Vinyl",Cardinal,Black,4.69,4.84,009,Binders,02,Office Supplies
+532,"Global Manager's Adjustable Task Chair, Storm",Global,Black,107.2,128.66,002,Chairs,01,Furniture
+533,Honeywell Enviracaire Portable HEPA Air Cleaner for up to 10 x 16 Room,Honeywell,Gold,75.26,110.01,010,Appliances,02,Office Supplies
+534,"Mini 13-1/2 Capacity Data Binder Rack, Pearl",Mini,Blue,98.15,122.15,005,Storage,02,Office Supplies
+535,"Master Caster Door Stop, Brown",Master,Blue,3.35,4.65,006,Furnishings,01,Furniture
+536,Belkin Premiere Surge Master II 8-outlet surge protector,Belkin,Amber,34.49,36.62,010,Appliances,02,Office Supplies
+537,"Acco Pressboard Covers with Storage Hooks, 9 1/2"" x 11"", Executive Red",Acco,Ruby,2.02,3.27,009,Binders,02,Office Supplies
+538,Tennsco Regal Shelving Units,Tennsco,Silver,70.58,98.03,005,Storage,02,Office Supplies
+539,Imation 32GB Pocket Pro USB 3.0 Flash Drive - 32 GB - Black - 1 P ...,Imation,Blue,17.97,25.96,012,Accessories,03,Technology
+540,Jabra SPEAK 410,Jabra,Amber,67.67,85.35,008,Phones,03,Technology
+541,"Verbatim 25 GB 6x Blu-ray Single Layer Recordable Disc, 1/Pack",Verbatim,Black,5.14,5.96,012,Accessories,03,Technology
+542,Office Star - Mesh Screen back chair with Vinyl seat,Office,Gold,79.21,110.02,002,Chairs,01,Furniture
+543,Premium Transparent Presentation Covers by GBC,Premium,Amber,10.91,17.52,009,Binders,02,Office Supplies
+544,Tripp Lite TLP810NET Broadband Surge for Modem/Fax,Tripp,Black,36.7,42.63,010,Appliances,02,Office Supplies
+545,Wilson Jones Turn Tabs Binder Tool for Ring Binders,Wilson,Amber,2.6,3.59,009,Binders,02,Office Supplies
+546,Eldon 200 Class Desk Accessories,Eldon,Amber,4.27,6.05,006,Furnishings,01,Furniture
+547,Economy Rollaway Files,Economy,Amber,122.25,156.94,005,Storage,02,Office Supplies
+548,Avery 480,Avery,Amber,1.95,3.72,003,Labels,02,Office Supplies
+549,Xerox 1993,Xerox,Amber,3.3,6.16,011,Paper,02,Office Supplies
+550,"Eureka The Boss Plus 12-Amp Hard Box Upright Vacuum, Red",Eureka,Gold,76.39,83.72,010,Appliances,02,Office Supplies
+551,Belkin F9H710-06 7 Outlet SurgeMaster Surge Protector,Belkin,Ruby,13.56,17.8,010,Appliances,02,Office Supplies
+552,First Data FD10 PIN Pad,First,Gold,71.1,71.76,012,Accessories,03,Technology
+553,Sony 16GB Class 10 Micro SDHC R40 Memory Card,Sony,Ruby,11.6,11.92,012,Accessories,03,Technology
+554,Tripp Lite Isotel 8 Ultra 8 Outlet Metal Surge,Tripp,Amber,37.04,51.45,010,Appliances,02,Office Supplies
+555,Avery Durable Poly Binders,Avery,Black,1.81,2.51,009,Binders,02,Office Supplies
+556,Airmail Envelopes,Airmail,Amber,44.48,71.56,013,Envelopes,02,Office Supplies
+557,Space Solutions Commercial Steel Shelving,Space,Amber,42.6,59.16,005,Storage,02,Office Supplies
+558,Acme Tagit Stainless Steel Antibacterial Scissors,Acme,Amber,7.23,8.91,015,Supplies,02,Office Supplies
+559,ClearOne Communications CHAT 70 OC Speaker Phone,ClearOne,Ruby,117.65,140.44,008,Phones,03,Technology
+560,"Master Giant Foot Doorstop, Safety Yellow",Master,Blue,4.33,6.96,006,Furnishings,01,Furniture
+561,12-1/2 Diameter Round Wall Clock,12-1/2,Blue,12.79,15.32,006,Furnishings,01,Furniture
+562,"Chromcraft Bull-Nose Wood Round Conference Table Top, Wood Base",Chromcraft,Amber,180.82,186.38,004,Tables,01,Furniture
+563,"Adams Telephone Message Book W/Dividers/Space For Phone Numbers, 5 1/4""X8 1/2"", 200/Messages",Adams,Black,3.12,5.4,011,Paper,02,Office Supplies
+564,Newell 331,Newell,White,3.57,4.43,007,Art,02,Office Supplies
+565,Kensington 6 Outlet Guardian Standard Surge Protector,Kensington,Silver,14.95,20.48,010,Appliances,02,Office Supplies
+566,"Southworth 100% Résumé Paper, 24lb.",Southworth,Black,4.28,7.51,011,Paper,02,Office Supplies
+567,Hoover Portapower Portable Vacuum,Hoover,Gold,3.36,3.43,010,Appliances,02,Office Supplies
+568,"Verbatim 25 GB 6x Blu-ray Single Layer Recordable Disc, 10/Pack",Verbatim,Ruby,7.77,10.76,012,Accessories,03,Technology
+569,"Howard Miller 13-1/2"" Diameter Rosebrook Wall Clock",Howard,Gold,41.26,55.83,006,Furnishings,01,Furniture
+570,Ibico Hi-Tech Manual Binding System,Ibico,Silver,114.31,158.77,009,Binders,02,Office Supplies
+571,Avery Hanging File Binders,Avery,Amber,3.23,4.07,009,Binders,02,Office Supplies
+572,Fellowes Neat Ideas Storage Cubes,Fellowes,Silver,21.63,30.04,005,Storage,02,Office Supplies
+573,Cubify CubeX 3D Printer Triple Head Print,Cubify,White,1439.99,1999.99,016,Machines,03,Technology
+574,Avery 516,Avery,Gold,3.87,7.31,003,Labels,02,Office Supplies
+575,"Bush Andora Bookcase, Maple/Graphite Gray Finish",Bush,Amber,93.59,97.58,001,Bookcases,01,Furniture
+576,Luxo Professional Magnifying Clamp-On Fluorescent Lamps,Luxo,Silver,89.45,97.61,006,Furnishings,01,Furniture
+577,Recycled Eldon Regeneration Jumbo File,Recycled,Silver,8.84,11.79,005,Storage,02,Office Supplies
+578,Imation Bio 8GB USB Flash Drive Imation Corp,Imation,Black,141.3,166.24,012,Accessories,03,Technology
+579,Xerox 1977,Xerox,White,3.47,6.55,011,Paper,02,Office Supplies
+580,Avery 490,Avery,Ruby,7.4,13.66,003,Labels,02,Office Supplies
+581,"Avery 4027 File Folder Labels for Dot Matrix Printers, 5000 Labels per Box, White",Avery,Blue,16.49,28.68,003,Labels,02,Office Supplies
+582,"Binney & Smith Crayola Metallic Crayons, 16-Color Pack",Binney,Gold,1.89,3.24,007,Art,02,Office Supplies
+583,GBC Linen Binding Covers,GBC,Ruby,8.3,11.53,009,Binders,02,Office Supplies
+584,"Tenex ""The Solids"" Textured Chair Mats",Tenex,Amber,40.69,56.51,006,Furnishings,01,Furniture
+585,Laminate Occasional Tables,Laminate,Black,83.84,116.45,004,Tables,01,Furniture
+586,Xerox 220,Xerox,Gold,3.37,5.81,011,Paper,02,Office Supplies
+587,Fellowes 8 Outlet Superior Workstation Surge Protector,Fellowes,Ruby,29.61,37.96,010,Appliances,02,Office Supplies
+588,O'Sullivan Living Dimensions 5-Shelf Bookcases,O'Sullivan,Blue,117.28,162.89,001,Bookcases,01,Furniture
+589,"#10- 4 1/8"" x 9 1/2"" Security-Tint Envelopes",#10,Gold,3.9,6.99,013,Envelopes,02,Office Supplies
+590,Bionaire Personal Warm Mist Humidifier/Vaporizer,Bionaire,Gold,28.6,46.89,010,Appliances,02,Office Supplies
+591,Logitech Wireless Performance Mouse MX for PC and Mac,Logitech,Gold,61.99,85.71,012,Accessories,03,Technology
+592,Cardinal Holdit Business Card Pockets,Cardinal,Black,2.59,3.51,009,Binders,02,Office Supplies
+593,"Howard Miller 13"" Diameter Pewter Finish Round Wall Clock",Howard,Silver,26.19,38.81,006,Furnishings,01,Furniture
+594,Tops Green Bar Computer Printout Paper,Tops,Gold,24.47,48.94,011,Paper,02,Office Supplies
+595,Chromcraft Bull-Nose Wood Oval Conference Tables & Bases,Chromcraft,Silver,264.47,367.32,004,Tables,01,Furniture
+596,"Recycled Data-Pak for Archival Bound Computer Printouts, 12-1/2 x 12-1/2 x 16",Recycled,Black,72.12,92.86,005,Storage,02,Office Supplies
+597,"Seth Thomas 16"" Steel Case Clock",Seth,Gold,21.76,23.25,006,Furnishings,01,Furniture
+598,Acme Softgrip Scissors,Acme,Gold,5.78,7.22,015,Supplies,02,Office Supplies
+599,"Manila Recycled Extra-Heavyweight Clasp Envelopes, 6"" x 9""",Manila,Silver,5.6,9.63,013,Envelopes,02,Office Supplies
+600,ClearSounds CSC500 Amplified Spirit Phone Corded phone,ClearSounds,White,50.39,58.94,008,Phones,03,Technology
+601,Xerox 1964,Xerox,Amber,12.33,21.87,011,Paper,02,Office Supplies
+602,"Bevis Traditional Conference Table Top, Plinth Base",Bevis,Gold,162.68,225.94,004,Tables,01,Furniture
+603,"Personal Folder Holder, Ebony",Personal,Silver,7.85,10.41,005,Storage,02,Office Supplies
+604,Logitech Illuminated - Keyboard,Logitech,Gold,31.19,56.99,012,Accessories,03,Technology
+605,O'Sullivan Cherrywood Estates Traditional Bookcase,O'Sullivan,Ruby,66.28,70.82,001,Bookcases,01,Furniture
+606,Acco Translucent Poly Ring Binders,Acco,Amber,2.43,2.96,009,Binders,02,Office Supplies
+607,Logitech Wireless Touch Keyboard K400,Logitech,Blue,20.74,24.32,012,Accessories,03,Technology
+608,Avery 508,Avery,Blue,2.5,4.6,003,Labels,02,Office Supplies
+609,GBC Standard Plastic Binding Systems Combs,GBC,Silver,3.09,4.29,009,Binders,02,Office Supplies
+610,Xerox 196,Xerox,Blue,2.95,5.14,011,Paper,02,Office Supplies
+611,"Fiskars 8"" Scissors, 2/Pack",Fiskars,Silver,12.24,15.52,015,Supplies,02,Office Supplies
+612,Belkin iPhone and iPad Lightning Cable,Belkin,Silver,11.09,11.99,008,Phones,03,Technology
+613,GBC Durable Plastic Covers,GBC,Amber,10.45,10.87,009,Binders,02,Office Supplies
+614,Nu-Dell Leatherette Frames,Nu-Dell,Silver,9.18,13.7,006,Furnishings,01,Furniture
+615,Avery Durable Binders,Avery,Ruby,1.47,1.75,009,Binders,02,Office Supplies
+616,Hewlett Packard 610 Color Digital Copier / Printer,Hewlett,Silver,274.99,423.8,017,Copiers,03,Technology
+617,Chromcraft Round Conference Tables,Chromcraft,White,96.89,134.57,004,Tables,01,Furniture
+618,Avery 476,Avery,Gold,2.23,3.71,003,Labels,02,Office Supplies
+619,Brown Kraft Recycled Envelopes,Brown,White,8.49,16.3,013,Envelopes,02,Office Supplies
+620,Plantronics S12 Corded Telephone Headset System,Plantronics,Black,64.67,97.48,012,Accessories,03,Technology
+621,3-ring staple pack,3-ring,Gold,0.98,1.62,009,Binders,02,Office Supplies
+622,Fellowes Stor/Drawer Steel Plus Storage Drawers,Fellowes,White,89.7,91.82,005,Storage,02,Office Supplies
+623,Electrix Halogen Magnifier Lamp,Electrix,Ruby,143.78,162.3,006,Furnishings,01,Furniture
+624,Hon 4070 Series Pagoda Round Back Stacking Chairs,Hon,Blue,231.11,281.24,002,Chairs,01,Furniture
+625,Cardinal EasyOpen D-Ring Binders,Cardinal,White,4.57,5.23,009,Binders,02,Office Supplies
+626,GBC Instant Report Kit,GBC,Amber,3.23,3.3,009,Binders,02,Office Supplies
+627,Boston 19500 Mighty Mite Electric Pencil Sharpener,Boston,Amber,14.71,20.15,007,Art,02,Office Supplies
+628,"C-Line Magnetic Cubicle Keepers, Clear Polypropylene",C-Line,White,2.87,4.87,006,Furnishings,01,Furniture
+629,"Dixon My First Ticonderoga Pencil, #2",Dixon,Amber,4.15,5.05,007,Art,02,Office Supplies
+630,Hon GuestStacker Chair,Hon,Amber,167.74,204.0,002,Chairs,01,Furniture
+631,Xerox 1927,Xerox,Black,2.35,3.61,011,Paper,02,Office Supplies
+632,"Safco Value Mate Series Steel Bookcases, Baked Enamel Finish on Steel, Gray",Safco,Silver,36.37,50.52,001,Bookcases,01,Furniture
+633,Microsoft Natural Ergonomic Keyboard 4000,Microsoft,Ruby,23.69,29.36,012,Accessories,03,Technology
+634,Cameo Buff Policy Envelopes,Cameo,Amber,32.98,55.56,013,Envelopes,02,Office Supplies
+635,Heavy-Duty E-Z-D Binders,Heavy-Duty,Gold,5.78,6.09,009,Binders,02,Office Supplies
+636,"Lifetime Advantage Folding Chairs, 4/Carton",Lifetime,Gold,157.02,193.04,002,Chairs,01,Furniture
+637,"Acco PRESSTEX Data Binder with Storage Hooks, Dark Blue, 9 1/2"" X 11""",Acco,Blue,1.97,2.74,009,Binders,02,Office Supplies
+638,Office Star - Contemporary Task Swivel Chair,Office,Amber,84.34,92.11,002,Chairs,01,Furniture
+639,Cisco Unified IP Phone 7945G VoIP phone,Cisco,Silver,255.74,259.68,008,Phones,03,Technology
+640,Avery 499,Avery,Silver,2.69,4.41,003,Labels,02,Office Supplies
+641,Xerox 1887,Xerox,Amber,9.86,17.07,011,Paper,02,Office Supplies
+642,Smead Alpha-Z Color-Coded Second Alphabetical Labels and Starter Set,Smead,White,1.6,3.0,003,Labels,02,Office Supplies
+643,"Executive Impressions 14"" Contract Wall Clock",Executive,Gold,14.89,20.4,006,Furnishings,01,Furniture
+644,Belkin 7 Outlet SurgeMaster II,Belkin,Silver,28.43,39.48,010,Appliances,02,Office Supplies
+645,Xerox 218,Xerox,Silver,3.37,6.16,011,Paper,02,Office Supplies
+646,"Eldon Stackable Tray, Side-Load, Legal, Smoke",Eldon,Amber,6.03,9.14,006,Furnishings,01,Furniture
+647,Model L Table or Wall-Mount Pencil Sharpener,Model,White,12.95,16.79,007,Art,02,Office Supplies
+648,ClearOne CHATAttach 160 - speaker phone,ClearOne,Black,433.99,515.07,008,Phones,03,Technology
+649,Kensington SlimBlade Notebook Wireless Mouse with Nano Receiver,Kensington,Blue,32.99,42.3,012,Accessories,03,Technology
+650,Newell 32,Newell,Blue,2.07,2.78,007,Art,02,Office Supplies
+651,Belkin F9G930V10-GRY 9 Outlet Surge,Belkin,Silver,37.97,48.13,010,Appliances,02,Office Supplies
+652,Razer Tiamat Over Ear 7.1 Surround Sound PC Gaming Headset,Razer,Amber,113.99,196.91,012,Accessories,03,Technology
+653,Xerox 1968,Xerox,Ruby,3.47,6.37,011,Paper,02,Office Supplies
+654,Self-Adhesive Ring Binder Labels,Self-Adhesive,Silver,1.87,2.08,009,Binders,02,Office Supplies
+655,Global Leather Executive Chair,Global,Gold,245.69,279.12,002,Chairs,01,Furniture
+656,GBC Recycled Grain Textured Covers,GBC,Amber,17.96,23.31,009,Binders,02,Office Supplies
+657,Xerox 1941,Xerox,White,54.52,91.61,011,Paper,02,Office Supplies
+658,Razer Kraken PRO Over Ear PC and Music Headset,Razer,Gold,55.99,71.99,012,Accessories,03,Technology
+659,Kingston Digital DataTraveler 32GB USB 2.0,Kingston,White,15.93,16.18,012,Accessories,03,Technology
+660,Advantus Plastic Paper Clips,Advantus,Amber,2.6,4.79,014,Fasteners,02,Office Supplies
+661,Acme Forged Steel Scissors with Black Enamel Handles,Acme,White,6.61,8.73,015,Supplies,02,Office Supplies
+662,Security-Tint Envelopes,Security-Tint,Ruby,3.9,7.11,013,Envelopes,02,Office Supplies
+663,"Global Airflow Leather Mesh Back Chair, Black",Global,Black,105.69,123.61,002,Chairs,01,Furniture
+664,"Fellowes Smart Surge Ten-Outlet Protector, Platinum",Fellowes,Silver,43.36,60.22,010,Appliances,02,Office Supplies
+665,Pyle PMP37LED,Pyle,Blue,70.07,83.49,008,Phones,03,Technology
+666,Clarity 53712,Clarity,Black,48.83,53.73,008,Phones,03,Technology
+667,Boston 16801 Nautilus Battery Pencil Sharpener,Boston,Amber,16.29,19.33,007,Art,02,Office Supplies
+668,"Holmes Replacement Filter for HEPA Air Cleaner, Large Room",Holmes,Amber,8.59,12.59,010,Appliances,02,Office Supplies
+669,Zebra GX420t Direct Thermal/Thermal Transfer Printer,Zebra,Gold,376.97,413.38,016,Machines,03,Technology
+670,GBC ProClick Punch Binding System,GBC,White,32.63,50.77,009,Binders,02,Office Supplies
+671,"Adams Telephone Message Books, 5 1/4” x 11”",Adams,Black,3.2,5.4,011,Paper,02,Office Supplies
+672,Newell 335,Newell,Black,2.04,2.88,007,Art,02,Office Supplies
+673,O'Sullivan 3-Shelf Heavy-Duty Bookcases,O'Sullivan,Silver,44.19,50.87,001,Bookcases,01,Furniture
+674,Fellowes Binding Cases,Fellowes,Amber,6.44,8.76,009,Binders,02,Office Supplies
+675,Ibico Plastic and Wire Spiral Binding Combs,Ibico,Amber,4.55,5.08,009,Binders,02,Office Supplies
+676,Acme Preferred Stainless Steel Scissors,Acme,Blue,4.03,5.68,015,Supplies,02,Office Supplies
+677,Avery 486,Avery,Amber,3.87,7.01,003,Labels,02,Office Supplies
+678,"Linden 10"" Round Wall Clock, Black",Linden,Silver,10.08,12.08,006,Furnishings,01,Furniture
+679,Maxell DVD-RAM Discs,Maxell,Amber,9.39,16.48,012,Accessories,03,Technology
+680,DIXON Oriole Pencils,DIXON,Blue,1.91,2.36,007,Art,02,Office Supplies
+681,Xerox 202,Xerox,Ruby,3.37,6.11,011,Paper,02,Office Supplies
+682,Xerox 1884,Xerox,Silver,10.59,16.98,011,Paper,02,Office Supplies
+683,Acme Box Cutter Scissors,Acme,Blue,7.57,9.9,015,Supplies,02,Office Supplies
+684,Staple magnet,Staple,Gold,6.91,8.27,005,Storage,02,Office Supplies
+685,Deluxe Chalkboard Eraser Cleaner,Deluxe,Ruby,6.24,10.73,007,Art,02,Office Supplies
+686,Logitech MX Performance Wireless Mouse,Logitech,Blue,25.13,34.34,012,Accessories,03,Technology
+687,Newell 337,Newell,Silver,2.33,2.62,007,Art,02,Office Supplies
+688,"Logitech B530 USB Headset - headset - Full size, Binaural",Logitech,Ruby,27.0,29.59,008,Phones,03,Technology
+689,Avery 482,Avery,Ruby,1.53,2.89,003,Labels,02,Office Supplies
+690,"Howard Miller 11-1/2"" Diameter Ridgewood Wall Clock",Howard,Blue,30.64,49.34,006,Furnishings,01,Furniture
+691,Avery 483,Avery,Blue,2.69,4.4,003,Labels,02,Office Supplies
+692,Large Capacity Hanging Post Binders,Large,Blue,9.06,12.59,009,Binders,02,Office Supplies
+693,GBC Ibimaster 500 Manual ProClick Binding System,GBC,Amber,380.49,396.34,009,Binders,02,Office Supplies
+694,Southworth 100% Cotton The Best Paper,Southworth,White,5.74,10.1,011,Paper,02,Office Supplies
+695,Xerox 1910,Xerox,Black,24.98,41.86,011,Paper,02,Office Supplies
+696,Logitech G19 Programmable Gaming Keyboard,Logitech,Black,101.67,121.92,012,Accessories,03,Technology
+697,"Acco Pressboard Covers with Storage Hooks, 14 7/8"" x 11"", Light Blue",Acco,Silver,2.5,2.91,009,Binders,02,Office Supplies
+698,Lock-Up Easel 'Spel-Binder',Lock-Up,Silver,15.12,16.02,009,Binders,02,Office Supplies
+699,Dax Clear Box Frame,Dax,Blue,5.76,6.86,006,Furnishings,01,Furniture
+700,Fellowes Black Plastic Comb Bindings,Fellowes,Blue,2.17,3.01,009,Binders,02,Office Supplies
+701,Eldon Shelf Savers Cubes and Bins,Eldon,White,4.8,6.67,005,Storage,02,Office Supplies
+702,Anker Ultrathin Bluetooth Wireless Keyboard Aluminum Cover with Stand,Anker,Silver,26.99,28.93,012,Accessories,03,Technology
+703,"Ampad Poly Cover Wirebound Steno Book, 6"" x 9"" Assorted Colors, Gregg Ruled",Ampad,Black,2.5,4.24,011,Paper,02,Office Supplies
+704,Fluorescent Highlighters by Dixon,Fluorescent,Silver,2.63,3.49,007,Art,02,Office Supplies
+705,Nortel Networks T7316 E Nt8 B27,Nortel,Black,50.99,64.71,008,Phones,03,Technology
+706,Binding Machine Supplies,Binding,Amber,15.17,20.87,009,Binders,02,Office Supplies
+707,Things To Do Today Pad,Things,Amber,3.05,5.33,011,Paper,02,Office Supplies
+708,Wilson Jones Hanging Recycled Pressboard Data Binders,Wilson,Blue,7.72,8.16,009,Binders,02,Office Supplies
+709,Permanent Self-Adhesive File Folder Labels for Typewriters by Universal,Permanent,White,1.41,2.46,003,Labels,02,Office Supplies
+710,Deluxe Heavy-Duty Vinyl Round Ring Binder,Deluxe,Silver,12.61,15.28,009,Binders,02,Office Supplies
+711,Xerox 1923,Xerox,White,3.47,5.93,011,Paper,02,Office Supplies
+712,Xerox 1931,Xerox,Blue,3.37,5.83,011,Paper,02,Office Supplies
+713,"Bush Westfield Collection Bookcases, Fully Assembled",Bush,Silver,77.75,81.85,001,Bookcases,01,Furniture
+714,Gear Head AU3700S Headset,Gear,White,8.53,11.85,008,Phones,03,Technology
+715,Wilson Jones Legal Size Ring Binders,Wilson,White,11.0,12.09,009,Binders,02,Office Supplies
+716,Polycom CX600 IP Phone VoIP phone,Polycom,White,218.96,271.72,008,Phones,03,Technology
+717,Maxell iVDR EX 500GB Cartridge,Maxell,Black,157.06,275.54,012,Accessories,03,Technology
+718,Fellowes High-Stak Drawer Files,Fellowes,Amber,135.67,151.79,005,Storage,02,Office Supplies
+719,"Lesro Sheffield Collection Coffee Table, End Table, Center Table, Corner Table",Lesro,Amber,42.43,58.93,004,Tables,01,Furniture
+720,Acco Perma 4000 Stacking Storage Drawers,Acco,Black,13.8,14.77,005,Storage,02,Office Supplies
+721,Maxell 4.7GB DVD-R,Maxell,Black,16.74,25.14,012,Accessories,03,Technology
+722,OtterBox Commuter Series Case - iPhone 5 & 5s,OtterBox,Gold,11.43,17.87,008,Phones,03,Technology
+723,Kensington 4 Outlet MasterPiece Compact Power Control Center,Kensington,Gold,58.55,69.12,010,Appliances,02,Office Supplies
+724,Xerox 1985,Xerox,White,3.37,5.18,011,Paper,02,Office Supplies
+725,Hypercom P1300 Pinpad,Hypercom,Ruby,39.69,52.8,012,Accessories,03,Technology
+726,"Sanford Prismacolor Professional Thick Lead Art Pencils, 36-Color Set",Sanford,White,22.84,29.95,007,Art,02,Office Supplies
+727,"RSVP Cards & Envelopes, Blank White, 8-1/2"" X 11"", 24 Cards/25 Envelopes/Set",RSVP,Blue,2.69,4.71,011,Paper,02,Office Supplies
+728,"Wirebound Message Books, 2 7/8"" x 5"", 3 Forms per Page",Wirebound,Amber,3.73,6.38,011,Paper,02,Office Supplies
+729,JM Magazine Binder,JM,Amber,8.59,11.37,009,Binders,02,Office Supplies
+730,Xerox 213,Xerox,White,3.37,6.19,011,Paper,02,Office Supplies
+731,Fellowes 8 Outlet Superior Workstation Surge Protector w/o Phone/Fax/Modem Protection,Fellowes,White,24.88,26.63,010,Appliances,02,Office Supplies
+732,"Message Book, Standard Line ""While You Were Out"", 5 1/2"" X 4"", 200 Sets/Book",Message,Silver,4.54,8.56,011,Paper,02,Office Supplies
+733,"Acco Pressboard Covers with Storage Hooks, 14 7/8"" x 11"", Dark Blue",Acco,Ruby,1.94,2.49,009,Binders,02,Office Supplies
+734,Standard Rollaway File with Lock,Standard,Black,133.34,164.87,005,Storage,02,Office Supplies
+735,"Avery Trapezoid Extra Heavy Duty 4"" Binders",Avery,Silver,15.1,20.97,009,Binders,02,Office Supplies
+736,Bevis Boat-Shaped Conference Table,Bevis,Blue,122.04,169.5,004,Tables,01,Furniture
+737,"Deflect-o RollaMat Studded, Beveled Mat for Medium Pile Carpeting",Deflect-o,Gold,44.95,62.43,006,Furnishings,01,Furniture
+738,"Riverside Furniture Oval Coffee Table, Oval End Table, End Table with Drawer",Riverside,Silver,128.05,177.85,004,Tables,01,Furniture
+739,Xerox 210,Xerox,Gold,3.37,5.33,011,Paper,02,Office Supplies
+740,Avery Durable Slant Ring Binders,Avery,Blue,1.95,2.71,009,Binders,02,Office Supplies
+741,"Universal Ultra Bright White Copier/Laser Paper, 8 1/2"" x 11"", Ream",Universal,Black,3.3,5.18,011,Paper,02,Office Supplies
+742,Luxo Professional Combination Clamp-On Lamps,Luxo,Blue,75.7,102.3,006,Furnishings,01,Furniture
+743,Zipper Ring Binder Pockets,Zipper,Ruby,1.59,1.86,009,Binders,02,Office Supplies
+744,Avery File Folder Labels,Avery,Gold,1.47,2.58,003,Labels,02,Office Supplies
+745,Color-Coded Legal Exhibit Labels,Color-Coded,Blue,2.5,4.91,003,Labels,02,Office Supplies
+746,Xerox 212,Xerox,Blue,3.37,5.65,011,Paper,02,Office Supplies
+747,Computer Printout Paper with Letter-Trim Fine Perforations,Computer,Black,24.91,47.9,011,Paper,02,Office Supplies
+748,Office Impressions Heavy Duty Welded Shelving & Multimedia Storage Drawers,Office,Black,114.42,158.91,005,Storage,02,Office Supplies
+749,DAX Black Cherry Wood-Tone Poster Frame,DAX,Silver,16.42,18.98,006,Furnishings,01,Furniture
+750,Wilson Jones Easy Flow II Sheet Lifters,Wilson,Silver,0.94,1.05,009,Binders,02,Office Supplies
+751,Xerox 188,Xerox,Black,5.78,10.66,011,Paper,02,Office Supplies
+752,"BIC Brite Liner Grip Highlighters, Assorted, 5/Pack",BIC,Blue,2.59,4.09,007,Art,02,Office Supplies
+753,Samsung Galaxy S III - 16GB - pebble blue (T-Mobile),Samsung,Gold,251.99,254.99,008,Phones,03,Technology
+754,"#10- 4 1/8"" x 9 1/2"" Recycled Envelopes",#10,Blue,4.63,7.75,013,Envelopes,02,Office Supplies
+755,Wasp CCD Handheld Bar Code Reader,Wasp,Ruby,97.21,112.17,016,Machines,03,Technology
+756,Acco Suede Grain Vinyl Round Ring Binder,Acco,Blue,0.96,1.33,009,Binders,02,Office Supplies
+757,Bulldog Table or Wall-Mount Pencil Sharpener,Bulldog,Amber,4.25,5.99,007,Art,02,Office Supplies
+758,Xerox 1979,Xerox,White,17.04,29.85,011,Paper,02,Office Supplies
+759,Fellowes PB300 Plastic Comb Binding Machine,Fellowes,Black,205.63,298.9,009,Binders,02,Office Supplies
+760,Plantronics Voyager Pro Legend,Plantronics,Gold,148.31,169.94,008,Phones,03,Technology
+761,Laser & Ink Jet Business Envelopes,Laser,Blue,5.76,9.92,013,Envelopes,02,Office Supplies
+762,Portable Personal File Box,Portable,Black,8.91,11.82,005,Storage,02,Office Supplies
+763,Magna Visual Magnetic Picture Hangers,Magna,Gold,2.99,4.46,006,Furnishings,01,Furniture
+764,Plantronics CS510 - Over-the-Head monaural Wireless Headset System,Plantronics,White,221.07,309.21,012,Accessories,03,Technology
+765,Fellowes Super Stor/Drawer Files,Fellowes,Blue,130.86,148.39,005,Storage,02,Office Supplies
+766,UniKeep View Case Binders,UniKeep,Silver,1.6,2.22,009,Binders,02,Office Supplies
+767,"Eldon Delta Triangular Chair Mat, 52"" x 58"", Clear",Eldon,Ruby,31.1,32.13,006,Furnishings,01,Furniture
+768,Project Tote Personal File,Project,Ruby,9.96,12.91,005,Storage,02,Office Supplies
+769,Enermax Acrylux Wireless Keyboard,Enermax,Black,62.75,84.49,012,Accessories,03,Technology
+770,G.E. Halogen Desk Lamp Bulbs,G.E,Ruby,3.63,5.71,006,Furnishings,01,Furniture
+771,OtterBox Commuter Series Case - Samsung Galaxy S4,OtterBox,Gold,15.39,21.38,008,Phones,03,Technology
+772,Iceberg Mobile Mega Data/Printer Cart,Iceberg,Gold,89.04,117.38,005,Storage,02,Office Supplies
+773,Staples in misc. colors,Staples,Amber,4.13,5.57,007,Art,02,Office Supplies
+774,Global Comet Stacking Arm Chair,Global,Silver,316.88,357.89,002,Chairs,01,Furniture
+775,Cisco SPA525G2 5-Line IP Phone,Cisco,Silver,91.42,172.49,016,Machines,03,Technology
+776,Peel & Seel Envelopes,Peel,Blue,2.02,3.49,013,Envelopes,02,Office Supplies
+777,GBC Plastic Binding Combs,GBC,Gold,3.76,5.76,009,Binders,02,Office Supplies
+778,Xerox 2,Xerox,Gold,3.37,5.5,011,Paper,02,Office Supplies
+779,Xerox 1935,Xerox,Gold,14.25,25.63,011,Paper,02,Office Supplies
+780,Cyber Acoustics AC-202b Speech Recognition Stereo Headset,Cyber,Blue,7.82,10.86,008,Phones,03,Technology
+781,Cisco SPA508G,Cisco,Amber,46.85,60.71,008,Phones,03,Technology
+782,Avery 514,Avery,White,1.47,2.81,003,Labels,02,Office Supplies
+783,Southworth 25% Cotton Granite Paper & Envelopes,Southworth,Ruby,3.53,5.42,011,Paper,02,Office Supplies
+784,Eldon Advantage Chair Mats for Low to Medium Pile Carpets,Eldon,Silver,38.98,43.31,006,Furnishings,01,Furniture
+785,Aluminum Screw Posts,Aluminum,Blue,7.63,8.63,009,Binders,02,Office Supplies
+786,Newell 336,Newell,Black,3.04,3.8,007,Art,02,Office Supplies
+787,Maxell 4.7GB DVD+RW 3/Pack,Maxell,Ruby,10.35,15.56,012,Accessories,03,Technology
+788,"Atlantic Metals Mobile 5-Shelf Bookcases, Custom Colors",Atlantic,Gold,210.69,211.26,001,Bookcases,01,Furniture
+789,"Quartet Alpha White Chalk, 12/Pack",Quartet,Silver,1.17,1.93,007,Art,02,Office Supplies
+790,Belkin F9S820V06 8 Outlet Surge,Belkin,Amber,11.28,15.67,010,Appliances,02,Office Supplies
+791,"Global Stack Chair without Arms, Black",Global,White,19.48,20.49,002,Chairs,01,Furniture
+792,Eldon Antistatic Chair Mats for Low to Medium Pile Carpets,Eldon,White,98.97,102.28,006,Furnishings,01,Furniture
+793,"Important Message Pads, 50 4-1/4 x 5-1/2 Forms per Pad",Important,Gold,2.14,3.64,011,Paper,02,Office Supplies
+794,"Howard Miller 12"" Round Wall Clock",Howard,Ruby,25.15,34.24,006,Furnishings,01,Furniture
+795,DIXON Ticonderoga Erasable Checking Pencils,DIXON,Gold,3.4,4.74,007,Art,02,Office Supplies
+796,Eldon Advantage Foldable Chair Mats for Low Pile Carpets,Eldon,Ruby,27.32,37.94,006,Furnishings,01,Furniture
+797,Avery Round Ring Poly Binders,Avery,Amber,1.45,2.17,009,Binders,02,Office Supplies
+798,Avery Hole Reinforcements,Avery,Gold,3.18,3.64,009,Binders,02,Office Supplies
+799,"Wilson Jones Ledger-Size, Piano-Hinge Binder, 2"", Blue",Wilson,Gold,21.31,25.9,009,Binders,02,Office Supplies
+800,Stockwell Gold Paper Clips,Stockwell,Ruby,0.94,1.62,014,Fasteners,02,Office Supplies
+801,"Super Bands, 12/Pack",Super,Black,1.2,1.67,014,Fasteners,02,Office Supplies
+802,Plantronics 81402,Plantronics,Silver,48.83,56.31,008,Phones,03,Technology
+803,Assorted Color Push Pins,Assorted,Ruby,1.21,1.64,014,Fasteners,02,Office Supplies
+804,"GBC Velobind Prepunched Cover Sets, Regency Series",GBC,Black,14.44,20.06,009,Binders,02,Office Supplies
+805,3M Organizer Strips,3M,White,2.81,3.2,009,Binders,02,Office Supplies
+806,Avery Durable Slant Ring Binders With Label Holder,Avery,Ruby,2.17,2.52,009,Binders,02,Office Supplies
+807,Micropad Numeric Keypads,Micropad,Black,14.99,19.46,012,Accessories,03,Technology
+808,Newell 328,Newell,Silver,4.32,5.84,007,Art,02,Office Supplies
+809,Belkin 8 Outlet SurgeMaster II Gold Surge Protector,Belkin,Amber,43.19,49.18,010,Appliances,02,Office Supplies
+810,"Global High-Back Leather Tilter, Burgundy",Global,Ruby,72.48,100.67,002,Chairs,01,Furniture
+811,Ativa V4110MDD Micro-Cut Shredder,Ativa,Gold,356.99,699.99,016,Machines,03,Technology
+812,Xerox 224,Xerox,Gold,3.37,5.64,011,Paper,02,Office Supplies
+813,Avery 488,Avery,Blue,1.64,3.0,003,Labels,02,Office Supplies
+814,Innergie mMini Combo Duo USB Travel Charging Kit,Innergie,White,23.39,39.31,008,Phones,03,Technology
+815,Stanley Contemporary Battery Pencil Sharpeners,Stanley,White,9.61,12.24,007,Art,02,Office Supplies
+816,AT&T 1080 Corded phone,AT&T,White,100.0,108.07,008,Phones,03,Technology
+817,Xerox 1950,Xerox,Gold,2.95,5.52,011,Paper,02,Office Supplies
+818,"Fellowes Mobile File Cart, Black",Fellowes,Black,45.39,57.52,005,Storage,02,Office Supplies
+819,GBC Recycled VeloBinder Covers,GBC,Black,9.2,11.6,009,Binders,02,Office Supplies
+820,Hon 4060 Series Tables,Hon,Black,87.33,94.74,004,Tables,01,Furniture
+821,Newell 326,Newell,Amber,1.25,1.59,007,Art,02,Office Supplies
+822,Logitech ClearChat Comfort/USB Headset H390,Logitech,Black,19.62,28.06,012,Accessories,03,Technology
+823,Newell 346,Newell,Black,2.04,2.83,007,Art,02,Office Supplies
+824,"Rediform Wirebound ""Phone Memo"" Message Book, 11 x 5-3/4",Rediform,White,3.9,6.47,011,Paper,02,Office Supplies
+825,"GBC Standard Recycled Report Covers, Clear Plastic Sheets",GBC,Gold,3.65,5.07,009,Binders,02,Office Supplies
+826,"Recycled Interoffice Envelopes with Re-Use-A-Seal Closure, 10 x 13",Recycled,White,9.05,13.66,013,Envelopes,02,Office Supplies
+827,invisibleSHIELD by ZAGG Smudge-Free Screen Protector,invisibleSHIELD,Silver,9.35,15.26,008,Phones,03,Technology
+828,Xerox 1905,Xerox,Amber,3.37,6.37,011,Paper,02,Office Supplies
+829,"Bush Saratoga Collection 5-Shelf Bookcase, Hanover Cherry, *Special Order",Bush,Black,86.28,119.83,001,Bookcases,01,Furniture
+830,"Ampad Evidence Wirebond Steno Books, 6"" x 9""",Ampad,Black,1.16,1.96,011,Paper,02,Office Supplies
+831,Apple iPhone 5C,Apple,Ruby,73.99,89.32,008,Phones,03,Technology
+832,Newell 351,Newell,Silver,2.33,3.18,007,Art,02,Office Supplies
+833,KI Adjustable-Height Table,KI,Ruby,44.29,61.52,004,Tables,01,Furniture
+834,Xerox 1945,Xerox,Ruby,20.9,37.71,011,Paper,02,Office Supplies
+835,Avery 502,Avery,Gold,1.64,2.52,003,Labels,02,Office Supplies
+836,Steel Personal Filing/Posting Tote,Steel,Amber,25.92,32.33,005,Storage,02,Office Supplies
+837,"Tyvek Top-Opening Peel & Seel Envelopes, Gray",Tyvek,Gold,19.77,35.94,013,Envelopes,02,Office Supplies
+838,Xerox 1896,Xerox,White,5.49,9.99,011,Paper,02,Office Supplies
+839,Cardinal Slant-D Ring Binders,Cardinal,White,4.34,7.05,009,Binders,02,Office Supplies
+840,Stockwell Push Pins,Stockwell,Blue,1.46,2.05,014,Fasteners,02,Office Supplies
+841,Star Micronics TSP800 TSP847IIU Receipt Printer,Star,White,231.63,321.71,016,Machines,03,Technology
+842,Hoover Shoulder Vac Commercial Portable Vacuum,Hoover,Amber,268.37,313.09,010,Appliances,02,Office Supplies
+843,Acco Expandable Hanging Binders,Acco,Blue,3.45,3.54,009,Binders,02,Office Supplies
+844,Shocksock Galaxy S4 Armband,Shocksock,Amber,6.53,9.07,008,Phones,03,Technology
+845,Brother DCP1000 Digital 3 in 1 Multifunction Machine,Brother,Ruby,194.99,255.78,017,Copiers,03,Technology
+846,"Eldon Regeneration Recycled Desk Accessories, Smoke",Eldon,Black,1.18,1.61,006,Furnishings,01,Furniture
+847,"Crayola Anti Dust Chalk, 12/Pack",Crayola,Silver,1.0,1.71,007,Art,02,Office Supplies
+848,"SAFCO Commercial Wire Shelving, 72h",SAFCO,Ruby,43.36,60.22,005,Storage,02,Office Supplies
+849,"Chromcraft 48"" x 96"" Racetrack Double Pedestal Table",Chromcraft,Amber,166.85,231.74,004,Tables,01,Furniture
+850,Hon Deluxe Fabric Upholstered Stacking Chairs,Hon,Gold,124.14,172.41,002,Chairs,01,Furniture
+851,"Belkin 325VA UPS Surge Protector, 6'",Belkin,Black,90.73,106.09,010,Appliances,02,Office Supplies
+852,PowerGen Dual USB Car Charger,PowerGen,Black,5.39,9.13,008,Phones,03,Technology
+853,"Cardinal HOLDit! Binder Insert Strips,Extra Strips",Cardinal,White,3.23,3.33,009,Binders,02,Office Supplies
+854,"C-Line Cubicle Keepers Polyproplyene Holder w/Velcro Back, 8-1/2x11, 25/Bx",C-Line,Ruby,37.77,39.58,006,Furnishings,01,Furniture
+855,Xerox 1996,Xerox,Ruby,3.37,6.29,011,Paper,02,Office Supplies
+856,Iris Project Case,Iris,Black,5.91,7.5,005,Storage,02,Office Supplies
+857,"Geographics Note Cards, Blank, White, 8 1/2"" x 11""",Geographics,White,5.82,9.51,011,Paper,02,Office Supplies
+858,ACCOHIDE Binder by Acco,ACCOHIDE,Silver,2.19,3.11,009,Binders,02,Office Supplies
+859,"Avery 3 1/2"" Diskette Storage Pages, 10/Pack",Avery,Silver,3.67,5.1,009,Binders,02,Office Supplies
+860,Staple-on labels,Staple-on,Amber,1.53,2.56,003,Labels,02,Office Supplies
+861,Harbour Creations Steel Folding Chair,Harbour,Black,60.38,70.27,002,Chairs,01,Furniture
+862,Wireless Extenders zBoost YX545 SOHO Signal Booster,Wireless,Ruby,137.96,168.52,008,Phones,03,Technology
+863,"OIC #2 Pencils, Medium Soft",OIC,White,1.33,1.81,007,Art,02,Office Supplies
+864,Sannysis Cute Owl Design Soft Skin Case Cover for Samsung Galaxy S4,Sannysis,Ruby,1.45,1.73,008,Phones,03,Technology
+865,Peel & Stick Add-On Corner Pockets,Peel,Silver,1.12,1.27,009,Binders,02,Office Supplies
+866,"Carina 42""Hx23 3/4""W Media Storage Unit",Carina,Gold,53.53,74.35,005,Storage,02,Office Supplies
+867,Toshiba IPT2010-SD IP Telephone,Toshiba,Amber,102.85,116.57,008,Phones,03,Technology
+868,GuestStacker Chair with Chrome Finish Legs,GuestStacker,Ruby,267.67,292.61,002,Chairs,01,Furniture
+869,Xerox 1924,Xerox,Ruby,2.95,5.01,011,Paper,02,Office Supplies
+870,Ultra Door Push Plate,Ultra,Black,3.29,4.39,006,Furnishings,01,Furniture
+871,Kensington Orbit Wireless Mobile Trackball for PC and Mac,Kensington,Amber,40.79,51.63,012,Accessories,03,Technology
+872,Global Chrome Stack Chair,Global,Amber,25.02,25.5,002,Chairs,01,Furniture
+873,"Sauder Facets Collection Locker/File Cabinet, Sky Alder Finish",Sauder,White,296.78,341.3,005,Storage,02,Office Supplies
+874,Newell 315,Newell,Blue,4.49,5.84,007,Art,02,Office Supplies
+875,Pressboard Data Binders by Wilson Jones,Pressboard,Black,2.83,3.68,009,Binders,02,Office Supplies
+876,Wilson Jones Standard D-Ring Binders,Wilson,Gold,2.68,3.72,009,Binders,02,Office Supplies
+877,"Eldon Expressions Punched Metal & Wood Desk Accessories, Pewter & Cherry",Eldon,Silver,7.66,9.33,006,Furnishings,01,Furniture
+878,Samsung Galaxy Note 2,Samsung,Blue,231.83,321.99,008,Phones,03,Technology
+879,GE DSL Phone Line Filter,GE,Silver,28.39,33.06,008,Phones,03,Technology
+880,Carina Media Storage Towers in Natural & Black,Carina,White,38.64,53.66,005,Storage,02,Office Supplies
+881,Fellowes Econo/Stor Drawers,Fellowes,Black,59.82,83.08,005,Storage,02,Office Supplies
+882,SANFORD Liquid Accent Tank-Style Highlighters,SANFORD,Gold,1.96,2.84,007,Art,02,Office Supplies
+883,"Blue String-Tie & Button Interoffice Envelopes, 10 x 13",Blue,Blue,21.99,35.62,013,Envelopes,02,Office Supplies
+884,Canon Imageclass D680 Copier / Fax,Canon,Blue,384.99,559.99,017,Copiers,03,Technology
+885,24-Hour Round Wall Clock,24-Hour,Black,11.39,18.06,006,Furnishings,01,Furniture
+886,Eldon Radial Chair Mat for Low to Medium Pile Carpets,Eldon,Gold,31.98,38.78,006,Furnishings,01,Furniture
+887,"Eldon Image Series Desk Accessories, Ebony",Eldon,White,6.92,10.02,006,Furnishings,01,Furniture
+888,Sanford 52201 APSCO Electric Pencil Sharpener,Sanford,Blue,30.32,40.38,007,Art,02,Office Supplies
+889,Samsung Replacement EH64AVFWE Premium Headset,Samsung,Amber,4.12,4.98,008,Phones,03,Technology
+890,GBC DocuBind P100 Manual Binding Machine,GBC,Ruby,91.29,109.42,009,Binders,02,Office Supplies
+891,Fashion Color Clasp Envelopes,Fashion,White,2.76,5.19,013,Envelopes,02,Office Supplies
+892,Hon Non-Folding Utility Tables,Hon,Silver,111.52,130.19,004,Tables,01,Furniture
+893,Bestar Classic Bookcase,Bestar,Ruby,44.08,61.22,001,Bookcases,01,Furniture
+894,Office Star - Contemporary Swivel Chair with Padded Adjustable Arms and Flex Back,Office,Gold,111.37,124.68,002,Chairs,01,Furniture
+895,Sanford Pocket Accent Highlighters,Sanford,Black,0.91,1.6,007,Art,02,Office Supplies
+896,Mitel MiVoice 5330e IP Phone,Mitel,White,203.49,226.46,008,Phones,03,Technology
+897,Westinghouse Clip-On Gooseneck Lamps,Westinghouse,Amber,6.19,7.36,006,Furnishings,01,Furniture
+898,Howard Miller Distant Time Traveler Alarm Clock,Howard,White,16.18,25.33,006,Furnishings,01,Furniture
+899,Tennsco Double-Tier Lockers,Tennsco,White,195.77,204.91,005,Storage,02,Office Supplies
+900,Wilson SignalBoost 841262 DB PRO Amplifier Kit,Wilson,Gold,251.96,313.37,008,Phones,03,Technology
+901,"XtraLife ClearVue Slant-D Ring Binder, White, 3""",XtraLife,Amber,7.93,9.9,009,Binders,02,Office Supplies
+902,Pencil and Crayon Sharpener,Pencil,Blue,1.6,1.83,007,Art,02,Office Supplies
+903,"Ampad Phone Message Book, Recycled, 400 Message Capacity, 5 ¾” x 11”",Ampad,Black,3.43,6.24,011,Paper,02,Office Supplies
+904,Fellowes Bankers Box Stor/Drawer Steel Plus,Fellowes,Gold,20.54,28.53,005,Storage,02,Office Supplies
+905,"Performers Binder/Pad Holder, Black",Performers,Gold,14.02,16.97,009,Binders,02,Office Supplies
+906,Office Star Flex Back Scooter Chair with White Frame,Office,Black,60.88,84.56,002,Chairs,01,Furniture
+907,Logitech G13 Programmable Gameboard with LCD Display,Logitech,Black,71.19,74.28,012,Accessories,03,Technology
+908,Panasonic KP-380BK Classic Electric Pencil Sharpener,Panasonic,Gold,26.99,32.05,007,Art,02,Office Supplies
+909,Memorex Froggy Flash Drive 4 GB,Memorex,Amber,6.7,9.73,012,Accessories,03,Technology
+910,"Maxell 74 Minute CD-R Spindle, 50/Pack",Maxell,Ruby,13.42,20.97,012,Accessories,03,Technology
+911,Geemarc AmpliPOWER60,Geemarc,Amber,65.89,74.24,008,Phones,03,Technology
+912,Avery 48,Avery,Blue,3.4,6.05,003,Labels,02,Office Supplies
+913,Avery Arch Ring Binders,Avery,Blue,30.79,32.97,009,Binders,02,Office Supplies
+914,Xerox 1915,Xerox,Ruby,54.52,99.61,011,Paper,02,Office Supplies
+915,Avery Reinforcements for Hole-Punch Pages,Avery,Gold,0.5,0.7,009,Binders,02,Office Supplies
+916,Colorific Watercolor Pencils,Colorific,Amber,3.66,4.69,007,Art,02,Office Supplies
+917,BIC Liqua Brite Liner,BIC,Black,4.44,6.43,007,Art,02,Office Supplies
+918,"ACCOHIDE 3-Ring Binder, Blue, 1""",ACCOHIDE,Silver,2.19,3.34,009,Binders,02,Office Supplies
+919,Xerox 1973,Xerox,Black,12.33,21.13,011,Paper,02,Office Supplies
+920,GBC Binding covers,GBC,Black,7.12,12.48,009,Binders,02,Office Supplies
+921,Sauder Cornerstone Collection Library,Sauder,Black,16.57,23.01,001,Bookcases,01,Furniture
+922,"Westinghouse Floor Lamp with Metal Mesh Shade, Black",Westinghouse,Blue,18.47,23.99,006,Furnishings,01,Furniture
+923,Blue Parrot B250XT Professional Grade Wireless Bluetooth Headset with,Blue,Amber,52.49,58.56,008,Phones,03,Technology
+924,Belkin 6 Outlet Metallic Surge Strip,Belkin,White,8.06,9.05,010,Appliances,02,Office Supplies
+925,Hon Valutask Swivel Chairs,Hon,Silver,84.82,95.54,002,Chairs,01,Furniture
+926,Avery 517,Avery,White,1.96,3.41,003,Labels,02,Office Supplies
+927,Avery 477,Avery,White,16.49,28.7,003,Labels,02,Office Supplies
+928,"Eureka Recycled Copy Paper 8 1/2"" x 11"", Ream",Eureka,White,3.37,5.8,011,Paper,02,Office Supplies
+929,"Seth Thomas 12"" Clock w/ Goldtone Case",Seth,Gold,15.17,22.98,006,Furnishings,01,Furniture
+930,Memorex Froggy Flash Drive 8 GB,Memorex,Blue,10.83,16.75,012,Accessories,03,Technology
+931,Acco 6 Outlet Guardian Premium Surge Suppressor,Acco,Gold,10.63,12.36,010,Appliances,02,Office Supplies
+932,Avoid Verbal Orders Carbonless Minifold Book,Avoid,White,1.83,3.25,011,Paper,02,Office Supplies
+933,Fellowes Presentation Covers for Comb Binding Machines,Fellowes,Blue,8.0,9.56,009,Binders,02,Office Supplies
+934,Panasonic KP-310 Heavy-Duty Electric Pencil Sharpener,Panasonic,Gold,15.39,21.98,007,Art,02,Office Supplies
+935,"Holmes Cool Mist Humidifier for the Whole House with 8-Gallon Output per Day, Extended Life Filter",Holmes,White,10.95,16.36,010,Appliances,02,Office Supplies
+936,"SAFCO Commercial Wire Shelving, Black",SAFCO,White,86.39,119.98,005,Storage,02,Office Supplies
+937,Tensor Computer Mounted Lamp,Tensor,White,10.87,14.89,006,Furnishings,01,Furniture
+938,Polycom SoundPoint IP 450 VoIP phone,Polycom,White,167.14,174.53,008,Phones,03,Technology
+939,"Rediform S.O.S. 1-Up Phone Message Bk, 4-1/4x3-1/16 Bk, 1 Form/Pg, 40 Messages/Bk, 3/Pk",Rediform,White,4.88,9.38,011,Paper,02,Office Supplies
+940,Cisco CP-7937G Unified IP Conference Station Phone,Cisco,Amber,250.45,347.85,016,Machines,03,Technology
+941,Boston 16701 Slimline Battery Pencil Sharpener,Boston,Amber,11.16,14.35,007,Art,02,Office Supplies
+942,Avery 494,Avery,Amber,1.41,2.45,003,Labels,02,Office Supplies
+943,"Memo Book, 100 Message Capacity, 5 3/8” x 11”",Memo,Silver,3.37,6.4,011,Paper,02,Office Supplies
+944,Newell 35,Newell,White,2.33,3.11,007,Art,02,Office Supplies
+945,Wilson Jones 14 Line Acrylic Coated Pressboard Data Binders,Wilson,Gold,2.83,4.36,009,Binders,02,Office Supplies
+946,Avery Non-Stick Heavy Duty View Round Locking Ring Binders,Avery,Black,3.11,5.68,009,Binders,02,Office Supplies
+947,Hanging Personal Folder File,Hanging,Gold,11.78,14.78,005,Storage,02,Office Supplies
+948,Xerox 1909,Xerox,Black,14.25,24.27,011,Paper,02,Office Supplies
+949,"Leather Task Chair, Black",Leather,Gold,72.78,75.66,002,Chairs,01,Furniture
+950,"It's Hot Message Books with Stickers, 2 3/4"" x 5""",It's,Ruby,4.07,6.45,011,Paper,02,Office Supplies
+951,Digium D40 VoIP phone,Digium,Blue,91.58,112.75,008,Phones,03,Technology
+952,DYMO CardScan Personal V9 Business Card Scanner,DYMO,Silver,80.0,122.17,016,Machines,03,Technology
+953,Case Logic 2.4GHz Wireless Keyboard,Case,Silver,32.8,45.55,012,Accessories,03,Technology
+954,Logitech Desktop MK120 Mouse and keyboard Combo,Logitech,White,14.72,15.57,012,Accessories,03,Technology
+955,"Pressboard Data Binder, Crimson, 12"" X 8 1/2""",Pressboard,Amber,2.88,3.68,009,Binders,02,Office Supplies
+956,"Lesro Round Back Collection Coffee Table, End Table",Lesro,Ruby,102.52,142.39,004,Tables,01,Furniture
+957,Hoover WindTunnel Plus Canister Vacuum,Hoover,White,261.54,339.03,010,Appliances,02,Office Supplies
+958,Xerox 1934,Xerox,Blue,28.55,54.86,011,Paper,02,Office Supplies
+959,Newell 329,Newell,Blue,2.43,3.03,007,Art,02,Office Supplies
+960,Panasonic KX T7731-B Digital phone,Panasonic,Blue,72.99,82.49,008,Phones,03,Technology
+961,"Safco Wire Cube Shelving System, For Use as 4 or 5 14"" Cubes, Black",Safco,Amber,30.19,31.29,005,Storage,02,Office Supplies
+962,White Computer Printout Paper by Universal,White,Blue,19.77,34.57,011,Paper,02,Office Supplies
+963,Revere Boxed Rubber Bands by Revere,Revere,Black,1.2,1.66,014,Fasteners,02,Office Supplies
+964,"Eldon 200 Class Desk Accessories, Black",Eldon,Amber,3.89,6.28,006,Furnishings,01,Furniture
+965,Ames Color-File Green Diamond Border X-ray Mailers,Ames,Blue,44.51,75.58,013,Envelopes,02,Office Supplies
+966,"Bevis Oval Conference Table, Walnut",Bevis,Silver,138.84,192.84,004,Tables,01,Furniture
+967,Hon 61000 Series Interactive Training Tables,Hon,Ruby,21.38,29.69,004,Tables,01,Furniture
+968,"Acco PRESSTEX Data Binder with Storage Hooks, Light Blue, 9 1/2"" X 11""",Acco,Black,2.8,3.96,009,Binders,02,Office Supplies
+969,Xerox 217,Xerox,White,3.37,6.07,011,Paper,02,Office Supplies
+970,"Bush Andora Conference Table, Maple/Graphite Gray Finish",Bush,Ruby,86.18,119.69,004,Tables,01,Furniture
+971,Xerox 189,Xerox,White,54.52,93.81,011,Paper,02,Office Supplies
+972,Panasonic KP-150 Electric Pencil Sharpener,Panasonic,Gold,27.93,35.85,007,Art,02,Office Supplies
+973,GBC Recycled Regency Composition Covers,GBC,Silver,32.28,49.66,009,Binders,02,Office Supplies
+974,"DAX Executive Solid Wood Document Frame, Desktop or Hang, Mahogany, 5 x 7",DAX,Amber,8.3,11.54,006,Furnishings,01,Furniture
+975,ShoreTel ShorePhone IP 230 VoIP phone,ShoreTel,Amber,118.29,138.41,008,Phones,03,Technology
+976,Petty Cash Envelope,Petty,Amber,13.75,23.19,011,Paper,02,Office Supplies
+977,3M Replacement Filter for Office Air Cleaner for 20' x 33' Room,3M,Silver,15.6,21.67,010,Appliances,02,Office Supplies
+978,Samsung Rugby III,Samsung,Black,48.17,57.74,008,Phones,03,Technology
+979,"Acco Four Pocket Poly Ring Binder with Label Holder, Smoke, 1""",Acco,Silver,4.1,4.36,009,Binders,02,Office Supplies
+980,Canvas Sectional Post Binders,Canvas,Ruby,12.98,15.09,009,Binders,02,Office Supplies
+981,Strathmore Photo Mount Cards,Strathmore,Silver,3.66,6.46,011,Paper,02,Office Supplies
+982,Xerox 203,Xerox,Gold,3.37,5.99,011,Paper,02,Office Supplies
+983,Plantronics Audio 995 Wireless Stereo Headset,Plantronics,Silver,73.67,106.29,012,Accessories,03,Technology
+984,Xerox 1948,Xerox,Silver,5.49,9.99,011,Paper,02,Office Supplies
+985,Global Super Steno Chair,Global,Black,57.36,79.66,002,Chairs,01,Furniture
+986,OtterBox Defender Series Case - Samsung Galaxy S4,OtterBox,Amber,20.99,25.55,008,Phones,03,Technology
+987,Wilson Jones Suede Grain Vinyl Binders,Wilson,Amber,1.42,2.05,009,Binders,02,Office Supplies
+988,OtterBox Defender Series Case - iPhone 5c,OtterBox,Blue,25.89,26.63,008,Phones,03,Technology
+989,Wilson Jones DublLock D-Ring Binders,Wilson,Black,3.38,5.96,009,Binders,02,Office Supplies
+990,Surelock Post Binders,Surelock,Blue,15.28,22.55,009,Binders,02,Office Supplies
+991,Hewlett-Packard Deskjet 3050a All-in-One Color Inkjet Printer,Hewlett-Packard,Blue,197.6,380.0,016,Machines,03,Technology
+992,Ibico Plastic Spiral Binding Combs,Ibico,Amber,16.42,23.41,009,Binders,02,Office Supplies
+993,"Iceberg OfficeWorks 42"" Round Tables",Iceberg,Gold,82.98,115.25,004,Tables,01,Furniture
+994,DAX Wood Document Frame,DAX,Blue,8.79,11.95,006,Furnishings,01,Furniture
+995,Wilson Jones Heavy-Duty Casebound Ring Binders with Metal Hinges,Wilson,Blue,18.01,25.19,009,Binders,02,Office Supplies
+996,Global Executive Mid-Back Manager's Chair,Global,Blue,215.33,257.03,002,Chairs,01,Furniture
+997,Xerox 1946,Xerox,Blue,3.37,6.08,011,Paper,02,Office Supplies
+998,Newell 320,Newell,Silver,3.12,3.54,007,Art,02,Office Supplies
+999,"Eldon Image Series Desk Accessories, Burgundy",Eldon,Blue,2.68,3.59,006,Furnishings,01,Furniture
+1000,Newell 340,Newell,Silver,2.04,2.88,007,Art,02,Office Supplies
+1001,Avery 506,Avery,Gold,2.23,3.89,003,Labels,02,Office Supplies
+1002,Xerox 192,Xerox,White,3.37,6.48,011,Paper,02,Office Supplies
+1003,HP Office Recycled Paper (20Lb. and 87 Bright),HP,Black,2.95,5.6,011,Paper,02,Office Supplies
+1004,X-Rack File for Hanging Folders,X-Rack,Gold,8.35,10.61,005,Storage,02,Office Supplies
+1005,Xerox 199,Xerox,Amber,2.35,3.58,011,Paper,02,Office Supplies
+1006,WD My Passport Ultra 500GB Portable External Hard Drive,WD,Black,48.97,59.0,012,Accessories,03,Technology
+1007,Cisco IP Phone 7961G-GE VoIP phone,Cisco,Gold,108.12,150.16,008,Phones,03,Technology
+1008,Logitech Trackman Marble Mouse,Logitech,Gold,17.39,27.63,012,Accessories,03,Technology
+1009,"Adams Telephone Message Book W/Dividers/Space For Phone Numbers, 5 1/4""X8 1/2"", 300/Messages",Adams,Gold,3.0,5.54,011,Paper,02,Office Supplies
+1010,Acco Perma 3000 Stacking Storage Drawers,Acco,Ruby,16.99,17.78,005,Storage,02,Office Supplies
+1011,Xerox 197,Xerox,Silver,17.04,27.88,011,Paper,02,Office Supplies
+1012,"iKross Bluetooth Portable Keyboard + Cell Phone Stand Holder + Brush for Apple iPhone 5S 5C 5, 4S 4",iKross,Gold,15.08,19.9,008,Phones,03,Technology
+1013,Hon 2111 Invitation Series Corner Table,Hon,Ruby,125.62,174.47,004,Tables,01,Furniture
+1014,Lexmark X 9575 Professional All-in-One Color Printer,Lexmark,Ruby,51.48,99.0,016,Machines,03,Technology
+1015,Ibico Covers for Plastic or Wire Binding Elements,Ibico,Black,6.33,9.2,009,Binders,02,Office Supplies
+1016,Newell 325,Newell,Silver,2.89,3.77,007,Art,02,Office Supplies
+1017,Xerox 1970,Xerox,Black,2.64,4.62,011,Paper,02,Office Supplies
+1018,12 Colored Short Pencils,12,Silver,1.9,2.27,007,Art,02,Office Supplies
+1019,"Master Caster Door Stop, Large Neon Orange",Master,White,4.15,5.72,006,Furnishings,01,Furniture
+1020,Rubber Band Ball,Rubber,Ruby,2.63,3.65,014,Fasteners,02,Office Supplies
+1021,Loose Memo Sheets,Loose,Black,1.93,3.65,011,Paper,02,Office Supplies
+1022,Xerox 1988,Xerox,Blue,17.04,26.9,011,Paper,02,Office Supplies
+1023,"Neat Ideas Personal Hanging Folder Files, Black",Neat,Black,9.94,12.58,005,Storage,02,Office Supplies
+1024,Belkin OmniView SE Rackmount Kit,Belkin,Black,25.55,35.48,005,Storage,02,Office Supplies
+1025,"Rogers Jumbo File, Granite",Rogers,Blue,9.53,13.24,005,Storage,02,Office Supplies
+1026,"Commercial WindTunnel Clean Air Upright Vacuum, Replacement Belts, Filtration Bags",Commercial,Ruby,2.88,2.97,010,Appliances,02,Office Supplies
+1027,"Tenex Personal Self-Stacking Standard File Box, Black/Gray",Tenex,Blue,12.34,15.33,005,Storage,02,Office Supplies
+1028,Hoover Commercial Soft Guard Upright Vacuum And Disposable Filtration Bags,Hoover,Silver,3.66,5.09,010,Appliances,02,Office Supplies
+1029,Avery 481,Avery,Amber,1.6,3.04,003,Labels,02,Office Supplies
+1030,Newell 310,Newell,Amber,1.25,1.55,007,Art,02,Office Supplies
+1031,Newell 319,Newell,Silver,13.89,18.28,007,Art,02,Office Supplies
+1032,Avery 518,Avery,Black,1.64,3.04,003,Labels,02,Office Supplies
+1033,Sensible Storage WireTech Storage Systems,Sensible,Gold,47.07,65.38,005,Storage,02,Office Supplies
+1034,Kingston Digital DataTraveler 16GB USB 2.0,Kingston,Silver,7.25,8.38,012,Accessories,03,Technology
+1035,GBC Imprintable Covers,GBC,Blue,5.6,6.71,009,Binders,02,Office Supplies
+1036,Newell 347,Newell,Amber,3.04,3.99,007,Art,02,Office Supplies
+1037,Pastel Pink Envelopes,Pastel,Gold,3.79,7.28,013,Envelopes,02,Office Supplies
+1038,Belkin F8E887 USB Wired Ergonomic Keyboard,Belkin,Black,23.69,26.85,012,Accessories,03,Technology
+1039,ARKON Windshield Dashboard Air Vent Car Mount Holder,ARKON,Blue,11.16,15.5,008,Phones,03,Technology
+1040,Xerox 1949,Xerox,Silver,2.54,4.09,011,Paper,02,Office Supplies
+1041,"Conquest 14 Commercial Heavy-Duty Upright Vacuum, Collection System, Accessory Kit",Conquest,Ruby,40.44,45.57,010,Appliances,02,Office Supplies
+1042,Xerox 1886,Xerox,Silver,24.91,46.53,011,Paper,02,Office Supplies
+1043,"Acco Clips to Go Binder Clips, 24 Clips in Two Sizes",Acco,Ruby,1.88,3.48,014,Fasteners,02,Office Supplies
+1044,"Dixon Ticonderoga Erasable Colored Pencil Set, 12-Color",Dixon,White,3.95,5.38,007,Art,02,Office Supplies
+1045,Pyle PRT45 Retro Home Telephone,Pyle,Black,44.72,50.39,008,Phones,03,Technology
+1046,Spiral Phone Message Books with Labels by Adams,Spiral,Amber,2.28,4.0,011,Paper,02,Office Supplies
+1047,Sauder Inglewood Library Bookcases,Sauder,Silver,131.65,153.88,001,Bookcases,01,Furniture
+1048,Xerox 1901,Xerox,Silver,2.9,4.22,011,Paper,02,Office Supplies
+1049,Acme Elite Stainless Steel Scissors,Acme,Amber,6.17,7.92,015,Supplies,02,Office Supplies
+1050,"Tenex 46"" x 60"" Computer Anti-Static Chairmat, Rectangular Shaped",Tenex,Blue,84.78,90.72,006,Furnishings,01,Furniture
+1051,Prang Drawing Pencil Set,Prang,White,1.87,2.57,007,Art,02,Office Supplies
+1052,"BOSTON Ranger #55 Pencil Sharpener, Black",BOSTON,White,18.45,22.91,007,Art,02,Office Supplies
+1053,Newell 307,Newell,Blue,1.31,1.61,007,Art,02,Office Supplies
+1054,Panasonic KP-4ABK Battery-Operated Pencil Sharpener,Panasonic,Ruby,10.39,14.64,007,Art,02,Office Supplies
+1055,Avery Binder Labels,Avery,Gold,2.02,3.26,009,Binders,02,Office Supplies
+1056,VTech DS6151,VTech,Silver,90.71,109.86,008,Phones,03,Technology
+1057,V7 USB Numeric Keypad,V7,Ruby,20.79,28.87,012,Accessories,03,Technology
+1058,Peel-Off China Markers,Peel-Off,Ruby,5.76,9.29,007,Art,02,Office Supplies
+1059,Acco Perma 2700 Stacking Storage Drawers,Acco,Silver,25.28,26.02,005,Storage,02,Office Supplies
+1060,"Wirebound Message Books, Four 2 3/4 x 5 White Forms per Page",Wirebound,Ruby,3.61,6.41,011,Paper,02,Office Supplies
+1061,"GE 48"" Fluorescent Tube, Cool White Energy Saver, 34 Watts, 30/Box",GE,Gold,49.62,93.07,006,Furnishings,01,Furniture
+1062,Micro Innovations USB RF Wireless Keyboard with Mouse,Micro,Black,19.75,24.44,012,Accessories,03,Technology
+1063,Plantronics Savi W720 Multi-Device Wireless Headset System,Plantronics,Blue,236.29,390.3,012,Accessories,03,Technology
+1064,"Stacking Tray, Side-Loading, Legal, Smoke",Stacking,Gold,2.1,2.91,006,Furnishings,01,Furniture
+1065,Smead Adjustable Mobile File Trolley with Lockable Top,Smead,Black,306.01,398.23,005,Storage,02,Office Supplies
+1066,Jawbone MINI JAMBOX Wireless Bluetooth Speaker,Jawbone,Blue,81.09,112.63,008,Phones,03,Technology
+1067,Weyerhaeuser First Choice Laser/Copy Paper (20Lb. and 88 Bright),Weyerhaeuser,Gold,3.37,6.22,011,Paper,02,Office Supplies
+1068,Canon PC940 Copier,Canon,Silver,238.49,377.99,017,Copiers,03,Technology
+1069,Multicolor Computer Printout Paper,Multicolor,Black,54.52,99.33,011,Paper,02,Office Supplies
+1070,"Brites Rubber Bands, 1 1/2 oz. Box",Brites,Ruby,1.35,1.87,014,Fasteners,02,Office Supplies
+1071,Catalog Binders with Expanding Posts,Catalog,Gold,21.8,30.28,009,Binders,02,Office Supplies
+1072,Grandstream GXP2100 Mainstream Business Phone,Grandstream,Amber,55.07,59.66,008,Phones,03,Technology
+1073,Xerox 1940,Xerox,Amber,28.03,51.3,011,Paper,02,Office Supplies
+1074,Xerox 1986,Xerox,Silver,3.47,6.58,011,Paper,02,Office Supplies
+1075,Binder Clips by OIC,Binder,White,0.77,1.34,014,Fasteners,02,Office Supplies
+1076,"Wilson Jones 1"" Hanging DublLock Ring Binders",Wilson,White,1.84,2.56,009,Binders,02,Office Supplies
+1077,RCA Visys Integrated PBX 8-Line Router,RCA,Ruby,50.24,57.12,008,Phones,03,Technology
+1078,GBC VeloBind Cover Sets,GBC,Black,7.72,8.16,009,Binders,02,Office Supplies
+1079,Colored Push Pins,Colored,Silver,1.16,1.67,014,Fasteners,02,Office Supplies
+1080,Logitech G105 Gaming Keyboard,Logitech,Silver,48.68,54.28,012,Accessories,03,Technology
+1081,Xerox 1925,Xerox,Gold,17.04,27.19,011,Paper,02,Office Supplies
+1082,QVS USB Car Charger 2-Port 2.1Amp for iPod/iPhone/iPad/iPad 2/iPad 3,QVS,Amber,3.82,6.09,008,Phones,03,Technology
+1083,DAX Natural Wood-Tone Poster Frame,DAX,Gold,16.95,22.34,006,Furnishings,01,Furniture
+1084,StarTech.com 10/100 VDSL2 Ethernet Extender Kit,StarTech.com,Ruby,129.08,179.28,016,Machines,03,Technology
+1085,"Acco Smartsocket Table Surge Protector, 6 Color-Coded Adapter Outlets",Acco,Black,43.44,56.62,010,Appliances,02,Office Supplies
+1086,GBC ProClick Spines for 32-Hole Punch,GBC,Blue,3.98,5.53,009,Binders,02,Office Supplies
+1087,Memorex Mini Travel Drive 4 GB USB 2.0 Flash Drive,Memorex,Amber,5.02,6.81,012,Accessories,03,Technology
+1088,Memorex Micro Travel Drive 16 GB,Memorex,Blue,11.03,14.27,012,Accessories,03,Technology
+1089,Avery 497,Avery,Blue,1.6,3.0,003,Labels,02,Office Supplies
+1090,Avery 500,Avery,White,3.87,7.31,003,Labels,02,Office Supplies
+1091,"""While you Were Out"" Message Book, One Form per Page","""While",Silver,1.85,3.15,011,Paper,02,Office Supplies
+1092,Rediform Voice Mail Log Books,Rediform,Silver,1.55,2.65,011,Paper,02,Office Supplies
+1093,O'Sullivan Manor Hill 2-Door Library in Brianna Oak,O'Sullivan,Amber,98.81,137.24,001,Bookcases,01,Furniture
+1094,Nu-Dell Float Frame 11 x 14 1/2,Nu-Dell,Gold,5.21,7.76,006,Furnishings,01,Furniture
+1095,Logitech G600 MMO Gaming Mouse,Logitech,Ruby,51.19,76.94,012,Accessories,03,Technology
+1096,"Sauder Facets Collection Library, Sky Alder Finish",Sauder,Amber,102.79,142.77,001,Bookcases,01,Furniture
+1097,Avanti 4.4 Cu. Ft. Refrigerator,Avanti,Black,130.31,146.29,010,Appliances,02,Office Supplies
+1098,Hoover Replacement Belt for Commercial Guardsman Heavy-Duty Upright Vacuum,Hoover,Ruby,1.55,1.63,010,Appliances,02,Office Supplies
+1099,Fellowes Advanced 8 Outlet Surge Suppressor with Phone/Fax Protection,Fellowes,Amber,20.26,24.43,010,Appliances,02,Office Supplies
+1100,"SAFCO PlanMaster Heigh-Adjustable Drafting Table Base, 43w x 30d x 30-37h, Black",SAFCO,Ruby,223.65,267.08,004,Tables,01,Furniture
+1101,White GlueTop Scratch Pads,White,Ruby,8.12,13.32,011,Paper,02,Office Supplies
+1102,Holmes HEPA Air Purifier,Holmes,Silver,14.16,17.11,010,Appliances,02,Office Supplies
+1103,"TRENDnet 56K USB 2.0 Phone, Internet and Fax Modem",TRENDnet,Ruby,16.57,25.06,012,Accessories,03,Technology
+1104,Xerox 231,Xerox,Blue,3.37,5.65,011,Paper,02,Office Supplies
+1105,Hon 2111 Invitation Series Straight Table,Hon,Gold,81.6,113.34,004,Tables,01,Furniture
+1106,Xerox 1962,Xerox,Silver,2.35,3.91,011,Paper,02,Office Supplies
+1107,Wilson Electronics DB Pro Signal Booster,Wilson,Silver,261.34,277.45,008,Phones,03,Technology
+1108,"Sauder Camden County Barrister Bookcase, Planked Cherry Finish",Sauder,Gold,104.04,106.46,001,Bookcases,01,Furniture
+1109,"DXL Angle-View Binders with Locking Rings, Black",DXL,Gold,3.17,4.79,009,Binders,02,Office Supplies
+1110,"Sauder Camden County Collection Libraries, Planked Cherry Finish",Sauder,Gold,72.37,100.52,001,Bookcases,01,Furniture
+1111,Advantus Panel Wall Certificate Holder - 8.5x11,Advantus,Black,7.08,11.78,006,Furnishings,01,Furniture
+1112,Avery 478,Avery,Blue,2.5,4.91,003,Labels,02,Office Supplies
+1113,"Acco Data Flex Cable Posts For Top & Bottom Load Binders, 6"" Capacity",Acco,Black,5.74,7.38,009,Binders,02,Office Supplies
+1114,Recycled Steel Personal File for Standard File Folders,Recycled,Gold,40.91,53.63,005,Storage,02,Office Supplies
+1115,Blackstonian Pencils,Blackstonian,Blue,1.92,2.59,007,Art,02,Office Supplies
+1116,Xerox 1919,Xerox,Silver,20.9,39.15,011,Paper,02,Office Supplies
+1117,Tops Wirebound Message Log Books,Tops,Black,1.78,2.95,011,Paper,02,Office Supplies
+1118,AT&T CL82213,AT&T,Black,20.58,28.31,008,Phones,03,Technology
+1119,Maxell LTO Ultrium - 800 GB,Maxell,White,22.67,26.49,012,Accessories,03,Technology
+1120,Office Star - Professional Matrix Back Chair with 2-to-1 Synchro Tilt and Mesh Fabric Seat,Office,Black,266.74,313.38,002,Chairs,01,Furniture
+1121,"Hunt BOSTON Vista Battery-Operated Pencil Sharpener, Black",Hunt,White,8.51,10.49,007,Art,02,Office Supplies
+1122,GE 30522EE2,GE,White,82.35,115.99,008,Phones,03,Technology
+1123,"Ink Jet Note and Greeting Cards, 8-1/2"" x 5-1/2"" Card Size",Ink,Gold,12.14,20.23,011,Paper,02,Office Supplies
+1124,Logitech Wireless Marathon Mouse M705,Logitech,Black,28.49,46.99,012,Accessories,03,Technology
+1125,Mediabridge Sport Armband iPhone 5s,Mediabridge,White,6.18,8.59,008,Phones,03,Technology
+1126,DAX Cubicle Frames - 8x10,DAX,Black,4.04,4.84,006,Furnishings,01,Furniture
+1127,Xerox 1929,Xerox,White,12.33,21.98,011,Paper,02,Office Supplies
+1128,Avery 501,Avery,Gold,1.96,3.02,003,Labels,02,Office Supplies
+1129,Avery 513,Avery,Blue,2.69,4.26,003,Labels,02,Office Supplies
+1130,Harmony Air Purifier,Harmony,Ruby,120.96,149.75,010,Appliances,02,Office Supplies
+1131,"Electrix Incandescent Magnifying Lamp, Black",Electrix,Black,16.89,23.46,006,Furnishings,01,Furniture
+1132,Honeywell Enviracaire Portable Air Cleaner for up to 8 x 10 Room,Honeywell,Amber,23.94,33.25,010,Appliances,02,Office Supplies
+1133,"Global Stack Chair with Arms, Black",Global,Silver,21.89,25.92,002,Chairs,01,Furniture
+1134,Xerox 206,Xerox,Silver,3.37,5.54,011,Paper,02,Office Supplies
+1135,"Seth Thomas 14"" Day/Date Wall Clock",Seth,White,17.94,27.47,006,Furnishings,01,Furniture
+1136,Samsung Galaxy S4 Mini,Samsung,White,333.69,407.32,008,Phones,03,Technology
+1137,Apple iPhone 5,Apple,Black,474.38,541.53,008,Phones,03,Technology
+1138,Polycom VVX 310 VoIP phone,Polycom,Gold,133.19,155.69,008,Phones,03,Technology
+1139,Bady BDG101FRU Card Printer,Bady,White,567.99,662.85,016,Machines,03,Technology
+1140,Xerox 1998,Xerox,White,3.37,5.18,011,Paper,02,Office Supplies
+1141,Honeywell Quietcare HEPA Air Cleaner,Honeywell,Gold,52.7,76.6,010,Appliances,02,Office Supplies
+1142,Hon Olson Stacker Stools,Hon,Gold,101.38,120.33,002,Chairs,01,Furniture
+1143,"Dana Fluorescent Magnifying Lamp, White, 36""",Dana,Silver,35.69,41.51,006,Furnishings,01,Furniture
+1144,Flat Face Poster Frame,Flat,Ruby,10.93,13.3,006,Furnishings,01,Furniture
+1145,"Multi-Use Personal File Cart and Caster Set, Three Stacking Bins",Multi-Use,Gold,25.03,33.5,005,Storage,02,Office Supplies
+1146,Xerox 1981,Xerox,Amber,2.9,5.05,011,Paper,02,Office Supplies
+1147,Tops White Computer Printout Paper,Tops,Blue,25.92,48.91,011,Paper,02,Office Supplies
+1148,"Wilson Jones Elliptical Ring 3 1/2"" Capacity Binders, 800 sheets",Wilson,White,14.31,19.87,009,Binders,02,Office Supplies
+1149,Classic Ivory Antique Telephone ZL1810,Classic,Amber,75.37,85.42,008,Phones,03,Technology
+1150,"Sauder Forest Hills Library with Doors, Woodland Oak Finish",Sauder,Ruby,73.02,101.42,001,Bookcases,01,Furniture
+1151,"Executive Impressions 8-1/2"" Career Panel/Partition Cubicle Clock",Executive,Black,6.86,9.51,006,Furnishings,01,Furniture
+1152,Jabra SPEAK 410 Multidevice Speakerphone,Jabra,Amber,154.49,155.28,008,Phones,03,Technology
+1153,Xerox 211,Xerox,Blue,3.37,5.53,011,Paper,02,Office Supplies
+1154,Tennsco Industrial Shelving,Tennsco,Silver,31.82,44.19,005,Storage,02,Office Supplies
+1155,Newell 334,Newell,Ruby,14.68,19.69,007,Art,02,Office Supplies
+1156,"Hon 30"" x 60"" Table with Locking Drawer",Hon,Black,155.52,216.0,004,Tables,01,Furniture
+1157,Safco Drafting Table,Safco,Silver,50.4,53.23,004,Tables,01,Furniture
+1158,Avery 510,Avery,Gold,1.95,3.11,003,Labels,02,Office Supplies
+1159,Ultra Door Pull Handle,Ultra,Ruby,7.05,9.82,006,Furnishings,01,Furniture
+1160,Avery Hi-Liter Fluorescent Desk Style Markers,Avery,Black,2.13,3.38,007,Art,02,Office Supplies
+1161,"IBM Multi-Purpose Copy Paper, 8 1/2 x 11"", Case",IBM,White,17.04,28.66,011,Paper,02,Office Supplies
+1162,Newell 309,Newell,Silver,8.08,9.82,007,Art,02,Office Supplies
+1163,GBC DocuBind TL300 Electric Binding System,GBC,Ruby,475.4,535.77,009,Binders,02,Office Supplies
+1164,Jiffy Padded Mailers with Self-Seal Closure,Jiffy,Blue,9.5,14.9,013,Envelopes,02,Office Supplies
+1165,GBC DocuBind 200 Manual Binding Machine,GBC,Amber,210.49,280.65,009,Binders,02,Office Supplies
+1166,"SKILCRAFT Telephone Shoulder Rest, 2"" x 6.5"" x 2.5"", Black",SKILCRAFT,Silver,5.39,7.02,008,Phones,03,Technology
+1167,Global Comet Stacking Armless Chair,Global,White,215.32,252.06,002,Chairs,01,Furniture
+1168,Pressboard Hanging Data Binders for Unburst Sheets,Pressboard,Amber,1.69,2.35,009,Binders,02,Office Supplies
+1169,Hand-Finished Solid Wood Document Frame,Hand-Finished,Black,23.96,32.52,006,Furnishings,01,Furniture
+1170,"DAX Charcoal/Nickel-Tone Document Frame, 5 x 7",DAX,White,5.21,7.34,006,Furnishings,01,Furniture
+1171,Xerox 1891,Xerox,Amber,25.92,44.02,011,Paper,02,Office Supplies
+1172,Hewlett-Packard Deskjet 5550 Printer,Hewlett-Packard,Black,182.46,199.04,016,Machines,03,Technology
+1173,Avery 474,Avery,White,1.47,2.61,003,Labels,02,Office Supplies
+1174,Panasonic KX T7736-B Digital phone,Panasonic,Black,112.46,125.96,008,Phones,03,Technology
+1175,GBC DocuBind TL200 Manual Binding Machine,GBC,Gold,118.71,187.95,009,Binders,02,Office Supplies
+1176,Global Commerce Series Low-Back Swivel/Tilt Chairs,Global,Silver,182.46,184.17,002,Chairs,01,Furniture
+1177,Cisco SPA 502G IP Phone,Cisco,Ruby,83.96,98.24,008,Phones,03,Technology
+1178,Avaya 4621SW VoIP phone,Avaya,Black,52.5,59.16,008,Phones,03,Technology
+1179,Xerox 214,Xerox,Ruby,3.37,5.81,011,Paper,02,Office Supplies
+1180,Motorola Moto X,Motorola,Silver,248.19,271.99,008,Phones,03,Technology
+1181,O'Sullivan 2-Shelf Heavy-Duty Bookcases,O'Sullivan,Ruby,24.82,34.47,001,Bookcases,01,Furniture
+1182,Enermax Briskie RF Wireless Keyboard and Mouse Combo,Enermax,Black,13.29,19.56,012,Accessories,03,Technology
+1183,GBC Twin Loop Wire Binding Elements,GBC,Silver,16.64,22.16,009,Binders,02,Office Supplies
+1184,"Perma STOR-ALL Hanging File Box, 13 1/8""W x 12 1/4""D x 10 1/2""H",Perma,Ruby,4.96,5.47,005,Storage,02,Office Supplies
+1185,BIC Brite Liner Grip Highlighters,BIC,Amber,0.9,1.43,007,Art,02,Office Supplies
+1186,WD My Passport Ultra 2TB Portable External Hard Drive,WD,White,99.96,114.24,012,Accessories,03,Technology
+1187,"Holmes Replacement Filter for HEPA Air Cleaner, Medium Room",Holmes,Blue,6.46,11.33,010,Appliances,02,Office Supplies
+1188,Imation Clip USB flash drive - 8 GB,Imation,Ruby,17.67,17.75,012,Accessories,03,Technology
+1189,Newell 3-Hole Punched Plastic Slotted Magazine Holders for Binders,Newell,Blue,2.38,2.56,009,Binders,02,Office Supplies
+1190,Acco 6 Outlet Guardian Standard Surge Suppressor,Acco,Gold,8.46,9.99,010,Appliances,02,Office Supplies
+1191,"Acme Hot Forged Carbon Steel Scissors with Nickel-Plated Handles, 3 7/8"" Cut, 8""L",Acme,Silver,9.87,12.74,015,Supplies,02,Office Supplies
+1192,Avery Heavy-Duty EZD View Binder with Locking Rings,Avery,White,3.45,4.17,009,Binders,02,Office Supplies
+1193,Belkin Standard 104 key USB Keyboard,Belkin,White,12.4,12.64,012,Accessories,03,Technology
+1194,Avaya IP Phone 1140E VoIP phone,Avaya,Silver,206.45,278.99,008,Phones,03,Technology
+1195,"Global Wood Trimmed Manager's Task Chair, Khaki",Global,Amber,50.85,70.63,002,Chairs,01,Furniture
+1196,Newell 321,Newell,White,2.33,2.98,007,Art,02,Office Supplies
+1197,Jabra Supreme Plus Driver Edition Headset,Jabra,Ruby,86.39,98.17,008,Phones,03,Technology
+1198,Binder Posts,Binder,Amber,3.1,3.59,009,Binders,02,Office Supplies
+1199,Bevis Round Conference Table Top & Single Column Base,Bevis,Black,115.61,120.92,004,Tables,01,Furniture
+1200,Xerox 1978,Xerox,White,2.95,5.13,011,Paper,02,Office Supplies
+1201,"Eldon Spacemaker Box, Quick-Snap Lid, Clear",Eldon,Blue,2.3,2.82,007,Art,02,Office Supplies
+1202,Plymouth Boxed Rubber Bands by Plymouth,Plymouth,Amber,3.09,4.29,014,Fasteners,02,Office Supplies
+1203,3.6 Cubic Foot Counter Height Office Refrigerator,3.6,White,117.85,163.68,010,Appliances,02,Office Supplies
+1204,"O'Sullivan Elevations Bookcase, Cherry Finish",O'Sullivan,Black,76.49,106.24,001,Bookcases,01,Furniture
+1205,Eldon ProFile File 'N Store Portable File Tub Letter/Legal Size Black,Eldon,Blue,13.9,17.54,005,Storage,02,Office Supplies
+1206,Southworth Parchment Paper & Envelopes,Southworth,Blue,3.53,5.58,011,Paper,02,Office Supplies
+1207,"Tennsco Lockers, Sand",Tennsco,Blue,15.94,18.5,005,Storage,02,Office Supplies
+1208,Xerox 1922,Xerox,White,2.54,3.98,011,Paper,02,Office Supplies
+1209,GBC Personal VeloBind Strips,GBC,Silver,4.18,5.81,009,Binders,02,Office Supplies
+1210,Novimex Fabric Task Chair,Novimex,Silver,34.9,48.47,002,Chairs,01,Furniture
+1211,"Master Big Foot Doorstop, Beige",Master,Black,3.64,5.07,006,Furnishings,01,Furniture
+1212,Microsoft Wireless Mobile Mouse 4000,Microsoft,Blue,27.19,39.46,012,Accessories,03,Technology
+1213,"Letter/Legal File Tote with Clear Snap-On Lid, Black Granite",Letter/Legal,White,11.88,15.6,005,Storage,02,Office Supplies
+1214,"Avery Framed View Binder, EZD Ring (Locking), Navy, 1 1/2""",Avery,Black,3.78,5.25,009,Binders,02,Office Supplies
+1215,Xerox 1952,Xerox,White,2.64,4.88,011,Paper,02,Office Supplies
+1216,"Fellowes Twister Kit, Gray/Clear, 3/pkg",Fellowes,Ruby,3.13,4.35,009,Binders,02,Office Supplies
+1217,Plantronics Audio 478 Stereo USB Headset,Plantronics,Ruby,32.49,47.64,012,Accessories,03,Technology
+1218,Hon 94000 Series Round Tables,Hon,Ruby,177.71,246.82,004,Tables,01,Furniture
+1219,Anker Ultra-Slim Mini Bluetooth 3.0 Wireless Keyboard,Anker,Black,15.39,19.22,012,Accessories,03,Technology
+1220,"Plantronics CS 50-USB - headset - Convertible, Monaural",Plantronics,Black,99.27,112.98,008,Phones,03,Technology
+1221,Computer Printout Paper with Letter-Trim Perforations,Computer,Gold,9.86,16.91,011,Paper,02,Office Supplies
+1222,Avery 52,Avery,Silver,1.96,3.61,003,Labels,02,Office Supplies
+1223,Translucent Push Pins by OIC,Translucent,Ruby,1.25,1.64,014,Fasteners,02,Office Supplies
+1224,Avery 507,Avery,Gold,1.56,2.42,003,Labels,02,Office Supplies
+1225,Newell 349,Newell,White,2.33,3.05,007,Art,02,Office Supplies
+1226,GBC DocuBind P50 Personal Binding Machine,GBC,White,33.91,45.3,009,Binders,02,Office Supplies
+1227,Boston KS Multi-Size Manual Pencil Sharpener,Boston,White,16.55,21.33,007,Art,02,Office Supplies
+1228,Tennsco 6- and 18-Compartment Lockers,Tennsco,Gold,217.44,254.07,005,Storage,02,Office Supplies
+1229,Xerox 1888,Xerox,Blue,28.85,51.32,011,Paper,02,Office Supplies
+1230,Newell 308,Newell,White,1.26,1.68,007,Art,02,Office Supplies
+1231,Polycom SoundStation2 EX Conference phone,Polycom,Ruby,287.51,330.71,008,Phones,03,Technology
+1232,Mobile Personal File Cube,Mobile,Blue,17.1,21.41,005,Storage,02,Office Supplies
+1233,DMI Eclipse Executive Suite Bookcases,DMI,Black,405.79,409.13,001,Bookcases,01,Furniture
+1234,Quality Park Security Envelopes,Quality,Amber,13.87,21.89,013,Envelopes,02,Office Supplies
+1235,"Belkin SportFit Armband For iPhone 5s/5c, Fuchsia",Belkin,Ruby,7.64,11.42,008,Phones,03,Technology
+1236,"DataProducts Ampli Magnifier Task Lamp, Black,",DataProducts,Gold,19.48,24.23,006,Furnishings,01,Furniture
+1237,Acco 6 Outlet Guardian Basic Surge Suppressor,Acco,Black,3.94,5.47,010,Appliances,02,Office Supplies
+1238,"Sanford Colorific Scented Colored Pencils, 12/Pack",Sanford,Silver,2.95,4.28,007,Art,02,Office Supplies
+1239,"Message Book, Phone, Wirebound Standard Line Memo, 2 3/4"" X 5""",Message,White,3.54,6.27,011,Paper,02,Office Supplies
+1240,Motorla HX550 Universal Bluetooth Headset,Motorla,Black,19.77,27.95,008,Phones,03,Technology
+1241,"Eldon Expressions Wood Desk Accessories, Oak",Eldon,Silver,5.24,5.55,006,Furnishings,01,Furniture
+1242,Acme Office Executive Series Stainless Steel Trimmers,Acme,Silver,6.34,7.59,015,Supplies,02,Office Supplies
+1243,"Chromcraft Bull-Nose Wood 48"" x 96"" Rectangular Conference Tables",Chromcraft,Blue,281.3,390.69,004,Tables,01,Furniture
+1244,Spigen Samsung Galaxy S5 Case Wallet,Spigen,Ruby,12.57,15.63,008,Phones,03,Technology
+1245,Newell 33,Newell,Blue,3.96,4.8,007,Art,02,Office Supplies
+1246,Panasonic KP-350BK Electric Pencil Sharpener with Auto Stop,Panasonic,Blue,24.55,31.12,007,Art,02,Office Supplies
+1247,Array Memo Cubes,Array,White,2.64,4.99,011,Paper,02,Office Supplies
+1248,Wilson Jones data.warehouse D-Ring Binders with DublLock,Wilson,Amber,4.28,5.56,009,Binders,02,Office Supplies
+1249,Xerox 1982,Xerox,Gold,12.33,19.79,011,Paper,02,Office Supplies
+1250,Hon Mobius Operator's Chair,Hon,Silver,95.93,117.64,002,Chairs,01,Furniture
+1251,Fellowes Mighty 8 Compact Surge Protector,Fellowes,Amber,14.59,18.14,010,Appliances,02,Office Supplies
+1252,Harmony HEPA Quiet Air Purifiers,Harmony,Amber,7.61,10.72,010,Appliances,02,Office Supplies
+1253,"Howard Miller 16"" Diameter Gallery Wall Clock",Howard,Silver,39.0,47.96,006,Furnishings,01,Furniture
+1254,"Eldon Executive Woodline II Desk Accessories, Mahogany",Eldon,Ruby,18.34,21.29,006,Furnishings,01,Furniture
+1255,"Boston Model 1800 Electric Pencil Sharpener, Gray",Boston,Amber,19.71,27.02,007,Art,02,Office Supplies
+1256,Polycom SoundPoint Pro SE-225 Corded phone,Polycom,Blue,85.67,100.2,008,Phones,03,Technology
+1257,Euro-Pro Shark Turbo Vacuum,Euro-Pro,Gold,22.93,28.91,010,Appliances,02,Office Supplies
+1258,"Metal Folding Chairs, Beige, 4/Carton",Metal,Silver,24.78,29.81,002,Chairs,01,Furniture
+1259,Nontoxic Chalk,Nontoxic,White,0.92,1.59,007,Art,02,Office Supplies
+1260,Xerox 1991,Xerox,Gold,12.33,22.14,011,Paper,02,Office Supplies
+1261,"Atlantic Metals Mobile 2-Shelf Bookcases, Custom Colors",Atlantic,Amber,96.0,133.34,001,Bookcases,01,Furniture
+1262,Fellowes Advanced Computer Series Surge Protectors,Fellowes,Ruby,19.07,25.78,010,Appliances,02,Office Supplies
+1263,Recycled Steel Personal File for Hanging File Folders,Recycled,Amber,42.92,50.14,005,Storage,02,Office Supplies
+1264,HTC One,HTC,Ruby,70.99,79.99,008,Phones,03,Technology
+1265,Manco Dry-Lighter Erasable Highlighter,Manco,Ruby,2.01,2.94,007,Art,02,Office Supplies
+1266,Fiskars Home & Office Scissors,Fiskars,Ruby,6.39,8.88,015,Supplies,02,Office Supplies
+1267,Eldon Cleatmat Chair Mats for Medium Pile Carpets,Eldon,Amber,30.97,43.01,006,Furnishings,01,Furniture
+1268,Avery Self-Adhesive Photo Pockets for Polaroid Photos,Avery,Gold,2.51,3.49,009,Binders,02,Office Supplies
+1269,Xerox 1959,Xerox,Blue,3.47,6.36,011,Paper,02,Office Supplies
+1270,Kensington 6 Outlet MasterPiece HOMEOFFICE Power Control Center,Kensington,Gold,64.07,90.24,010,Appliances,02,Office Supplies
+1271,Xerox 22,Xerox,Black,3.37,5.78,011,Paper,02,Office Supplies
+1272,Wi-Ex zBoost YX540 Cellular Phone Signal Booster,Wi-Ex,Blue,102.17,130.59,008,Phones,03,Technology
+1273,"Wirebound Message Books, Four 2 3/4"" x 5"" Forms per Page, 600 Sets per Book",Wirebound,Ruby,4.91,8.81,011,Paper,02,Office Supplies
+1274,Logitech diNovo Edge Keyboard,Logitech,Black,192.49,238.7,012,Accessories,03,Technology
+1275,Xerox 1989,Xerox,Silver,2.64,3.98,011,Paper,02,Office Supplies
+1276,Xerox 1984,Xerox,White,3.3,6.48,011,Paper,02,Office Supplies
+1277,Xerox 227,Xerox,Ruby,3.37,5.48,011,Paper,02,Office Supplies
+1278,Fellowes Bases and Tops For Staxonsteel/High-Stak Systems,Fellowes,Silver,25.3,33.03,005,Storage,02,Office Supplies
+1279,Deflect-o Glass Clear Studded Chair Mats,Deflect-o,White,48.5,60.75,006,Furnishings,01,Furniture
+1280,Canon PC1060 Personal Laser Copier,Canon,Amber,370.99,611.57,017,Copiers,03,Technology
+1281,Bevis Round Conference Room Tables and Bases,Bevis,Black,93.59,129.99,004,Tables,01,Furniture
+1282,Xerox 1965,Xerox,Black,3.05,5.62,011,Paper,02,Office Supplies
+1283,Bionaire 99.97% HEPA Air Cleaner,Bionaire,Black,11.39,12.48,010,Appliances,02,Office Supplies
+1284,"Eureka Sanitaire Multi-Pro Heavy-Duty Upright, Disposable Bags",Eureka,White,3.23,3.81,010,Appliances,02,Office Supplies
+1285,Balt Solid Wood Round Tables,Balt,White,247.02,343.09,004,Tables,01,Furniture
+1286,Plantronics MX500i Earset,Plantronics,Amber,29.69,41.23,008,Phones,03,Technology
+1287,Logitech G35 7.1-Channel Surround Sound Headset,Logitech,Amber,85.79,126.93,012,Accessories,03,Technology
+1288,Imation Secure Drive + Hardware Encrypted USB flash drive - 16 GB,Imation,Gold,28.87,37.04,012,Accessories,03,Technology
+1289,Wausau Papers Astrobrights Colored Envelopes,Wausau,White,3.05,5.58,013,Envelopes,02,Office Supplies
+1290,Tenex Antistatic Computer Chair Mats,Tenex,Blue,95.53,132.68,006,Furnishings,01,Furniture
+1291,"REDIFORM Incoming/Outgoing Call Register, 11"" X 8 1/2"", 100 Messages",REDIFORM,Blue,4.17,7.62,011,Paper,02,Office Supplies
+1292,Tripp Lite Isotel 6 Outlet Surge Protector with Fax/Modem Protection,Tripp,Black,43.29,46.07,010,Appliances,02,Office Supplies
+1293,Xerox 1994,Xerox,Gold,3.37,5.88,011,Paper,02,Office Supplies
+1294,Nu-Dell Executive Frame,Nu-Dell,Amber,7.96,10.5,006,Furnishings,01,Furniture
+1295,Belkin 5 Outlet SurgeMaster Power Centers,Belkin,Ruby,39.23,44.4,010,Appliances,02,Office Supplies
+1296,"TOPS Carbonless Receipt Book, Four 2-3/4 x 7-1/4 Money Receipts per Page",TOPS,Black,9.11,16.26,011,Paper,02,Office Supplies
+1297,Insertable Tab Indexes For Data Binders,Insertable,Silver,0.97,1.35,009,Binders,02,Office Supplies
+1298,Satellite Sectional Post Binders,Satellite,Silver,23.44,32.1,009,Binders,02,Office Supplies
+1299,Memorex Micro Travel Drive 32 GB,Memorex,Ruby,20.81,31.64,012,Accessories,03,Technology
+1300,Lexmark S315 Color Inkjet Printer,Lexmark,Ruby,52.99,59.99,016,Machines,03,Technology
+1301,Xerox 1926,Xerox,White,2.64,4.98,011,Paper,02,Office Supplies
+1302,Xerox 1918,Xerox,Amber,19.77,38.76,011,Paper,02,Office Supplies
+1303,SpineVue Locking Slant-D Ring Binders by Cardinal,SpineVue,Amber,4.75,5.03,009,Binders,02,Office Supplies
+1304,"Eureka The Boss Lite 10-Amp Upright Vacuum, Blue",Eureka,Silver,57.72,80.16,010,Appliances,02,Office Supplies
+1305,"Global Leather & Oak Executive Chair, Burgundy",Global,Amber,93.6,130.0,002,Chairs,01,Furniture
+1306,"Rubbermaid ClusterMat Chairmats, Mat Size- 66"" x 60"", Lip 20"" x 11"" -90 Degree Angle",Rubbermaid,White,61.93,86.01,006,Furnishings,01,Furniture
+1307,"Dixon Ticonderoga Maple Cedar Pencil, #2",Dixon,Black,2.3,2.92,007,Art,02,Office Supplies
+1308,Acco Hot Clips Clips to Go,Acco,Ruby,1.81,2.92,014,Fasteners,02,Office Supplies
+1309,Acme Kleencut Forged Steel Scissors,Acme,Black,4.02,5.08,015,Supplies,02,Office Supplies
+1310,Xerox 1951,Xerox,Silver,17.04,25.2,011,Paper,02,Office Supplies
+1311,DAX Solid Wood Frames,DAX,White,6.16,8.72,006,Furnishings,01,Furniture
+1312,Acco Smartsocket Color-Coded Six-Outlet AC Adapter Model Surge Protectors,Acco,Black,23.08,32.06,010,Appliances,02,Office Supplies
+1313,Clearsounds A400,Clearsounds,White,31.96,44.39,008,Phones,03,Technology
+1314,Hewlett Packard 310 Color Digital Copier,Hewlett,Ruby,209.99,262.49,017,Copiers,03,Technology
+1315,Recycled Premium Regency Composition Covers,Recycled,Gold,7.79,12.22,009,Binders,02,Office Supplies
+1316,Xerox 219,Xerox,Blue,3.37,6.48,011,Paper,02,Office Supplies
+1317,Xerox 1903,Xerox,White,3.05,5.78,011,Paper,02,Office Supplies
+1318,Logitech VX Revolution Cordless Laser Mouse for Notebooks (Black),Logitech,Gold,169.19,170.17,012,Accessories,03,Technology
+1319,O'Sullivan Plantations 2-Door Library in Landvery Oak,O'Sullivan,Ruby,96.43,133.93,001,Bookcases,01,Furniture
+1320,Panasonic KX-TG9541B DECT 6.0 Digital 2-Line Expandable Cordless Phone With Digital Answering System,Panasonic,Blue,76.49,122.39,008,Phones,03,Technology
+1321,Panasonic KX MB2061 Multifunction Printer,Panasonic,Gold,221.67,239.64,016,Machines,03,Technology
+1322,Razer Kraken 7.1 Surround Sound Over Ear USB Gaming Headset,Razer,Gold,55.99,90.34,012,Accessories,03,Technology
+1323,Hon Rectangular Conference Tables,Hon,Gold,125.34,174.08,004,Tables,01,Furniture
+1324,Computer Printout Index Tabs,Computer,Blue,0.53,0.74,009,Binders,02,Office Supplies
+1325,GBC Wire Binding Combs,GBC,Gold,5.48,7.08,009,Binders,02,Office Supplies
+1326,"Iceberg Nesting Folding Chair, 19w x 6d x 43h",Iceberg,Silver,43.08,51.27,002,Chairs,01,Furniture
+1327,Honeywell Enviracaire Portable HEPA Air Cleaner for 16' x 20' Room,Honeywell,White,167.98,275.37,010,Appliances,02,Office Supplies
+1328,Bevis Rectangular Conference Tables,Bevis,Blue,55.79,77.48,004,Tables,01,Furniture
+1329,Ampad #10 Peel & Seel Holiday Envelopes,Ampad,Silver,2.33,4.48,013,Envelopes,02,Office Supplies
+1330,Cardinal Holdit Data Disk Pockets,Cardinal,Black,3.86,6.28,009,Binders,02,Office Supplies
+1331,Avery 496,Avery,White,1.95,3.59,003,Labels,02,Office Supplies
+1332,"Black Print Carbonless Snap-Off Rapid Letter, 8 1/2"" x 7""",Black,Ruby,5.01,8.44,011,Paper,02,Office Supplies
+1333,Xerox 23,Xerox,Silver,3.37,6.14,011,Paper,02,Office Supplies
+1334,Eldon Pizzaz Desk Accessories,Eldon,White,1.25,1.97,006,Furnishings,01,Furniture
+1335,"Sauder Forest Hills Library, Woodland Oak Finish",Sauder,Ruby,90.0,125.0,001,Bookcases,01,Furniture
+1336,Global Deluxe High-Back Office Chair in Storm,Global,White,78.33,108.79,002,Chairs,01,Furniture
+1337,Kensington K72356US Mouse-in-a-Box USB Desktop Mouse,Kensington,Blue,10.78,16.09,012,Accessories,03,Technology
+1338,Avery 50,Avery,Black,6.64,11.78,003,Labels,02,Office Supplies
+1339,Fiskars Spring-Action Scissors,Fiskars,Silver,10.35,12.58,015,Supplies,02,Office Supplies
+1340,Anker 24W Portable Micro USB Car Charger,Anker,Gold,5.93,7.69,008,Phones,03,Technology
+1341,"SAFCO Mobile Desk Side File, Wire Frame",SAFCO,Black,31.64,40.0,005,Storage,02,Office Supplies
+1342,Newell 313,Newell,Blue,2.39,2.82,007,Art,02,Office Supplies
+1343,Jawbone JAMBOX Wireless Bluetooth Speaker,Jawbone,Silver,82.15,144.45,008,Phones,03,Technology
+1344,Xerox 1895,Xerox,Amber,3.29,5.8,011,Paper,02,Office Supplies
+1345,"#10 White Business Envelopes,4 1/8 x 9 1/2",#10,Amber,8.31,15.28,013,Envelopes,02,Office Supplies
+1346,High Speed Automatic Electric Letter Opener,High,Silver,1114.71,1548.21,015,Supplies,02,Office Supplies
+1347,Belkin 8 Outlet Surge Protector,Belkin,Blue,29.51,35.79,010,Appliances,02,Office Supplies
+1348,Panasonic KX TS3282B Corded phone,Panasonic,Silver,60.67,65.59,008,Phones,03,Technology
+1349,"Tennsco Snap-Together Open Shelving Units, Starter Sets and Add-On Units",Tennsco,Ruby,265.51,272.77,005,Storage,02,Office Supplies
+1350,Avery 49,Avery,Ruby,1.47,2.78,003,Labels,02,Office Supplies
+1351,Hoover Upright Vacuum With Dirt Cup,Hoover,Gold,205.57,220.42,010,Appliances,02,Office Supplies
+1352,Maxell 4.7GB DVD-RW 3/Pack,Maxell,White,10.51,14.66,012,Accessories,03,Technology
+1353,Nortel Meridian M5316 Digital phone,Nortel,Ruby,191.62,211.14,008,Phones,03,Technology
+1354,"Bush Westfield Collection Bookcases, Dark Cherry Finish",Bush,Ruby,33.39,46.38,001,Bookcases,01,Furniture
+1355,"3M Polarizing Task Lamp with Clamp Arm, Light Gray",3M,Blue,101.37,136.98,006,Furnishings,01,Furniture
+1356,HTC One Mini,HTC,Amber,90.71,107.42,008,Phones,03,Technology
+1357,Dell Slim USB Multimedia Keyboard,Dell,Ruby,19.0,25.0,012,Accessories,03,Technology
+1358,Contemporary Wood/Metal Frame,Contemporary,Blue,10.5,10.77,006,Furnishings,01,Furniture
+1359,O'Sullivan Living Dimensions 3-Shelf Bookcases,O'Sullivan,Gold,123.0,170.83,001,Bookcases,01,Furniture
+1360,KeyTronic KT800P2 - Keyboard - Black,KeyTronic,Amber,12.32,12.52,012,Accessories,03,Technology
+1361,GBC Standard Plastic Binding Systems' Combs,GBC,Blue,3.45,3.62,009,Binders,02,Office Supplies
+1362,Holmes Harmony HEPA Air Purifier for 17 x 20 Room,Holmes,White,128.27,225.04,010,Appliances,02,Office Supplies
+1363,"GE General Use Halogen Bulbs, 100 Watts, 1 Bulb per Pack",GE,Blue,10.68,10.89,006,Furnishings,01,Furniture
+1364,Macally Suction Cup Mount,Macally,White,7.74,10.75,008,Phones,03,Technology
+1365,Eldon Image Series Black Desk Accessories,Eldon,Gold,2.65,4.07,006,Furnishings,01,Furniture
+1366,"Executive Impressions 14""",Executive,Amber,12.45,22.23,006,Furnishings,01,Furniture
+1367,"Executive Impressions 12"" Wall Clock",Executive,Amber,10.96,12.62,006,Furnishings,01,Furniture
+1368,Bretford CR8500 Series Meeting Room Furniture,Bretford,Black,300.74,322.69,004,Tables,01,Furniture
+1369,Plantronics Calisto P620-M USB Wireless Speakerphone System,Plantronics,Blue,143.07,179.19,008,Phones,03,Technology
+1370,Hammermill CopyPlus Copy Paper (20Lb. and 84 Bright),Hammermill,Gold,2.54,4.7,011,Paper,02,Office Supplies
+1371,Panasonic KX MC6040 Color Laser Multifunction Printer,Panasonic,Blue,233.25,323.96,016,Machines,03,Technology
+1372,Berol Giant Pencil Sharpener,Berol,Silver,12.06,14.99,007,Art,02,Office Supplies
+1373,KeyTronic KT400U2 - Keyboard - Black,KeyTronic,Gold,8.22,9.87,012,Accessories,03,Technology
+1374,Avery 498,Avery,White,1.53,2.71,003,Labels,02,Office Supplies
+1375,Canon imageCLASS 2200 Advanced Copier,Canon,Silver,1819.99,3079.99,017,Copiers,03,Technology
+1376,Epson TM-T88V Direct Thermal Printer - Monochrome - Desktop,Epson,Amber,87.31,121.27,016,Machines,03,Technology
+1377,Accohide Poly Flexible Ring Binders,Accohide,Gold,0.93,1.29,009,Binders,02,Office Supplies
+1378,SAFCO Optional Arm Kit for Workspace Cribbage Stacking Chair,SAFCO,Black,19.18,20.42,002,Chairs,01,Furniture
+1379,Stackable Trays,Stackable,Ruby,2.09,2.84,006,Furnishings,01,Furniture
+1380,"TOPS Voice Message Log Book, Flash Format",TOPS,Gold,2.43,4.13,011,Paper,02,Office Supplies
+1381,Boston 1730 StandUp Electric Pencil Sharpener,Boston,White,15.82,21.38,007,Art,02,Office Supplies
+1382,"Executive Impressions 13"" Clairmont Wall Clock",Executive,Gold,11.35,15.77,006,Furnishings,01,Furniture
+1383,"GBC Laser Imprintable Binding System Covers, Desert Sand",GBC,White,7.56,8.65,009,Binders,02,Office Supplies
+1384,Xerox 2000,Xerox,Gold,3.37,6.02,011,Paper,02,Office Supplies
+1385,Green Bar Computer Printout Paper,Green,White,28.03,50.43,011,Paper,02,Office Supplies
+1386,"Global Adaptabilites Bookcase, Cherry/Storm Gray Finish",Global,Black,405.12,430.98,001,Bookcases,01,Furniture
+1387,"GBC Pre-Punched Binding Paper, Plastic, White, 8-1/2"" x 11""",GBC,Amber,8.31,10.01,009,Binders,02,Office Supplies
+1388,Google Nexus 5,Google,Gold,134.99,165.9,008,Phones,03,Technology
+1389,Global Italian Leather Office Chair,Global,Black,95.62,121.16,002,Chairs,01,Furniture
+1390,Advantus Motivational Note Cards,Advantus,Ruby,6.68,11.4,011,Paper,02,Office Supplies
+1391,"Avery Flip-Chart Easel Binder, Black",Avery,Black,11.86,14.09,009,Binders,02,Office Supplies
+1392,I.R.I.S IRISCard Anywhere 5 Card Scanner,I.R.I.S,Black,66.29,116.99,016,Machines,03,Technology
+1393,"Ativa D5772 2-Line 5.8GHz Digital Expandable Corded/Cordless Phone System with Answering & Caller ID/Call Waiting, Black/Silver",Ativa,Ruby,115.49,164.99,008,Phones,03,Technology
+1394,Ibico Presentation Index for Binding Systems,Ibico,Amber,2.11,2.67,009,Binders,02,Office Supplies
+1395,"Adams ""While You Were Out"" Message Pads",Adams,Silver,1.73,3.04,011,Paper,02,Office Supplies
+1396,"Wirebound Four 2-3/4 x 5 Forms per Page, 400 Sets per Book",Wirebound,Gold,3.29,5.45,011,Paper,02,Office Supplies
+1397,AT&T 17929 Lendline Telephone,AT&T,White,33.48,38.26,008,Phones,03,Technology
+1398,Hewlett-Packard Deskjet 6540 Color Inkjet Printer,Hewlett-Packard,Blue,209.43,232.7,016,Machines,03,Technology
+1399,Cisco TelePresence System EX90 Videoconferencing Unit,Cisco,Gold,2716.62,3773.08,016,Machines,03,Technology
+1400,Avery Fluorescent Highlighter Four-Color Set,Avery,Silver,2.34,2.73,007,Art,02,Office Supplies
+1401,Xerox 1944,Xerox,Gold,19.77,35.85,011,Paper,02,Office Supplies
+1402,Xerox 215,Xerox,White,3.37,6.48,011,Paper,02,Office Supplies
+1403,Xerox 1885,Xerox,Black,24.98,48.04,011,Paper,02,Office Supplies
+1404,"Computer Room Manger, 14""",Computer,Amber,20.79,28.94,006,Furnishings,01,Furniture
+1405,AT&T CL2909,AT&T,Black,88.19,94.49,008,Phones,03,Technology
+1406,Plantronics Voyager Pro HD - Bluetooth Headset,Plantronics,Ruby,33.79,48.87,008,Phones,03,Technology
+1407,AT&T EL51110 DECT,AT&T,Ruby,89.45,125.99,008,Phones,03,Technology
+1408,BlackBerry Q10,BlackBerry,Gold,94.49,114.79,008,Phones,03,Technology
+1409,Compact Automatic Electric Letter Opener,Compact,Black,82.6,114.72,015,Supplies,02,Office Supplies
+1410,SanDisk Ultra 16 GB MicroSDHC Class 10 Memory Card,SanDisk,Gold,7.66,10.64,012,Accessories,03,Technology
+1411,SanDisk Cruzer 8 GB USB Flash Drive,SanDisk,Silver,4.89,6.79,012,Accessories,03,Technology
+1412,"Hon Deluxe Fabric Upholstered Stacking Chairs, Squared Back",Hon,Gold,170.79,181.24,002,Chairs,01,Furniture
+1413,Advantus Rolling Drawer Organizers,Advantus,Silver,28.48,36.0,005,Storage,02,Office Supplies
+1414,Maxell 4.7GB DVD-R 5/Pack,Maxell,Silver,0.55,0.91,012,Accessories,03,Technology
+1415,GBC Plasticlear Binding Covers,GBC,Gold,2.15,2.99,009,Binders,02,Office Supplies
+1416,Plastic Stacking Crates & Casters,Plastic,Amber,4.13,4.46,005,Storage,02,Office Supplies
+1417,Belkin F9M820V08 8 Outlet Surge,Belkin,Gold,30.52,37.25,010,Appliances,02,Office Supplies
+1418,APC 7 Outlet Network SurgeArrest Surge Protector,APC,Amber,56.34,60.36,010,Appliances,02,Office Supplies
+1419,Maxell 4.7GB DVD+R 5/Pack,Maxell,Gold,0.54,0.9,012,Accessories,03,Technology
+1420,Anker Astro Mini 3000mAh Ultra-Compact Portable Charger,Anker,Blue,11.84,16.44,008,Phones,03,Technology
+1421,Advantus Map Pennant Flags and Round Head Tacks,Advantus,Ruby,2.69,3.51,014,Fasteners,02,Office Supplies
+1422,Xerox 1953,Xerox,Amber,2.35,3.92,011,Paper,02,Office Supplies
+1423,Xerox 228,Xerox,Ruby,3.37,6.48,011,Paper,02,Office Supplies
+1424,"Advantus Employee of the Month Certificate Frame, 11 x 13-1/2",Advantus,Silver,18.25,29.38,006,Furnishings,01,Furniture
+1425,Xerox 1954,Xerox,Blue,2.9,4.69,011,Paper,02,Office Supplies
+1426,Embossed Ink Jet Note Cards,Embossed,Silver,11.74,18.96,011,Paper,02,Office Supplies
+1427,Xerox 1942,Xerox,Blue,24.47,45.93,011,Paper,02,Office Supplies
+1428,"Carina Mini System Audio Rack, Model AR050B",Carina,Silver,75.6,105.0,005,Storage,02,Office Supplies
+1429,Xerox 201,Xerox,Blue,3.37,5.8,011,Paper,02,Office Supplies
+1430,"Eldon Expressions Punched Metal & Wood Desk Accessories, Black & Cherry",Eldon,Black,6.75,7.79,006,Furnishings,01,Furniture
+1431,"GE 4 Foot Flourescent Tube, 40 Watt",GE,Amber,8.09,14.12,006,Furnishings,01,Furniture
+1432,Nokia Lumia 925,Nokia,Gold,93.23,119.12,008,Phones,03,Technology
+1433,Dana Swing-Arm Lamps,Dana,Amber,5.23,7.26,006,Furnishings,01,Furniture
+1434,"Wirebound Message Books, Four 2 3/4 x 5 Forms per Page, 200 Sets per Book",Wirebound,Ruby,2.62,4.44,011,Paper,02,Office Supplies
+1435,Xerox 1969,Xerox,Silver,2.95,5.78,011,Paper,02,Office Supplies
+1436,"Eldon 200 Class Desk Accessories, Smoke",Eldon,Gold,3.64,6.28,006,Furnishings,01,Furniture
+1437,"Dual Level, Single-Width Filing Carts",Dual,Black,114.74,152.9,005,Storage,02,Office Supplies
+1438,Xerox 1971,Xerox,Ruby,2.35,4.07,011,Paper,02,Office Supplies
+1439,Boston 16750 Black Compact Battery Pencil Sharpener,Boston,Ruby,6.12,8.75,007,Art,02,Office Supplies
+1440,"Eberhard Faber 3 1/2"" Golf Pencils",Eberhard,Silver,5.58,6.99,007,Art,02,Office Supplies
+1441,"Tenex Carpeted, Granite-Look or Clear Contemporary Contour Shape Chair Mats",Tenex,Ruby,36.66,50.91,006,Furnishings,01,Furniture
+1442,Global Highback Leather Tilter in Burgundy,Global,Silver,76.43,77.88,002,Chairs,01,Furniture
+1443,"Executive Impressions 13-1/2"" Indoor/Outdoor Wall Clock",Executive,Ruby,11.59,18.7,006,Furnishings,01,Furniture
+1444,"Eldon 400 Class Desk Accessories, Black Carbon",Eldon,Gold,5.07,7.24,006,Furnishings,01,Furniture
+1445,"Wilson Jones Clip & Carry Folder Binder Tool for Ring Binders, Clear",Wilson,Ruby,3.02,4.08,009,Binders,02,Office Supplies
+1446,Harbour Creations 67200 Series Stacking Chairs,Harbour,Gold,51.96,62.58,002,Chairs,01,Furniture
+1447,"Tenex V2T-RE Standard Weight Series Chair Mat, 45"" x 53"", Lip 25"" x 12""",Tenex,Black,59.62,66.92,006,Furnishings,01,Furniture
+1448,Samsung Galaxy Mega 6.3,Samsung,Gold,310.79,357.53,008,Phones,03,Technology
+1449,"DAX Two-Tone Rosewood/Black Document Frame, Desktop, 5 x 7",DAX,Black,5.69,8.65,006,Furnishings,01,Furniture
+1450,Xerox 198,Xerox,White,2.64,4.73,011,Paper,02,Office Supplies
+1451,"Safco Chair Connectors, 6/Carton",Safco,Gold,27.32,33.89,002,Chairs,01,Furniture
+1452,Xerox 1997,Xerox,Black,3.37,5.96,011,Paper,02,Office Supplies
+1453,Eldon Expressions Mahogany Wood Desk Collection,Eldon,Ruby,4.68,6.24,006,Furnishings,01,Furniture
+1454,VariCap6 Expandable Binder,VariCap6,Gold,9.17,12.28,009,Binders,02,Office Supplies
+1455,Stacking Trays by OIC,Stacking,White,3.34,3.83,006,Furnishings,01,Furniture
+1456,Epson Perfection V600 Photo Scanner,Epson,Ruby,49.68,69.0,016,Machines,03,Technology
+1457,Durable Pressboard Binders,Durable,Amber,2.01,3.39,009,Binders,02,Office Supplies
+1458,Kensington 7 Outlet MasterPiece Power Center with Fax/Phone Line Protection,Kensington,White,145.24,184.14,010,Appliances,02,Office Supplies
+1459,Alliance Rubber Bands,Alliance,Silver,1.61,1.68,014,Fasteners,02,Office Supplies
+1460,"SlimView Poly Binder, 3/8""",SlimView,Amber,2.8,2.94,009,Binders,02,Office Supplies
+1461,"Boston Electric Pencil Sharpener, Model 1818, Charcoal Black",Boston,Black,20.27,26.18,007,Art,02,Office Supplies
+1462,DAX Clear Channel Poster Frame,DAX,Gold,9.19,11.96,006,Furnishings,01,Furniture
+1463,#10 Self-Seal White Envelopes,#10,Blue,5.66,10.87,013,Envelopes,02,Office Supplies
+1464,Hon Pagoda Stacking Chairs,Hon,Black,224.69,294.72,002,Chairs,01,Furniture
+1465,Newell 339,Newell,Ruby,2.06,2.67,007,Art,02,Office Supplies
+1466,36X48 HARDFLOOR CHAIRMAT,36X48,Amber,12.66,17.58,006,Furnishings,01,Furniture
+1467,Anderson Hickey Conga Table Tops & Accessories,Anderson,Blue,7.46,10.36,004,Tables,01,Furniture
+1468,Apple EarPods with Remote and Mic,Apple,Gold,20.15,25.19,008,Phones,03,Technology
+1469,"Perixx PERIBOARD-512B, Ergonomic Split Keyboard",Perixx,Black,32.54,34.99,012,Accessories,03,Technology
+1470,Logitech Wireless Headset H600 Over-The-Head Design,Logitech,Blue,25.36,38.69,012,Accessories,03,Technology
+1471,Xerox 230,Xerox,Black,3.37,6.05,011,Paper,02,Office Supplies
+1472,Eldon Econocleat Chair Mats for Low Pile Carpets,Eldon,Silver,36.49,41.47,006,Furnishings,01,Furniture
+1473,Vtech CS6719,Vtech,Ruby,69.11,82.19,008,Phones,03,Technology
+1474,Xerox 194,Xerox,Amber,28.85,49.32,011,Paper,02,Office Supplies
+1475,"Bush Cubix Collection Bookcases, Fully Assembled",Bush,Black,170.15,182.31,001,Bookcases,01,Furniture
+1476,"Universal Recycled Hanging Pressboard Report Binders, Letter Size",Universal,Gold,3.21,3.64,009,Binders,02,Office Supplies
+1477,Xerox 1980,Xerox,Amber,2.35,4.28,011,Paper,02,Office Supplies
+1478,Strathmore Photo Frame Cards,Strathmore,Amber,3.95,7.31,011,Paper,02,Office Supplies
+1479,Okidata C331dn Printer,Okidata,Silver,258.26,267.57,016,Machines,03,Technology
+1480,"Seth Thomas 8 1/2"" Cubicle Clock",Seth,Blue,13.79,19.17,006,Furnishings,01,Furniture
+1481,Aastra 6757i CT Wireless VoIP phone,Aastra,Gold,152.96,183.12,008,Phones,03,Technology
+1482,Xerox 1907,Xerox,Gold,6.51,12.28,011,Paper,02,Office Supplies
+1483,G.E. Longer-Life Indoor Recessed Floodlight Bulbs,G.E,Black,3.45,5.06,006,Furnishings,01,Furniture
+1484,Panasonic KX TS3282W Corded phone,Panasonic,White,59.49,66.63,008,Phones,03,Technology
+1485,"Global Leather and Oak Executive Chair, Black",Global,Amber,213.7,246.57,002,Chairs,01,Furniture
+1486,Cubify CubeX 3D Printer Double Head Print,Cubify,Gold,888.0,1233.33,016,Machines,03,Technology
+1487,Ibico Ibimaster 300 Manual Binding System,Ibico,Silver,202.39,285.19,009,Binders,02,Office Supplies
+1488,Wilson Jones Impact Binders,Wilson,Gold,2.64,3.21,009,Binders,02,Office Supplies
+1489,Newell 34,Newell,Blue,14.68,18.41,007,Art,02,Office Supplies
+1490,Polycom CX300 Desktop Phone USB VoIP phone,Polycom,Black,107.99,111.99,008,Phones,03,Technology
+1491,Boston 1799 Powerhouse Electric Pencil Sharpener,Boston,Gold,18.71,25.98,007,Art,02,Office Supplies
+1492,Wilson Jones Four-Pocket Poly Binders,Wilson,Black,3.34,3.65,009,Binders,02,Office Supplies
+1493,Sterilite Show Offs Storage Containers,Sterilite,Silver,3.51,4.88,005,Storage,02,Office Supplies
+1494,"Alliance Super-Size Bands, Assorted Sizes",Alliance,Blue,5.27,7.32,014,Fasteners,02,Office Supplies
+1495,"BlueLounge Milo Smartphone Stand, White/Metallic",BlueLounge,White,21.59,27.99,008,Phones,03,Technology
+1496,Avery White Multi-Purpose Labels,Avery,Amber,2.69,4.78,003,Labels,02,Office Supplies
+1497,Logitech G500s Laser Gaming Mouse with Adjustable Weight Tuning,Logitech,Ruby,46.19,66.66,012,Accessories,03,Technology
+1498,Letter or Legal Size Expandable Poly String Tie Envelopes,Letter,Amber,1.36,2.29,013,Envelopes,02,Office Supplies
+1499,Stiletto Hand Letter Openers,Stiletto,Silver,5.77,8.02,015,Supplies,02,Office Supplies
+1500,Tennsco Commercial Shelving,Tennsco,White,12.83,17.82,005,Storage,02,Office Supplies
+1501,Samsung HM1900 Bluetooth Headset,Samsung,Amber,10.98,18.21,008,Phones,03,Technology
+1502,Cisco SPA112 2 Port Phone Adapter,Cisco,Blue,39.01,46.96,008,Phones,03,Technology
+1503,Col-Erase Pencils with Erasers,Col-Erase,Ruby,4.32,5.39,007,Art,02,Office Supplies
+1504,Xerox 221,Xerox,Amber,3.37,5.74,011,Paper,02,Office Supplies
+1505,Plantronics Encore H101 Dual Earpieces Headset,Plantronics,Blue,32.36,41.45,008,Phones,03,Technology
+1506,Disposable Triple-Filter Dust Bags,Disposable,Gold,3.23,4.37,010,Appliances,02,Office Supplies
+1507,Memorex Mini Travel Drive 64 GB USB 2.0 Flash Drive,Memorex,White,21.02,36.24,012,Accessories,03,Technology
+1508,Fellowes Powershred HS-440 4-Sheet High Security Shredder,Fellowes,Gold,85.24,149.52,016,Machines,03,Technology
+1509,Motorola Droid Maxx,Motorola,Black,107.99,124.28,008,Phones,03,Technology
+1510,Xerox 1893,Xerox,Blue,20.9,36.79,011,Paper,02,Office Supplies
+1511,Kensington Expert Mouse Optical USB Trackball for PC or Mac,Kensington,Gold,66.49,84.54,012,Accessories,03,Technology
+1512,"Master Caster Door Stop, Gray",Master,White,3.35,4.78,006,Furnishings,01,Furniture
+1513,Tenex Chairmats For Use with Hard Floors,Tenex,White,16.84,23.39,006,Furnishings,01,Furniture
+1514,"Acco Flexible ACCOHIDE Square Ring Data Binder, Dark Blue, 11 1/2"" X 14"" 7/8""",Acco,Amber,8.3,11.39,009,Binders,02,Office Supplies
+1515,Fellowes Command Center 5-outlet power strip,Fellowes,Ruby,31.91,44.32,010,Appliances,02,Office Supplies
+1516,"Rush Hierlooms Collection 1"" Thick Stackable Bookcases",Rush,Blue,138.49,165.85,001,Bookcases,01,Furniture
+1517,"Barricks 18"" x 48"" Non-Folding Utility Table with Bottom Storage Shelf",Barricks,White,48.99,68.04,004,Tables,01,Furniture
+1518,"Executive Impressions 10"" Spectator Wall Clock",Executive,Blue,7.76,11.76,006,Furnishings,01,Furniture
+1519,"Hon Metal Bookcases, Putty",Hon,White,50.4,69.49,001,Bookcases,01,Furniture
+1520,"Tenex Personal Filing Tote With Secure Closure Lid, Black/Frost",Tenex,Amber,11.63,12.69,005,Storage,02,Office Supplies
+1521,Xerox 1900,Xerox,Amber,2.35,4.05,011,Paper,02,Office Supplies
+1522,OIC Stacking Trays,OIC,Silver,1.87,2.76,006,Furnishings,01,Furniture
+1523,"Global Armless Task Chair, Royal Blue",Global,White,35.91,49.87,002,Chairs,01,Furniture
+1524,Eldon Executive Woodline II Cherry Finish Desk Accessories,Eldon,Black,11.78,16.36,006,Furnishings,01,Furniture
+1525,"Message Book, Wirebound, Four 5 1/2"" X 4"" Forms/Pg., 200 Dupl. Sets/Book",Message,White,5.45,8.45,011,Paper,02,Office Supplies
+1526,"Tenex Traditional Chairmats for Hard Floors, Average Lip, 36"" x 48""",Tenex,Amber,32.49,45.12,006,Furnishings,01,Furniture
+1527,Polycom VoiceStation 500 Conference phone,Polycom,Black,221.21,243.83,008,Phones,03,Technology
+1528,"Binney & Smith inkTank Desk Highlighter, Chisel Tip, Yellow, 12/Box",Binney,Black,1.44,2.05,007,Art,02,Office Supplies
+1529,"Speediset Carbonless Redi-Letter 7"" x 8 1/2""",Speediset,Silver,5.46,9.55,011,Paper,02,Office Supplies
+1530,Xerox 204,Xerox,Ruby,3.37,6.48,011,Paper,02,Office Supplies
+1531,KeyTronic E03601U1 - Keyboard - Beige,KeyTronic,Silver,14.76,18.0,012,Accessories,03,Technology
+1532,Imation Bio 2GB USB Flash Drive Imation Corp,Imation,White,76.08,131.18,012,Accessories,03,Technology
+1533,"Hon Metal Bookcases, Black",Hon,Amber,37.68,52.34,001,Bookcases,01,Furniture
+1534,"Bush Birmingham Collection Bookcase, Dark Cherry",Bush,Amber,66.02,91.69,001,Bookcases,01,Furniture
+1535,AT&T 1080 Phone,AT&T,Blue,101.37,122.24,008,Phones,03,Technology
+1536,Avery Metallic Poly Binders,Avery,Gold,2.98,4.38,009,Binders,02,Office Supplies
+1537,Ativa MDM8000 8-Sheet Micro-Cut Shredder,Ativa,Ruby,47.69,83.45,016,Machines,03,Technology
+1538,Acco 6 Outlet Guardian Premium Plus Surge Suppressor,Acco,Gold,6.72,9.34,010,Appliances,02,Office Supplies
+1539,Smead Alpha-Z Color-Coded Name Labels First Letter Starter Set,Smead,Amber,1.95,3.56,003,Labels,02,Office Supplies
+1540,Ooma Telo VoIP Home Phone System,Ooma,Blue,94.49,111.99,008,Phones,03,Technology
+1541,"Telephone Message Books with Fax/Mobile Section, 4 1/4"" x 6""",Telephone,Black,1.94,3.41,011,Paper,02,Office Supplies
+1542,Xerox 200,Xerox,Silver,3.37,5.62,011,Paper,02,Office Supplies
+1543,Okidata MB491 Multifunction Printer,Okidata,White,227.54,316.03,016,Machines,03,Technology
+1544,Akro Stacking Bins,Akro,Silver,5.07,7.04,005,Storage,02,Office Supplies
+1545,"Avery Hi-Liter Comfort Grip Fluorescent Highlighter, Yellow Ink",Avery,White,1.19,1.95,007,Art,02,Office Supplies
+1546,Rosewill 107 Normal Keys USB Wired Standard Keyboard,Rosewill,Silver,11.59,11.68,012,Accessories,03,Technology
+1547,PayAnywhere Card Reader,PayAnywhere,Blue,7.29,7.99,008,Phones,03,Technology
+1548,Xerox 1882,Xerox,White,28.55,51.31,011,Paper,02,Office Supplies
+1549,"Memorex 25GB 6X Branded Blu-Ray Recordable Disc, 30/Pack",Memorex,Amber,20.03,27.82,012,Accessories,03,Technology
+1550,Boston Home & Office Model 2000 Electric Pencil Sharpeners,Boston,Ruby,17.5,22.92,007,Art,02,Office Supplies
+1551,Newell 31,Newell,Ruby,2.97,3.96,007,Art,02,Office Supplies
+1552,"Premium Transparent Presentation Covers, No Pattern/Clear, 8 1/2"" x 11""",Premium,Black,20.94,24.07,009,Binders,02,Office Supplies
+1553,Xerox 1966,Xerox,Silver,3.3,5.65,011,Paper,02,Office Supplies
+1554,Acme Kleen Earth Office Shears,Acme,Gold,2.75,3.69,015,Supplies,02,Office Supplies
+1555,"Maxell Pro 80 Minute CD-R, 10/Pack",Maxell,White,10.49,15.59,012,Accessories,03,Technology
+1556,Imation Swivel Flash Drive USB flash drive - 8 GB,Imation,Gold,7.39,10.92,012,Accessories,03,Technology
+1557,Acrylic Self-Standing Desk Frames,Acrylic,Gold,1.66,2.54,006,Furnishings,01,Furniture
+1558,"Elite 5"" Scissors",Elite,Ruby,5.92,7.46,015,Supplies,02,Office Supplies
+1559,Acco Side-Punched Conventional Columnar Pads,Acco,Amber,2.0,2.78,015,Supplies,02,Office Supplies
+1560,Avery 492,Avery,Gold,1.56,2.68,003,Labels,02,Office Supplies
+1561,Adjustable Personal File Tote,Adjustable,Gold,12.05,15.01,005,Storage,02,Office Supplies
+1562,"Avery 05222 Permanent Self-Adhesive File Folder Labels for Typewriters, on Rolls, White, 250/Roll",Avery,Ruby,2.23,4.13,003,Labels,02,Office Supplies
+1563,Prismacolor Color Pencil Set,Prismacolor,Ruby,11.71,18.19,007,Art,02,Office Supplies
+1564,Sharp 1540cs Digital Laser Copier,Sharp,Silver,275.0,439.99,017,Copiers,03,Technology
+1565,"Eldon Regeneration Recycled Desk Accessories, Black",Eldon,Silver,2.95,4.41,006,Furnishings,01,Furniture
+1566,Eldon File Chest Portable File,Eldon,Gold,14.69,15.88,005,Storage,02,Office Supplies
+1567,"Verbatim Slim CD and DVD Storage Cases, 50/Pack",Verbatim,Amber,8.08,10.1,012,Accessories,03,Technology
+1568,Letter Slitter,Letter,Blue,2.44,2.52,015,Supplies,02,Office Supplies
+1569,Samsung Galaxy S4 Active,Samsung,Black,369.99,499.99,008,Phones,03,Technology
+1570,Office Star - Mid Back Dual function Ergonomic High Back Chair with 2-Way Adjustable Arms,Office,White,123.95,135.02,002,Chairs,01,Furniture
+1571,"Acco Banker's Clasps, 5 3/4""-Long",Acco,Blue,1.53,2.73,014,Fasteners,02,Office Supplies
+1572,Logitech Wireless Anywhere Mouse MX for PC and Mac,Logitech,Amber,41.99,50.17,012,Accessories,03,Technology
+1573,Acco Economy Flexible Poly Round Ring Binder,Acco,Blue,1.38,1.91,009,Binders,02,Office Supplies
+1574,Balt Split Level Computer Training Table,Balt,White,62.44,86.72,004,Tables,01,Furniture
+1575,Dixon Ticonderoga Core-Lock Colored Pencils,Dixon,White,6.1,8.2,007,Art,02,Office Supplies
+1576,SAFCO Folding Chair Trolley,SAFCO,White,92.33,117.55,002,Chairs,01,Furniture
+1577,"Office Star - Contemporary Task Swivel chair with Loop Arms, Charcoal",Office,Ruby,75.72,105.16,002,Chairs,01,Furniture
+1578,Avery 515,Avery,Blue,6.64,12.53,003,Labels,02,Office Supplies
+1579,"TOPS 4 x 6 Fluorescent Color Memo Sheets, 500 Sheets per Pack",TOPS,Amber,5.03,7.88,011,Paper,02,Office Supplies
+1580,"Executive Impressions 13"" Chairman Wall Clock",Executive,White,16.5,23.07,006,Furnishings,01,Furniture
+1581,Things To Do Today Spiral Book,Things,Gold,4.04,6.34,011,Paper,02,Office Supplies
+1582,Logitech Illuminated Ultrathin Keyboard with Backlighting,Logitech,Blue,33.62,56.99,012,Accessories,03,Technology
+1583,Serrated Blade or Curved Handle Hand Letter Openers,Serrated,Silver,1.91,2.65,015,Supplies,02,Office Supplies
+1584,Ibico EB-19 Dual Function Manual Binding System,Ibico,Amber,93.41,140.65,009,Binders,02,Office Supplies
+1585,"Eldon 300 Class Desk Accessories, Black",Eldon,Black,2.77,4.95,006,Furnishings,01,Furniture
+1586,Logitech G430 Surround Sound Gaming Headset with Dolby 7.1 Technology,Logitech,Gold,51.19,73.4,012,Accessories,03,Technology
+1587,LG Exalt,LG,White,69.26,96.19,008,Phones,03,Technology
+1588,GBC Poly Designer Binding Covers,GBC,Amber,8.54,14.23,009,Binders,02,Office Supplies
+1589,Economy #2 Pencils,Economy,Black,1.97,2.66,007,Art,02,Office Supplies
+1590,"Eldon ""L"" Workstation Diamond Chairmat",Eldon,Black,38.01,52.79,006,Furnishings,01,Furniture
+1591,"DAX Copper Panel Document Frame, 5 x 7 Size",DAX,Ruby,7.3,9.5,006,Furnishings,01,Furniture
+1592,"Maxell 74 Minute CDR, 10/Pack",Maxell,Gold,6.16,8.95,012,Accessories,03,Technology
+1593,Micro Innovations Wireless Classic Keyboard with Mouse,Micro,Ruby,24.59,26.99,012,Accessories,03,Technology
+1594,"Bush Heritage Pine Collection 5-Shelf Bookcase, Albany Pine Finish, *Special Order",Bush,Blue,76.79,106.65,001,Bookcases,01,Furniture
+1595,LG G3,LG,Gold,139.15,180.31,008,Phones,03,Technology
+1596,Riverleaf Stik-Withit Designer Note Cubes,Riverleaf,White,5.43,9.12,011,Paper,02,Office Supplies
+1597,HP Office Paper (20Lb. and 87 Bright),HP,Gold,3.47,6.2,011,Paper,02,Office Supplies
+1598,"Binney & Smith inkTank Erasable Pocket Highlighter, Chisel Tip, Yellow",Binney,Gold,1.28,2.17,007,Art,02,Office Supplies
+1599,RCA ViSYS 25423RE1 Corded phone,RCA,Ruby,72.99,79.99,008,Phones,03,Technology
+1600,3M Polarizing Light Filter Sleeves,3M,Black,10.07,15.45,006,Furnishings,01,Furniture
+1601,Newell 348,Newell,Ruby,2.33,2.73,007,Art,02,Office Supplies
+1602,Xerox 1928,Xerox,Ruby,2.9,4.79,011,Paper,02,Office Supplies
+1603,"Eldon Expressions Wood and Plastic Desk Accessories, Oak",Eldon,White,7.19,9.98,006,Furnishings,01,Furniture
+1604,Black & Decker Filter for Double Action Dustbuster Cordless Vac BLDV7210,Black,Ruby,6.29,8.21,010,Appliances,02,Office Supplies
+1605,"Ultra Door Kickplate, 8""H x 34""W",Ultra,Silver,13.05,15.82,006,Furnishings,01,Furniture
+1606,Boston 1900 Electric Pencil Sharpener,Boston,Gold,10.49,14.98,007,Art,02,Office Supplies
+1607,WD My Passport Ultra 1TB Portable External Hard Drive,WD,Ruby,57.27,59.26,012,Accessories,03,Technology
+1608,Canon PC170 Desktop Personal Copier,Canon,Ruby,84.77,95.97,016,Machines,03,Technology
+1609,"Memorex 25GB 6X Branded Blu-Ray Recordable Disc, 15/Pack",Memorex,Blue,13.42,14.38,012,Accessories,03,Technology
+1610,"Howard Miller 11-1/2"" Diameter Brentwood Wall Clock",Howard,Blue,25.02,40.09,006,Furnishings,01,Furniture
+1611,Xerox 1890,Xerox,White,24.47,48.94,011,Paper,02,Office Supplies
+1612,Jackery Bar Premium Fast-charging Portable Charger,Jackery,Ruby,15.27,25.96,008,Phones,03,Technology
+1613,"Permanent Self-Adhesive File Folder Labels for Typewriters, 1 1/8 x 3 1/2, White",Permanent,Gold,3.4,5.3,003,Labels,02,Office Supplies
+1614,Cisco IP Phone 7961G VoIP phone - Dark gray,Cisco,Gold,96.52,115.56,008,Phones,03,Technology
+1615,"Hon Metal Bookcases, Gray",Hon,White,51.82,70.98,001,Bookcases,01,Furniture
+1616,Ibico EPK-21 Electric Binding System,Ibico,Amber,963.89,1221.22,009,Binders,02,Office Supplies
+1617,"Holmes Visible Mist Ultrasonic Humidifier with 2.3-Gallon Output per Day, Replacement Filter",Holmes,Black,7.47,9.51,010,Appliances,02,Office Supplies
+1618,Rush Hierlooms Collection Rich Wood Bookcases,Rush,Amber,88.08,122.34,001,Bookcases,01,Furniture
+1619,Kingston Digital DataTraveler 8GB USB 2.0,Kingston,White,3.52,4.89,012,Accessories,03,Technology
+1620,"HP Designjet T520 Inkjet Large Format Printer - 24"" Color",HP,Gold,1189.99,1531.24,016,Machines,03,Technology
+1621,Newell 338,Newell,Amber,2.15,2.94,007,Art,02,Office Supplies
+1622,Global Enterprise Series Seating High-Back Swivel/Tilt Chairs,Global,Ruby,146.33,203.24,002,Chairs,01,Furniture
+1623,O'Sullivan 5-Shelf Heavy-Duty Bookcases,O'Sullivan,Amber,43.26,60.09,001,Bookcases,01,Furniture
+1624,Hammermill Color Copier Paper (28Lb. and 96 Bright),Hammermill,Silver,5.49,9.99,011,Paper,02,Office Supplies
+1625,Xerox 1990,Xerox,Black,2.9,4.62,011,Paper,02,Office Supplies
+1626,Xerox 1933,Xerox,Amber,6.51,12.28,011,Paper,02,Office Supplies
+1627,"Green Canvas Binder for 8-1/2"" x 14"" Sheets",Green,Ruby,21.4,29.96,009,Binders,02,Office Supplies
+1628,Park Ridge Embossed Executive Business Envelopes,Park,Amber,8.25,15.57,013,Envelopes,02,Office Supplies
+1629,"Safco Value Mate Steel Bookcase, Baked Enamel Finish on Steel, Black",Safco,Silver,49.69,57.29,001,Bookcases,01,Furniture
+1630,Cisco Desktop Collaboration Experience DX650 IP Video Phone,Cisco,Gold,51.12,77.16,016,Machines,03,Technology
+1631,Howard Miller 12-3/4 Diameter Accuwave DS Wall Clock,Howard,White,45.64,56.21,006,Furnishings,01,Furniture
+1632,Xerox 1975,Xerox,Black,3.3,5.83,011,Paper,02,Office Supplies
+1633,Newell 323,Newell,White,1.24,1.51,007,Art,02,Office Supplies
+1634,"Boston 1827 Commercial Additional Cutter, Drive Gear & Gear Rack for 1606",Boston,Blue,13.88,19.83,007,Art,02,Office Supplies
+1635,"Mead 1st Gear 2"" Zipper Binder, Asst. Colors",Mead,Ruby,4.36,6.05,009,Binders,02,Office Supplies
+1636,"3D Systems Cube Printer, 2nd Generation, Magenta",3D,Amber,961.99,1299.99,016,Machines,03,Technology
+1637,Avery 487,Avery,Silver,1.96,3.39,003,Labels,02,Office Supplies
+1638,Hewlett-Packard Deskjet D4360 Printer,Hewlett-Packard,Black,76.99,111.99,016,Machines,03,Technology
+1639,DAX Wood Document Frame.,DAX,Blue,9.47,9.95,006,Furnishings,01,Furniture
+1640,Xerox 208,Xerox,Gold,3.37,6.05,011,Paper,02,Office Supplies
+1641,Memorex Micro Travel Drive 4 GB,Memorex,White,6.04,9.44,012,Accessories,03,Technology
+1642,#6 3/4 Gummed Flap White Envelopes,#6,Amber,5.15,7.92,013,Envelopes,02,Office Supplies
+1643,DAX Two-Tone Silver Metal Document Frame,DAX,Amber,11.54,18.06,006,Furnishings,01,Furniture
+1644,Avery 503,Avery,Gold,5.38,10.35,003,Labels,02,Office Supplies
+1645,Holmes 99% HEPA Air Purifier,Holmes,Blue,14.51,19.62,010,Appliances,02,Office Supplies
+1646,O'Sullivan Cherrywood Estates Traditional Barrister Bookcase,O'Sullivan,White,85.79,119.15,001,Bookcases,01,Furniture
+1647,SANFORD Major Accent Highlighters,SANFORD,Silver,4.39,6.99,007,Art,02,Office Supplies
+1648,Hon 4-Shelf Metal Bookcases,Hon,Ruby,48.25,67.01,001,Bookcases,01,Furniture
+1649,Global Adaptabilities Conference Tables,Global,Blue,227.59,252.88,004,Tables,01,Furniture
+1650,Newell 316,Newell,Ruby,3.52,4.27,007,Art,02,Office Supplies
+1651,Fellowes Staxonsteel Drawer Files,Fellowes,Black,166.13,185.74,005,Storage,02,Office Supplies
+1652,Avery Hi-Liter Smear-Safe Highlighters,Avery,Blue,3.74,5.16,007,Art,02,Office Supplies
+1653,"Inter-Office Recycled Envelopes, Brown Kraft, Button-String,10"" x 13"" , 100/Box",Inter-Office,Ruby,11.65,19.78,013,Envelopes,02,Office Supplies
+1654,Xerox 1992,Xerox,Silver,3.05,5.74,011,Paper,02,Office Supplies
+1655,Riverside Furniture Stanwyck Manor Table Series,Riverside,Amber,132.18,183.58,004,Tables,01,Furniture
+1656,Fellowes Recycled Storage Drawers,Fellowes,Silver,103.26,107.33,005,Storage,02,Office Supplies
+1657,Xerox 190,Xerox,Ruby,2.64,4.98,011,Paper,02,Office Supplies
+1658,Xerox 1892,Xerox,Amber,19.77,35.66,011,Paper,02,Office Supplies
+1659,Seidio BD2-HK3IPH5-BK DILEX Case and Holster Combo for Apple iPhone 5/5s - Black,Seidio,Amber,22.33,24.81,008,Phones,03,Technology
+1660,"TOPS ""Important Message"" Pads, Canary, 4-1/4 x 5-1/2, 50 Sheets per Pad",TOPS,Gold,2.27,4.13,011,Paper,02,Office Supplies
+1661,"24 Capacity Maxi Data Binder Racks, Pearl",24,Silver,157.91,186.17,005,Storage,02,Office Supplies
+1662,Southworth 25% Cotton Premium Laser Paper and Envelopes,Southworth,Silver,10.39,18.84,011,Paper,02,Office Supplies
+1663,Multimedia Mailers,Multimedia,Gold,87.98,162.93,013,Envelopes,02,Office Supplies
+1664,Avery 5,Avery,Ruby,1.47,2.88,003,Labels,02,Office Supplies
+1665,Jensen SMPS-640 - speaker phone,Jensen,Blue,34.03,41.38,008,Phones,03,Technology
+1666,"Master Caster Door Stop, Large Brown",Master,Ruby,4.51,5.97,006,Furnishings,01,Furniture
+1667,Fellowes Desktop Hanging File Manager,Fellowes,Blue,10.07,13.43,005,Storage,02,Office Supplies
+1668,Xerox 1956,Xerox,White,3.05,5.61,011,Paper,02,Office Supplies
+1669,Nu-Dell Oak Frame,Nu-Dell,Blue,7.26,9.48,006,Furnishings,01,Furniture
+1670,GBC Therma-A-Bind 250T Electric Binding System,GBC,Black,63.95,98.39,009,Binders,02,Office Supplies
+1671,Document Clip Frames,Document,Ruby,4.84,7.51,006,Furnishings,01,Furniture
+1672,"Hoover Replacement Belts For Soft Guard & Commercial Ltweight Upright Vacs, 2/Pk",Hoover,Ruby,2.92,3.12,010,Appliances,02,Office Supplies
+1673,Xerox 1937,Xerox,White,24.98,41.63,011,Paper,02,Office Supplies
+1674,"DAX Cubicle Frames, 8-1/2 x 11",DAX,Gold,5.48,8.57,006,Furnishings,01,Furniture
+1675,Sauder Camden County Collection Library,Sauder,Amber,61.57,85.52,001,Bookcases,01,Furniture
+1676,Canon PC-428 Personal Copier,Canon,Black,105.99,164.79,017,Copiers,03,Technology
+1677,Office Star - Ergonomic Mid Back Chair with 2-Way Adjustable Arms,Office,Amber,152.02,169.84,002,Chairs,01,Furniture
+1678,Xerox 1917,Xerox,Amber,25.92,48.91,011,Paper,02,Office Supplies
+1679,SanDisk Cruzer 16 GB USB Flash Drive,SanDisk,Blue,9.3,10.79,012,Accessories,03,Technology
+1680,Imation 30456 USB Flash Drive 8GB,Imation,Ruby,6.35,6.72,012,Accessories,03,Technology
+1681,Panasonic KX TS208W Corded phone,Panasonic,Amber,35.27,40.11,008,Phones,03,Technology
+1682,Xerox 19,Xerox,Blue,17.04,27.68,011,Paper,02,Office Supplies
+1683,SanDisk Cruzer 4 GB USB Flash Drive,SanDisk,Gold,4.09,5.19,012,Accessories,03,Technology
+1684,AmazonBasics 3-Button USB Wired Mouse,AmazonBasics,White,3.98,6.29,012,Accessories,03,Technology
+1685,14-7/8 x 11 Blue Bar Computer Printout Paper,14-7/8,Gold,24.98,42.28,011,Paper,02,Office Supplies
+1686,"Tyvek Interoffice Envelopes, 9 1/2"" x 12 1/2"", 100/Box",Tyvek,Ruby,32.32,58.69,013,Envelopes,02,Office Supplies
+1687,Kleencut Forged Office Shears by Acme United Corporation,Kleencut,Gold,1.46,1.91,015,Supplies,02,Office Supplies
+1688,"Avery Triangle Shaped Sheet Lifters, Black, 2/Pack",Avery,Blue,0.74,1.03,009,Binders,02,Office Supplies
+1689,Logitech Keyboard K120,Logitech,Ruby,10.45,14.52,012,Accessories,03,Technology
+1690,Xerox 1932,Xerox,Amber,18.78,28.35,011,Paper,02,Office Supplies
+1691,Dixon Ticonderoga Pencils,Dixon,Gold,2.18,2.89,007,Art,02,Office Supplies
+1692,"DAX Contemporary Wood Frame with Silver Metal Mat, Desktop, 11 x 14 Size",DAX,Amber,12.95,19.43,006,Furnishings,01,Furniture
+1693,Texas Instrument TI-15 Fraction Calculator,Texas,Ruby,3.77,5.24,016,Machines,03,Technology
+1694,"Deflect-o EconoMat Nonstudded, No Bevel Mat",Deflect-o,Ruby,41.32,50.17,006,Furnishings,01,Furniture
+1695,OIC Thumb-Tacks,OIC,Amber,0.6,1.0,014,Fasteners,02,Office Supplies
+1696,"Sanford EarthWrite Recycled Pencils, Medium Soft, #2",Sanford,Ruby,1.51,2.1,007,Art,02,Office Supplies
+1697,PNY Rapid USB Car Charger - Black,PNY,Blue,3.45,4.79,008,Phones,03,Technology
+1698,Hon Every-Day Chair Series Swivel Task Chairs,Hon,White,95.57,96.78,002,Chairs,01,Furniture
+1699,"SmartStand Mobile Device Holder, Assorted Colors",SmartStand,Ruby,5.03,5.81,008,Phones,03,Technology
+1700,Belkin 8-Outlet Premiere SurgeMaster II Surge Protectors,Belkin,Blue,48.64,69.48,010,Appliances,02,Office Supplies
+1701,Euro Pro Shark Stick Mini Vacuum,Euro,Ruby,11.17,15.52,010,Appliances,02,Office Supplies
+1702,Astroparche Fine Business Paper,Astroparche,White,2.75,4.99,011,Paper,02,Office Supplies
+1703,Zebra ZM400 Thermal Label Printer,Zebra,Black,603.69,1160.95,016,Machines,03,Technology
+1704,Letter Size File,Letter,Black,28.19,34.14,005,Storage,02,Office Supplies
+1705,Dexim XPower Skin Super-Thin Power Case for iPhone 5 - Black,Dexim,Blue,30.63,42.54,008,Phones,03,Technology
+1706,Samsung Galaxy S4,Samsung,Gold,438.19,471.9,008,Phones,03,Technology
+1707,Office Star Flex Back Scooter Chair with Aluminum Finish Frame,Office,Amber,76.68,97.36,002,Chairs,01,Furniture
+1708,Samsung Convoy 3,Samsung,Ruby,55.05,76.46,008,Phones,03,Technology
+1709,"Eldon Imàge Series Desk Accessories, Clear",Eldon,Black,2.77,3.14,006,Furnishings,01,Furniture
+1710,Avery 491,Avery,Gold,2.23,3.79,003,Labels,02,Office Supplies
+1711,Xerox 209,Xerox,Ruby,3.37,6.48,011,Paper,02,Office Supplies
+1712,"Peel & Seel Recycled Catalog Envelopes, Brown",Peel,Gold,5.79,10.15,013,Envelopes,02,Office Supplies
+1713,Avanti 1.7 Cu. Ft. Refrigerator,Avanti,Amber,72.71,92.56,010,Appliances,02,Office Supplies
+1714,Acme Design Stainless Steel Bent Scissors,Acme,Silver,4.99,6.84,015,Supplies,02,Office Supplies
+1715,"Barricks Non-Folding Utility Table with Steel Legs, Laminate Tops",Barricks,Amber,60.56,68.23,004,Tables,01,Furniture
+1716,Hewlett-Packard 300S Scientific Calculator,Hewlett-Packard,Blue,7.08,13.11,016,Machines,03,Technology
+1717,Avery 495,Avery,Amber,3.4,6.06,003,Labels,02,Office Supplies
+1718,iOttie HLCRIO102 Car Mount,iOttie,Gold,12.95,17.99,008,Phones,03,Technology
+1719,"Avery Hi-Liter GlideStik Fluorescent Highlighter, Yellow Ink",Avery,White,1.83,2.9,007,Art,02,Office Supplies
+1720,Eldon 500 Class Desk Accessories,Eldon,Silver,8.09,11.64,006,Furnishings,01,Furniture
+1721,EcoTones Memo Sheets,EcoTones,Gold,2.08,3.52,011,Paper,02,Office Supplies
+1722,Xerox 1906,Xerox,Black,18.78,34.33,011,Paper,02,Office Supplies
+1723,Texas Instruments TI-34 Scientific Calculator,Texas,Black,11.65,17.04,016,Machines,03,Technology
+1724,Standard Line “While You Were Out” Hardbound Telephone Message Book,Standard,Blue,11.87,19.18,011,Paper,02,Office Supplies
+1725,Kingston Digital DataTraveler 64GB USB 2.0,Kingston,Gold,31.08,33.78,012,Accessories,03,Technology
+1726,GBC VeloBinder Strips,GBC,Gold,1.91,2.65,009,Binders,02,Office Supplies
+1727,Xerox 1963,Xerox,Gold,2.9,4.53,011,Paper,02,Office Supplies
+1728,Logitech Z-906 Speaker sys - home theater - 5.1-CH,Logitech,Blue,197.99,329.99,012,Accessories,03,Technology
+1729,"Sanyo Counter Height Refrigerator with Crisper, 3.6 Cubic Foot, Stainless Steel/Black",Sanyo,Black,236.26,328.14,010,Appliances,02,Office Supplies
+1730,Luxo Adjustable Task Clamp Lamp,Luxo,Silver,65.74,85.88,006,Furnishings,01,Furniture
+1731,Unpadded Memo Slips,Unpadded,Gold,1.99,3.66,011,Paper,02,Office Supplies
+1732,Barrel Sharpener,Barrel,Ruby,2.64,3.57,007,Art,02,Office Supplies
+1733,Acco Glide Clips,Acco,Ruby,2.0,3.92,014,Fasteners,02,Office Supplies
+1734,"Bush Cubix Conference Tables, Fully Assembled",Bush,Gold,173.24,189.65,004,Tables,01,Furniture
+1735,"Office Star - Contemporary Task Swivel chair with 2-way adjustable arms, Plum",Office,Black,71.4,99.17,002,Chairs,01,Furniture
+1736,RCA H5401RE1 DECT 6.0 4-Line Cordless Handset With Caller ID/Call Waiting,RCA,Gold,79.19,79.99,008,Phones,03,Technology
+1737,"SAFCO PlanMaster Boards, 60w x 37-1/2d, White Melamine",SAFCO,White,112.47,114.58,004,Tables,01,Furniture
+1738,Xerox 20,Xerox,Black,3.37,6.48,011,Paper,02,Office Supplies
+1739,"HP Officejet Pro 8600 e-All-In-One Printer, Copier, Scanner, Fax",HP,Amber,100.49,112.49,016,Machines,03,Technology
+1740,"Black Print Carbonless 8 1/2"" x 8 1/4"" Rapid Memo Book",Black,Silver,3.93,5.82,011,Paper,02,Office Supplies
+1741,Lunatik TT5L-002 Taktik Strike Impact Protection System for iPhone 5,Lunatik,Ruby,45.92,46.94,008,Phones,03,Technology
+1742,"Iris 3-Drawer Stacking Bin, Black",Iris,Gold,12.79,17.76,005,Storage,02,Office Supplies
+1743,Panasonic Business Telephones KX-T7736,Panasonic,Black,127.41,182.02,008,Phones,03,Technology
+1744,Hunt Boston Vacuum Mount KS Pencil Sharpener,Hunt,Ruby,25.89,33.59,007,Art,02,Office Supplies
+1745,Portfile Personal File Boxes,Portfile,Ruby,13.1,14.16,005,Storage,02,Office Supplies
+1746,"Belkin 19"" Center-Weighted Shelf, Gray",Belkin,Silver,38.22,53.08,005,Storage,02,Office Supplies
+1747,Hon Comfortask Task/Swivel Chairs,Hon,Gold,67.48,93.72,002,Chairs,01,Furniture
+1748,"Career Cubicle Clock, 8 1/4"", Black",Career,Blue,12.57,19.47,006,Furnishings,01,Furniture
+1749,Boston 16765 Mini Stand Up Battery Pencil Sharpener,Boston,Silver,8.63,10.26,007,Art,02,Office Supplies
+1750,Avery 475,Avery,White,7.4,14.8,003,Labels,02,Office Supplies
+1751,"Vtech AT&T CL2940 Corded Speakerphone, Black",Vtech,White,15.89,23.99,016,Machines,03,Technology
+1752,Tenex B1-RE Series Chair Mats for Low Pile Carpets,Tenex,Silver,38.16,43.58,006,Furnishings,01,Furniture
+1753,Griffin GC17055 Auxiliary Audio Cable,Griffin,Gold,12.95,14.66,008,Phones,03,Technology
+1754,Rogers Profile Extra Capacity Storage Tub,Rogers,Silver,16.07,16.22,005,Storage,02,Office Supplies
+1755,RCA ViSYS 25825 Wireless digital phone,RCA,Black,90.99,103.99,008,Phones,03,Technology
+1756,Xerox 1914,Xerox,Blue,28.03,50.33,011,Paper,02,Office Supplies
+1757,Xerox 1902,Xerox,Silver,12.33,20.56,011,Paper,02,Office Supplies
+1758,Acme Titanium Bonded Scissors,Acme,Amber,6.29,7.85,015,Supplies,02,Office Supplies
+1759,Ibico Recycled Linen-Style Covers,Ibico,Black,20.31,31.25,009,Binders,02,Office Supplies
+1760,Xerox 207,Xerox,Silver,3.37,5.74,011,Paper,02,Office Supplies
+1761,Socket Bluetooth Cordless Hand Scanner (CHS),Socket,Ruby,109.69,168.76,016,Machines,03,Technology
+1762,Okidata B400 Printer,Okidata,Black,304.59,343.2,016,Machines,03,Technology
+1763,"Logitech Wireless Boombox Speaker - portable - wireless, wired",Logitech,Black,58.52,95.76,012,Accessories,03,Technology
+1764,Xiaomi Mi3,Xiaomi,Black,421.79,569.99,008,Phones,03,Technology
+1765,Xerox 1947,Xerox,White,3.29,5.45,011,Paper,02,Office Supplies
+1766,Sony Micro Vault Click 4 GB USB 2.0 Flash Drive,Sony,Silver,11.99,13.94,012,Accessories,03,Technology
+1767,Xerox 193,Xerox,Amber,3.05,5.98,011,Paper,02,Office Supplies
+1768,iOttie XL Car Mount,iOttie,Blue,11.51,15.99,008,Phones,03,Technology
+1769,Hoover Commercial Lightweight Upright Vacuum with E-Z Empty Dirt Cup,Hoover,Black,122.8,170.56,010,Appliances,02,Office Supplies
+1770,First Data TMFD35 PIN Pad,First,Blue,112.81,142.8,012,Accessories,03,Technology
+1771,Ultra Commercial Grade Dual Valve Door Closer,Ultra,White,27.13,31.91,006,Furnishings,01,Furniture
+1772,Contemporary Borderless Frame,Contemporary,Silver,5.42,6.03,006,Furnishings,01,Furniture
+1773,"3D Systems Cube Printer, 2nd Generation, White",3D,Blue,561.59,779.99,016,Machines,03,Technology
+1774,Panasonic KX - TS880B Telephone,Panasonic,Blue,30.09,41.22,008,Phones,03,Technology
+1775,"Acco Recycled 2"" Capacity Laser Printer Hanging Data Binders",Acco,Blue,7.66,8.53,009,Binders,02,Office Supplies
+1776,Xerox 1936,Xerox,Amber,10.59,17.32,011,Paper,02,Office Supplies
+1777,Avery Legal 4-Ring Binder,Avery,Amber,10.49,16.13,009,Binders,02,Office Supplies
+1778,Avaya 5410 Digital phone,Avaya,Amber,34.65,48.12,008,Phones,03,Technology
+1779,"TOPS Money Receipt Book, Consecutively Numbered in Red,",TOPS,Amber,4.41,8.01,011,Paper,02,Office Supplies
+1780,Desktop 3-Pocket Hot File,Desktop,Ruby,40.03,51.94,005,Storage,02,Office Supplies
+1781,Wirebound Voice Message Log Book,Wirebound,White,2.57,3.81,011,Paper,02,Office Supplies
+1782,Konica Minolta magicolor 1690MF Multifunction Printer,Konica,Silver,25.19,39.99,016,Machines,03,Technology
+1783,"Linden 12"" Wall Clock With Oak Frame",Linden,Ruby,23.79,33.98,006,Furnishings,01,Furniture
+1784,Tensor Brushed Steel Torchiere Floor Lamp,Tensor,Ruby,13.93,14.61,006,Furnishings,01,Furniture
+1785,Ricoh - Ink Collector Unit for GX3000 Series Printers,Ricoh,Blue,30.62,33.26,016,Machines,03,Technology
+1786,"Wirebound Message Forms, Four 2 3/4 x 5 Forms per Page, Pink Paper",Wirebound,Silver,4.33,7.19,011,Paper,02,Office Supplies
+1787,Avery 479,Avery,Amber,1.41,2.39,003,Labels,02,Office Supplies
+1788,Okidata C610n Printer,Okidata,White,289.71,402.38,016,Machines,03,Technology
+1789,Xerox 229,Xerox,Ruby,3.37,5.7,011,Paper,02,Office Supplies
+1790,Acme Galleria Hot Forged Steel Scissors with Colored Handles,Acme,Black,11.17,15.0,015,Supplies,02,Office Supplies
+1791,Nu-Dell EZ-Mount Plastic Wall Frames,Nu-Dell,Silver,2.36,2.46,006,Furnishings,01,Furniture
+1792,Tensor Track Tree Floor Lamp,Tensor,Black,15.39,17.64,006,Furnishings,01,Furniture
+1793,Hon Olson Stacker Chairs,Hon,Blue,187.99,246.73,002,Chairs,01,Furniture
+1794,Belkin 7-Outlet SurgeMaster Home Series,Belkin,Silver,10.34,10.62,010,Appliances,02,Office Supplies
+1795,Griffin GC36547 PowerJolt SE Lightning Charger,Griffin,Amber,15.74,17.54,008,Phones,03,Technology
+1796,Deflect-o DuraMat Antistatic Studded Beveled Mat for Medium Pile Carpeting,Deflect-o,Amber,80.06,93.64,006,Furnishings,01,Furniture
+1797,Cherry 142-key Programmable Keyboard,Cherry,Black,106.74,119.93,012,Accessories,03,Technology
+1798,Motorola L703CM,Motorola,Amber,116.99,131.62,008,Phones,03,Technology
+1799,NeatDesk Desktop Scanner & Digital Filing System,NeatDesk,Ruby,211.99,239.99,016,Machines,03,Technology
+1800,Hoover Commercial Lightweight Upright Vacuum,Hoover,Blue,1.63,2.26,010,Appliances,02,Office Supplies
+1801,Xerox 1976,Xerox,Ruby,3.37,5.18,011,Paper,02,Office Supplies
+1802,"Stride Job 150 Highlighters, Chisel Tip, Assorted Colors",Stride,Silver,3.83,5.98,007,Art,02,Office Supplies
+1803,"Black Avery Memo-Size 3-Ring Binder, 5 1/2"" x 8 1/2""",Black,Silver,1.87,2.84,009,Binders,02,Office Supplies
+1804,Xerox 1983,Xerox,Black,3.05,5.98,011,Paper,02,Office Supplies
+1805,"Tenex Chairmat w/ Average Lip, 45"" x 53""",Tenex,Gold,78.0,108.34,006,Furnishings,01,Furniture
+1806,"Brother MFC-9340CDW LED All-In-One Printer, Copier Scanner",Brother,Black,82.08,114.0,016,Machines,03,Technology
+1807,Avery 484,Avery,White,1.47,2.3,003,Labels,02,Office Supplies
+1808,Electrix Fluorescent Magnifier Lamps & Weighted Base,Electrix,White,35.52,42.16,006,Furnishings,01,Furniture
+1809,Space Solutions Industrial Galvanized Steel Shelving.,Space,White,53.5,74.3,005,Storage,02,Office Supplies
+1810,Plantronics Single Ear Headset,Plantronics,Amber,4.31,5.99,016,Machines,03,Technology
+1811,Zebra GK420t Direct Thermal/Thermal Transfer Printer,Zebra,Black,84.45,117.29,016,Machines,03,Technology
+1812,"Tensor ""Hersey Kiss"" Styled Floor Lamp",Tensor,Amber,11.43,11.69,006,Furnishings,01,Furniture
+1813,Memorex Mini Travel Drive 32 GB USB 2.0 Flash Drive,Memorex,Black,12.2,20.0,012,Accessories,03,Technology
+1814,Hoover Commercial SteamVac,Hoover,Silver,9.51,12.03,010,Appliances,02,Office Supplies
+1815,Xerox 1938,Xerox,Amber,24.91,38.32,011,Paper,02,Office Supplies
+1816,NETGEAR RangeMax WNR1000 Wireless Router,NETGEAR,Black,15.99,19.99,012,Accessories,03,Technology
+1817,Xerox 1899,Xerox,White,2.95,4.95,011,Paper,02,Office Supplies
+1818,Hewlett-Packard Desktjet 6988DT Refurbished Printer,Hewlett-Packard,Ruby,347.26,680.9,016,Machines,03,Technology
+1819,"Bush Westfield Collection Bookcases, Dark Cherry Finish, Fully Assembled",Bush,Black,21.81,30.29,001,Bookcases,01,Furniture
+1820,"Executive Impressions 16-1/2"" Circular Wall Clock",Executive,Amber,10.58,14.7,006,Furnishings,01,Furniture
+1821,Okidata MB760 Printer,Okidata,Silver,993.29,1119.2,016,Machines,03,Technology
+1822,"Dixon Ticonderoga Core-Lock Colored Pencils, 48-Color Set",Dixon,Black,20.47,33.18,007,Art,02,Office Supplies
+1823,"Executive Impressions 14"" Contract Wall Clock with Quartz Movement",Executive,Ruby,8.81,12.23,006,Furnishings,01,Furniture
+1824,Sterling Rubber Bands by Alliance,Sterling,Black,2.85,3.96,014,Fasteners,02,Office Supplies
+1825,Kensington 6 Outlet SmartSocket Surge Protector,Kensington,Blue,17.7,24.59,010,Appliances,02,Office Supplies
+1826,Maxell CD-R Discs,Maxell,Amber,1.34,1.75,012,Accessories,03,Technology
+1827,Avery Hi-Liter Pen Style Six-Color Fluorescent Set,Avery,Gold,2.27,3.85,007,Art,02,Office Supplies
+1828,"Acme Design Line 8"" Stainless Steel Bent Scissors w/Champagne Handles, 3-1/8"" Cut",Acme,Ruby,4.99,6.45,015,Supplies,02,Office Supplies
+1829,Star Micronics TSP100 TSP143LAN Receipt Printer,Star,Amber,191.62,258.95,016,Machines,03,Technology
+1830,Xerox 1955,Xerox,Blue,12.33,18.27,011,Paper,02,Office Supplies
+1831,"Snap-A-Way Black Print Carbonless Speed Message, No Reply Area, Duplicate",Snap-A-Way,Amber,15.44,23.31,011,Paper,02,Office Supplies
+1832,"1/4 Fold Party Design Invitations & White Envelopes, 24 8-1/2"" X 11"" Cards, 25 Env./Pack",1/4,Black,3.9,7.14,011,Paper,02,Office Supplies
+1833,Hewlett-Packard Deskjet F4180 All-in-One Color Ink-jet - Printer / copier / scanner,Hewlett-Packard,Blue,36.72,51.0,016,Machines,03,Technology
+1834,Lexmark 20R1285 X6650 Wireless All-in-One Printer,Lexmark,Ruby,63.6,100.0,016,Machines,03,Technology
+1835,Nokia Lumia 1020,Nokia,Gold,323.99,359.99,008,Phones,03,Technology
+1836,Acme Serrated Blade Letter Opener,Acme,Ruby,2.02,2.8,015,Supplies,02,Office Supplies
+1837,Okidata B401 Printer,Okidata,White,43.2,60.0,016,Machines,03,Technology
+1838,Xerox Blank Computer Paper,Xerox,Gold,10.59,19.98,011,Paper,02,Office Supplies
+1839,4009 Highlighters,4009,Silver,0.88,1.34,007,Art,02,Office Supplies
+1840,Global Enterprise Series Seating Low-Back Swivel/Tilt Chairs,Global,Ruby,181.29,207.18,002,Chairs,01,Furniture
+1841,Self-Adhesive Address Labels for Typewriters with Dispenser Box,Self-Adhesive,Gold,1.96,2.95,003,Labels,02,Office Supplies
+1842,Office Star - Task Chair with Contemporary Loop Arms,Office,Amber,69.14,75.06,002,Chairs,01,Furniture
+1843,Grip Seal Envelopes,Grip,White,2.34,3.54,013,Envelopes,02,Office Supplies
+1844,Penpower WorldCard Pro Card Scanner,Penpower,Silver,65.86,91.47,016,Machines,03,Technology
+1845,Sony 8GB Class 10 Micro SDHC R40 Memory Card,Sony,Silver,8.95,9.06,012,Accessories,03,Technology
+1846,RCA ViSYS 25425RE1 Corded phone,RCA,Blue,95.84,107.99,008,Phones,03,Technology
+1847,Cisco 8961 IP Phone Charcoal,Cisco,Silver,53.99,74.98,016,Machines,03,Technology
+1848,"Eureka Hand Vacuum, Bagless",Eureka,Ruby,35.59,49.43,010,Appliances,02,Office Supplies
+1849,LG G2,LG,White,215.99,299.99,008,Phones,03,Technology
+1850,Eldon Jumbo ProFile Portable File Boxes Graphite/Black,Eldon,White,11.02,12.25,005,Storage,02,Office Supplies

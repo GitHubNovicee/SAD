@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vânzări Vinuri (Tema 2) — Executive BI Dashboard</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+  :root {
+    --bg: #eef2f6; --card: #ffffff; --navy: #0f2942; --primary: #0f4c81;
+    --teal: #0d9488; --amber: #d97706; --green: #15803d; --red: #b91c1c;
+    --purple: #6d28d9; --text: #102a43; --muted: #627d98; --border: #d9e2ec;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); }
+  .app-shell { display: grid; grid-template-columns: 225px 1fr 250px; min-height: 100vh; }
+  /* Left Page Navigator (Power BI style) */
+  .nav-rail { background: linear-gradient(180deg, #0b1f33 0%, #133657 100%); color: #fff; padding: 16px 12px; display: flex; flex-direction: column; gap: 6px; }
+  .brand-box { padding: 10px 10px 14px; border-bottom: 1px solid rgba(255,255,255,0.14); margin-bottom: 8px; }
+  .brand-badge { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 1.2px; color: #5eead4; font-weight: 700; }
+  .brand-title { font-size: 1.02rem; font-weight: 700; margin-top: 4px; line-height: 1.25; }
+  .nav-hdr { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 1px; color: #9fb3c8; padding: 4px 10px; }
+  .nav-btn { background: transparent; color: #dbeafe; border: 1px solid transparent; border-radius: 8px; padding: 10px 12px; text-align: left; font-size: 0.88rem; font-weight: 600; cursor: pointer; transition: all 0.15s; display: flex; align-items: center; gap: 9px; }
+  .nav-btn:hover { background: rgba(255,255,255,0.09); color: #fff; }
+  .nav-btn.active { background: #0d9488; color: #fff; box-shadow: 0 3px 10px rgba(13,148,136,0.35); }
+  .nav-foot { margin-top: auto; font-size: 0.75rem; color: #9fb3c8; padding: 10px; border-top: 1px solid rgba(255,255,255,0.12); line-height: 1.4; }
+
+  /* Center Canvas */
+  .main-area { padding: 16px 20px 28px; overflow-x: hidden; }
+  .top-header { display: flex; justify-content: space-between; align-items: center; background: var(--card); padding: 12px 18px; border-radius: 10px; border: 1px solid var(--border); margin-bottom: 14px; box-shadow: 0 1px 4px rgba(15,41,66,0.05); flex-wrap: wrap; gap: 10px; }
+  .top-header h1 { margin: 0; font-size: 1.26rem; color: var(--navy); }
+  .top-sub { font-size: 0.83rem; color: var(--muted); margin-top: 2px; }
+  .status-pill { padding: 6px 13px; border-radius: 20px; font-weight: 700; font-size: 0.84rem; }
+  .kpi-strip { display: grid; grid-template-columns: repeat(6, minmax(135px, 1fr)); gap: 10px; margin-bottom: 14px; }
+  .kpi-card { background: var(--card); border: 1px solid var(--border); border-top: 3.5px solid var(--primary); border-radius: 9px; padding: 10px 12px; box-shadow: 0 1px 4px rgba(15,41,66,0.04); }
+  .kpi-card.teal { border-top-color: var(--teal); }
+  .kpi-card.amber { border-top-color: var(--amber); }
+  .kpi-card.green { border-top-color: var(--green); }
+  .kpi-card.red { border-top-color: var(--red); }
+  .kpi-lbl { font-size: 0.73rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted); font-weight: 700; }
+  .kpi-val { font-size: 1.28rem; font-weight: 800; color: var(--navy); margin: 4px 0 2px; }
+  .kpi-sub { font-size: 0.76rem; color: var(--muted); }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+  .grid-3 { display: grid; grid-template-columns: 1.35fr 1fr; gap: 14px; margin-bottom: 14px; }
+  .visual-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; box-shadow: 0 1px 5px rgba(15,41,66,0.04); display: flex; flex-direction: column; }
+  .visual-card.full { margin-bottom: 14px; }
+  .v-title { font-size: 0.92rem; font-weight: 700; color: var(--navy); margin: 0 0 10px; display: flex; justify-content: space-between; align-items: center; }
+  .v-hint { font-size: 0.73rem; font-weight: 500; color: var(--muted); }
+  .svg-host { width: 100%; min-height: 250px; position: relative; }
+  #bi-leaflet-map { width: 100%; height: 290px; border-radius: 8px; border: 1px solid var(--border); }
+
+  /* Right Slicers Pane */
+  .slicer-pane { background: #f8fafc; border-left: 1px solid var(--border); padding: 16px 14px; display: flex; flex-direction: column; gap: 11px; }
+  .slicer-hdr { font-size: 0.92rem; font-weight: 800; color: var(--navy); display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--border); padding-bottom: 8px; }
+  .reset-btn { background: #e2e8f0; border: none; color: var(--navy); padding: 4px 9px; border-radius: 5px; font-size: 0.75rem; font-weight: 700; cursor: pointer; }
+  .reset-btn:hover { background: #cbd5e1; }
+  .sl-group label { display: block; font-size: 0.76rem; font-weight: 700; color: #334e68; margin-bottom: 4px; }
+  .sl-group select, .sl-group input[type=range] { width: 100%; padding: 6px 8px; border-radius: 6px; border: 1px solid #cbd5e1; background: #fff; font-size: 0.83rem; color: var(--text); }
+  .sl-val-badge { float: right; color: var(--primary); font-weight: 800; }
+  .active-filters { font-size: 0.75rem; color: var(--muted); background: #fff; border: 1px dashed #cbd5e1; border-radius: 7px; padding: 8px; line-height: 1.4; }
+
+  /* Tables & Matrix */
+  .tbl-scroll { overflow-x: auto; max-height: 320px; overflow-y: auto; }
+  table.bi-tbl { width: 100%; border-collapse: collapse; font-size: 0.81rem; }
+  table.bi-tbl th { position: sticky; top: 0; background: #102a43; color: #fff; text-align: left; padding: 7px 9px; font-weight: 600; z-index: 2; }
+  table.bi-tbl td { padding: 6px 9px; border-bottom: 1px solid #e2e8f0; }
+  table.bi-tbl tr:hover td { background: #f0f9ff; cursor: pointer; }
+  .bar-cell { position: relative; min-width: 95px; }
+  .bar-fill { position: absolute; left: 0; top: 3px; bottom: 3px; background: rgba(13,148,136,0.20); border-radius: 3px; }
+  .bar-txt { position: relative; z-index: 1; font-weight: 600; }
+  .abc-pill { display: inline-block; padding: 1px 7px; border-radius: 10px; font-weight: 700; font-size: 0.73rem; color: #fff; }
+  .abc-A { background: #0f4c81; } .abc-B { background: #0d9488; } .abc-C { background: #d97706; }
+
+  /* Decomposition Tree */
+  .decomp-wrap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .decomp-col { background: #f8fafc; border: 1px solid var(--border); border-radius: 8px; padding: 8px; max-height: 295px; overflow-y: auto; }
+  .decomp-col-hdr { font-size: 0.74rem; font-weight: 800; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+  .decomp-node { padding: 6px 8px; border-radius: 6px; border: 1px solid #e2e8f0; background: #fff; margin-bottom: 5px; cursor: pointer; font-size: 0.79rem; }
+  .decomp-node.sel { border-color: var(--teal); background: #f0fdfa; box-shadow: 0 0 0 1px var(--teal); }
+  .decomp-bar { height: 5px; background: #e2e8f0; border-radius: 3px; margin-top: 4px; overflow: hidden; }
+  .decomp-bar > div { height: 100%; background: var(--primary); }
+
+  /* Tooltip & Drillthrough Modal */
+  #bi-tooltip { position: fixed; pointer-events: none; background: rgba(15,41,66,0.95); color: #fff; padding: 7px 10px; border-radius: 6px; font-size: 0.78rem; z-index: 9999; display: none; box-shadow: 0 4px 12px rgba(0,0,0,0.22); line-height: 1.35; }
+  .modal-bg { position: fixed; inset: 0; background: rgba(15,41,66,0.55); display: none; align-items: center; justify-content: center; z-index: 1000; padding: 20px; }
+  .modal-box { background: #fff; border-radius: 12px; max-width: 820px; width: 100%; padding: 20px 24px; box-shadow: 0 12px 35px rgba(0,0,0,0.25); max-height: 90vh; overflow-y: auto; }
+  @media (max-width: 1120px) {
+    .app-shell { grid-template-columns: 1fr; }
+    .kpi-strip { grid-template-columns: repeat(3, 1fr); }
+    .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div id="bi-tooltip"></div>
+<div class="modal-bg" id="drill-modal" onclick="if(event.target===this)closeDrillModal()">
+  <div class="modal-box" id="drill-content"></div>
+</div>
+
+<div class="app-shell">
+  <!-- Left Navigation Rail -->
+  <aside class="nav-rail">
+    <div class="brand-box">
+      <div class="brand-badge">PROIECT SAD • BI</div>
+      <div class="brand-title" id="nav-dataset-title"></div>
+    </div>
+    <div class="nav-hdr">Pagini Raport</div>
+    <button class="nav-btn active" data-page="overview" onclick="switchPage('overview')">📊 1. Overview</button>
+    <button class="nav-btn" data-page="time" onclick="switchPage('time')">📈 2. Time &amp; Trends</button>
+    <button class="nav-btn" data-page="products" onclick="switchPage('products')">📦 3. Products &amp; ABC</button>
+    <button class="nav-btn" data-page="customers" onclick="switchPage('customers')">👥 4. Customers</button>
+    <button class="nav-btn" data-page="stores" onclick="switchPage('stores')">🏬 5. Stores &amp; Channels</button>
+    <button class="nav-btn" data-page="online" onclick="switchPage('online')">🚚 6. Online &amp; Delivery</button>
+    <button class="nav-btn" data-page="scenarios" onclick="switchPage('scenarios')">🎯 7. Scenarios &amp; FX</button>
+    <div class="nav-foot">
+      Model Star Schema:<br>
+      • Fact_Sales (<span id="meta-lines">0</span> linii)<br>
+      • Dim_Products / Customers<br>
+      • Dim_Stores / Dim_Date / FX<br>
+      Click pe un produs din tabel pentru <b>Details Drillthrough</b>.
+    </div>
+  </aside>
+
+  <!-- Center Report Canvas -->
+  <main class="main-area">
+    <div class="top-header">
+      <div>
+        <h1 id="page-heading">Overview</h1>
+        <div class="top-sub" id="page-subheading"></div>
+      </div>
+      <div id="goal-badge" class="status-pill"></div>
+    </div>
+    <div class="kpi-strip" id="kpi-strip"></div>
+    <div id="page-canvas"></div>
+  </main>
+
+  <!-- Right Slicers & What-If Panel -->
+  <aside class="slicer-pane">
+    <div class="slicer-hdr">
+      <span>🔎 Filters &amp; Slicers</span>
+      <button class="reset-btn" onclick="resetSlicers()">Reset</button>
+    </div>
+    <div class="sl-group"><label>An (Dim_Date[Year])</label><select id="sl-year" onchange="onSlicerChange()"></select></div>
+    <div class="sl-group"><label>Trimestru (Quarter)</label><select id="sl-quarter" onchange="onSlicerChange()"></select></div>
+    <div class="sl-group"><label>Categorie (Dim_Products)</label><select id="sl-category" onchange="onSlicerChange()"></select></div>
+    <div class="sl-group"><label>Regiune / Stat</label><select id="sl-state" onchange="onSlicerChange()"></select></div>
+    <div class="sl-group"><label>Segment Client (RFM/VIP)</label><select id="sl-segment" onchange="onSlicerChange()"></select></div>
+    <div class="sl-group"><label>Canal (Channel)</label><select id="sl-channel" onchange="onSlicerChange()"></select></div>
+    <div class="sl-group"><label>Monedă (Currency Selector)</label><select id="sl-currency" onchange="onSlicerChange()"></select></div>
+    <div class="sl-group">
+      <label>Agregare KPI (SUM vs AVERAGE)</label>
+      <select id="sl-agg" onchange="onSlicerChange()">
+        <option value="SUM">SUM — Total Agregat</option>
+        <option value="AVERAGE">AVERAGE — Medie / Tranzacție</option>
+      </select>
+    </div>
+    <div class="sl-group">
+      <label>What-If Growth Target <span class="sl-val-badge" id="lbl-growth">+10%</span></label>
+      <input type="range" id="sl-growth" min="0" max="50" step="1" value="10" oninput="onSlicerChange()">
+    </div>
+    <div class="sl-group">
+      <label>Simulare Preț Δ % <span class="sl-val-badge" id="lbl-price">0%</span></label>
+      <input type="range" id="sl-price" min="-25" max="30" step="1" value="0" oninput="onSlicerChange()">
+    </div>
+    <div class="active-filters" id="active-filters"></div>
+  </aside>
+</div>
+
+<script>
+const BI = {"title":"Vânzări Vinuri (Tema 2) — Executive BI Dashboard","dataset":"Vânzări Vinuri (Tema 2)","baseCurrency":"RON","currencies":["RON","EUR","USD","GBP","CAD","AUD"],"fxPerUsd":{"USD":1.0,"EUR":0.92,"RON":4.58,"GBP":0.79,"CAD":1.36,"AUD":1.52},"fxMinDate":"2024-01-01","fxOffsets":{"RON":3,"EUR":1,"USD":2,"GBP":2,"CAD":2,"AUD":6},"minYear":2024,"maxYear":2025,"initialSlicers":{"year":"(all)","quarter":"(all)","category":"(all)","state":"(all)","segment":"(all)","channel":"(all)","currency":"RON","aggMode":"SUM","growthTarget":10,"priceDelta":0},"products":[[1,"Purcari Rara Neagra","Purcari","Rosu Demisec","Purcari","2-Mid",38.64,25.5],[2,"Recas Sole Chardonnay","Recas","Alb Sec","Recas","2-Mid",38.64,23.96],[3,"Murfatlar Cabernet Sauvignon","Murfatlar","Rosu Sec","Murfatlar","2-Mid",37.7,23.0],[4,"Bucium Feteasca Neagra","Bucium","Rosu Sec","Bucium","1-Budget",37.37,22.8],[5,"Bordeaux-line Personality","Bordeaux-line","Rosu Sec","Bordeaux-line","1-Budget",36.72,22.4],[6,"Crama Ceptura Cervus Magnus","Crama","Rosu Sec","Crama","2-Mid",37.91,23.13],[7,"Cotnari Grasa de Cotnari","Cotnari","Alb Dulce","Cotnari","2-Mid",38.37,22.26],[8,"Beciul Domnesc Merlot","Beciul","Rosu Demisec","Beciul","2-Mid",38.35,25.31],[9,"Sarica Niculitel Caii de la Letea","Sarica","Rose Sec","Sarica","1-Budget",37.32,24.63],[10,"Tears of My Ex Reserve","Tears","Rose Demisec","Tears","1-Budget",36.89,21.03],[11,"Pinot Gris-ly Bear","Pinot","Alb Demisec","Pinot","4-Luxury",43.02,28.39],[12,"Cabernet Frank-enstein","Cabernet","Rosu Sec","Cabernet","1-Budget",37.67,22.98],[13,"Chardonnay-vous Tonight","Chardonnay-vous","Alb Sec","Chardonnay-vous","2-Mid",38.17,23.67],[14,"Jidvei Dry Muscat","Jidvei","Alb Sec","Jidvei","4-Luxury",39.88,24.73],[15,"Zghihara de Husi","Zghihara","Alb Sec","Zghihara","3-Premium",39.02,24.19]],"customers":[[1,"Client Sibiu #03 (Barbati 25-54 ani)","Male","30-44","4-Occasional","Sibiu","Transilvania","Romania","Europe"],[2,"Client Brașov #02 (Peste 55 ani)","Male","75+","2-Loyal","Brașov","Transilvania","Romania","Europe"],[3,"Client Piatra Neamț #12 (Barbati 25-54 ani)","Male","45-59","2-Loyal","Piatra Neamț","Moldova","Romania","Europe"],[4,"Client Buzău #12 (Barbati 25-54 ani)","Male","30-44","1-VIP","Buzău","Muntenia","Romania","Europe"],[5,"Client Suceava #06 (Femei 25-54 ani)","Female","30-44","2-Loyal","Suceava","Moldova","Romania","Europe"],[6,"Client Bacău #03 (Barbati 25-54 ani)","Male","45-59","1-VIP","Bacău","Moldova","Romania","Europe"],[7,"Client Iași #05 (Barbati 25-54 ani)","Male","45-59","1-VIP","Iași","Moldova","Romania","Europe"],[8,"Client Piatra Neamț #08 (Peste 55 ani)","Male","60-74","2-Loyal","Piatra Neamț","Moldova","Romania","Europe"],[9,"Client Cluj-Napoca #05 (Femei 25-54 ani)","Female","30-44","2-Loyal","Cluj-Napoca","Transilvania","Romania","Europe"],[10,"Client Ploiești #10 (Femei 25-54 ani)","Female","30-44","2-Loyal","Ploiești","Muntenia","Romania","Europe"],[11,"Client București #01 (Femei 25-54 ani)","Female","45-59","3-Regular","București","Muntenia","Romania","Europe"],[12,"Client Piatra Neamț #12 (Peste 55 ani)","Male","75+","1-VIP","Piatra Neamț","Moldova","Romania","Europe"],[13,"Client Piatra Neamț #04 (Peste 55 ani)","Male","60-74","1-VIP","Piatra Neamț","Moldova","Romania","Europe"],[14,"Client Suceava #02 (Peste 55 ani)","Female","45-59","4-Occasional","Suceava","Moldova","Romania","Europe"],[15,"Client Târgu Mureș #08 (Barbati 25-54 ani)","Male","45-59","3-Regular","Târgu Mureș","Transilvania","Romania","Europe"],[16,"Client Cluj-Napoca #01 (Femei 25-54 ani)","Female","30-44","2-Loyal","Cluj-Napoca","Transilvania","Romania","Europe"],[17,"Client Bacău #11 (Peste 55 ani)","Male","60-74","3-Regular","Bacău","Moldova","Romania","Europe"],[18,"Client Tulcea #12 (Peste 55 ani)","Female","60-74","4-Occasional","Tulcea","Dobrogea","Romania","Europe"],[19,"Client Piatra Neamț #12 (Femei 25-54 ani)","Female","45-59","4-Occasional","Piatra Neamț","Moldova","Romania","Europe"],[20,"Client Pitești #07 (Tineri 18-24 ani)","Female","19-29","2-Loyal","Pitești","Muntenia","Romania","Europe"],[21,"Client Brașov #10 (Barbati 25-54 ani)","Male","30-44","3-Regular","Brașov","Transilvania","Romania","Europe"],[22,"Client București #01 (Tineri 18-24 ani)","Male","19-29","4-Occasional","București","Muntenia","Romania","Europe"],[23,"Client Suceava #10 (Peste 55 ani)","Male","60-74","3-Regular","Suceava","Moldova","Romania","Europe"],[24,"Client Tulcea #02 (Barbati 25-54 ani)","Male","45-59","4-Occasional","Tulcea","Dobrogea","Romania","Europe"],[25,"Client Constanța #03 (Femei 25-54 ani)","Female","30-44","2-Loyal","Constanța","Dobrogea","Romania","Europe"],[26,"Client Piatra Neamț #04 (Femei 25-54 ani)","Female","30-44","3-Regular","Piatra Neamț","Moldova","Romania","Europe"],[27,"Client Brașov #10 (Tineri 18-24 ani)","Male","19-29","3-Regular","Brașov","Transilvania","Romania","Europe"],[28,"Client Buzău #12 (Peste 55 ani)","Female","60-74","2-Loyal","Buzău","Muntenia","Romania","Europe"],[29,"Client Buzău #12 (Femei 25-54 ani)","Female","30-44","4-Occasional","Buzău","Muntenia","Romania","Europe"],[30,"Client Cluj-Napoca #05 (Peste 55 ani)","Male","60-74","2-Loyal","Cluj-Napoca","Transilvania","Romania","Europe"],[31,"Client Tulcea #04 (Tineri 18-24 ani)","Male","19-29","4-Occasional","Tulcea","Dobrogea","Romania","Europe"],[32,"Client Iași #01 (Barbati 25-54 ani)","Male","45-59","4-Occasional","Iași","Moldova","Romania","Europe"],[33,"Client Iași #09 (Barbati 25-54 ani)","Male","45-59","4-Occasional","Iași","Moldova","Romania","Europe"],[34,"Client Bacău #11 (Barbati 25-54 ani)","Male","30-44","1-VIP","Bacău","Moldova","Romania","Europe"],[35,"Client Pitești #07 (Femei 25-54 ani)","Female","45-59","3-Regular","Pitești","Muntenia","Romania","Europe"],[36,"Client Bacău #11 (Tineri 18-24 ani)","Female","19-29","4-Occasional","Bacău","Moldova","Romania","Europe"],[37,"Client Tulcea #08 (Barbati 25-54 ani)","Male","30-44","4-Occasional","Tulcea","Dobrogea","Romania","Europe"],[38,"Client București #05 (Tineri 18-24 ani)","Male","19-29","4-Occasional","București","Muntenia","Romania","Europe"],[39,"Client Ploiești #02 (Peste 55 ani)","Female","60-74","3-Regular","Ploiești","Muntenia","Romania","Europe"],[40,"Client București #05 (Femei 25-54 ani)","Female","30-44","2-Loyal","București","Muntenia","Romania","Europe"],[41,"Client Sibiu #11 (Barbati 25-54 ani)","Male","45-59","2-Loyal","Sibiu","Transilvania","Romania","Europe"],[42,"Client Cluj-Napoca #09 (Tineri 18-24 ani)","Male","19-29","4-Occasional","Cluj-Napoca","Transilvania","Romania","Europe"],[43,"Client Buzău #12 (Tineri 18-24 ani)","Male","19-29","3-Regular","Buzău","Muntenia","Romania","Europe"],[44,"Client Tulcea #12 (Tineri 18-24 ani)","Male","19-29","4-Occasional","Tulcea","Dobrogea","Romania","Europe"],[45,"Client București #01 (Barbati 25-54 ani)","Male","19-29","1-VIP","București","Muntenia","Romania","Europe"],[46,"Client Iași #05 (Peste 55 ani)","Male","60-74","1-VIP","Iași","Moldova","Romania","Europe"],[47,"Client Cluj-Napoca #05 (Barbati 25-54 ani)","Male","45-59","3-Regular","Cluj-Napoca","Transilvania","Romania","Europe"],[48,"Client Constanța #05 (Tineri 18-24 ani)","Male","19-29","4-Occasional","Constanța","Dobrogea","Romania","Europe"],[49,"Client Pitești #07 (Peste 55 ani)","Female","45-59","2-Loyal","Pitești","Muntenia","Romania","Europe"],[50,"Client Ploiești #06 (Barbati 25-54 ani)","Male","45-59","4-Occasional","Ploiești","Muntenia","Romania","Europe"],[51,"Client Constanța #01 (Peste 55 ani)","Male","60-74","4-Occasional","Constanța","Dobrogea","Romania","Europe"],[52,"Client Pitești #07 (Barbati 25-54 ani)","Male","30-44","1-VIP","Pitești","Muntenia","Romania","Europe"],[53,"Client Ploiești #02 (Femei 25-54 ani)","Female","45-59","2-Loyal","Ploiești","Muntenia","Romania","Europe"],[54,"Client Iași #05 (Tineri 18-24 ani)","Female","19-29","3-Regular","Iași","Moldova","Romania","Europe"],[55,"Client Brașov #10 (Peste 55 ani)","Male","60-74","2-Loyal","Brașov","Transilvania","Romania","Europe"],[56,"Client Sibiu #07 (Femei 25-54 ani)","Female","30-44","2-Loyal","Sibiu","Transilvania","Romania","Europe"],[57,"Client Buzău #08 (Barbati 25-54 ani)","Male","30-44","1-VIP","Buzău","Muntenia","Romania","Europe"],[58,"Client Suceava #06 (Peste 55 ani)","Male","60-74","3-Regular","Suceava","Moldova","Romania","Europe"],[59,"Client București #09 (Barbati 25-54 ani)","Male","30-44","2-Loyal","București","Muntenia","Romania","Europe"],[60,"Client Iași #01 (Femei 25-54 ani)","Female","30-44","3-Regular","Iași","Moldova","Romania","Europe"],[61,"Client Suceava #02 (Tineri 18-24 ani)","Female","19-29","4-Occasional","Suceava","Moldova","Romania","Europe"],[62,"Client Tulcea #02 (Peste 55 ani)","Female","60-74","1-VIP","Tulcea","Dobrogea","Romania","Europe"],[63,"Client Sibiu #11 (Femei 25-54 ani)","Female","30-44","2-Loyal","Sibiu","Transilvania","Romania","Europe"],[64,"Client Târgu Mureș #08 (Tineri 18-24 ani)","Female","19-29","4-Occasional","Târgu Mureș","Transilvania","Romania","Europe"],[65,"Client Pitești #03 (Peste 55 ani)","Male","75+","3-Regular","Pitești","Muntenia","Romania","Europe"],[66,"Client Ploiești #06 (Peste 55 ani)","Female","60-74","4-Occasional","Ploiești","Muntenia","Romania","Europe"],[67,"Client Constanța #01 (Barbati 25-54 ani)","Male","30-44","3-Regular","Constanța","Dobrogea","Romania","Europe"],[68,"Client Pitești #11 (Barbati 25-54 ani)","Male","30-44","3-Regular","Pitești","Muntenia","Romania","Europe"],[69,"Client Brașov #06 (Peste 55 ani)","Female","45-59","4-Occasional","Brașov","Transilvania","Romania","Europe"],[70,"Client Iași #09 (Femei 25-54 ani)","Female","30-44","3-Regular","Iași","Moldova","Romania","Europe"],[71,"Client Târgu Mureș #12 (Barbati 25-54 ani)","Male","19-29","3-Regular","Târgu Mureș","Transilvania","Romania","Europe"],[72,"Client Bacău #07 (Peste 55 ani)","Male","45-59","4-Occasional","Bacău","Moldova","Romania","Europe"],[73,"Client Cluj-Napoca #09 (Femei 25-54 ani)","Female","45-59","4-Occasional","Cluj-Napoca","Transilvania","Romania","Europe"],[74,"Client Piatra Neamț #04 (Tineri 18-24 ani)","Female","19-29","4-Occasional","Piatra Neamț","Moldova","Romania","Europe"],[75,"Client Brașov #02 (Barbati 25-54 ani)","Male","45-59","3-Regular","Brașov","Transilvania","Romania","Europe"],[76,"Client Tulcea #08 (Femei 25-54 ani)","Female","30-44","3-Regular","Tulcea","Dobrogea","Romania","Europe"],[77,"Client Pitești #03 (Femei 25-54 ani)","Female","45-59","1-VIP","Pitești","Muntenia","Romania","Europe"],[78,"Client Tulcea #04 (Barbati 25-54 ani)","Male","30-44","3-Regular","Tulcea","Dobrogea","Romania","Europe"],[79,"Client Tulcea #10 (Tineri 18-24 ani)","Male","19-29","4-Occasional","Tulcea","Dobrogea","Romania","Europe"],[80,"Client Suceava #10 (Femei 25-54 ani)","Female","45-59","4-Occasional","Suceava","Moldova","Romania","Europe"],[81,"Client Brașov #02 (Femei 25-54 ani)","Female","19-29","4-Occasional","Brașov","Transilvania","Romania","Europe"],[82,"Client Tulcea #10 (Femei 25-54 ani)","Female","19-29","2-Loyal","Tulcea","Dobrogea","Romania","Europe"],[83,"Client Cluj-Napoca #09 (Barbati 25-54 ani)","Male","30-44","3-Regular","Cluj-Napoca","Transilvania","Romania","Europe"],[84,"Client Tulcea #08 (Tineri 18-24 ani)","Female","19-29","3-Regular","Tulcea","Dobrogea","Romania","Europe"],[85,"Client Suceava #02 (Barbati 25-54 ani)","Male","30-44","3-Regular","Suceava","Moldova","Romania","Europe"],[86,"Client București #01 (Peste 55 ani)","Female","60-74","3-Regular","București","Muntenia","Romania","Europe"],[87,"Client Pitești #03 (Barbati 25-54 ani)","Male","45-59","4-Occasional","Pitești","Muntenia","Romania","Europe"],[88,"Client Buzău #08 (Femei 25-54 ani)","Female","45-59","2-Loyal","Buzău","Muntenia","Romania","Europe"],[89,"Client Constanța #03 (Barbati 25-54 ani)","Male","30-44","4-Occasional","Constanța","Dobrogea","Romania","Europe"],[90,"Client Suceava #10 (Barbati 25-54 ani)","Male","45-59","2-Loyal","Suceava","Moldova","Romania","Europe"],[91,"Client Constanța #05 (Femei 25-54 ani)","Female","30-44","3-Regular","Constanța","Dobrogea","Romania","Europe"],[92,"Client Sibiu #03 (Femei 25-54 ani)","Female","30-44","3-Regular","Sibiu","Transilvania","Romania","Europe"],[93,"Client Târgu Mureș #12 (Femei 25-54 ani)","Female","45-59","4-Occasional","Târgu Mureș","Transilvania","Romania","Europe"],[94,"Client Târgu Mureș #04 (Peste 55 ani)","Male","60-74","4-Occasional","Târgu Mureș","Transilvania","Romania","Europe"],[95,"Client Tulcea #12 (Barbati 25-54 ani)","Male","30-44","4-Occasional","Tulcea","Dobrogea","Romania","Europe"],[96,"Client Ploiești #10 (Peste 55 ani)","Male","45-59","3-Regular","Ploiești","Muntenia","Romania","Europe"],[97,"Client Târgu Mureș #04 (Barbati 25-54 ani)","Male","45-59","3-Regular","Târgu Mureș","Transilvania","Romania","Europe"],[98,"Client Ploiești #10 (Barbati 25-54 ani)","Male","30-44","4-Occasional","Ploiești","Muntenia","Romania","Europe"],[99,"Client Tulcea #06 (Femei 25-54 ani)","Female","45-59","4-Occasional","Tulcea","Dobrogea","Romania","Europe"],[100,"Client Brașov #06 (Barbati 25-54 ani)","Male","30-44","3-Regular","Brașov","Transilvania","Romania","Europe"],[101,"Client Piatra Neamț #04 (Barbati 25-54 ani)","Male","45-59","2-Loyal","Piatra Neamț","Moldova","Romania","Europe"],[102,"Client Bacău #07 (Femei 25-54 ani)","Female","30-44","3-Regular","Bacău","Moldova","Romania","Europe"],[103,"Client Sibiu #03 (Peste 55 ani)","Female","60-74","3-Regular","Sibiu","Transilvania","Romania","Europe"],[104,"Client Târgu Mureș #04 (Tineri 18-24 ani)","Male","19-29","4-Occasional","Târgu Mureș","Transilvania","Romania","Europe"],[105,"Client Ploiești #02 (Barbati 25-54 ani)","Male","30-44","3-Regular","Ploiești","Muntenia","Romania","Europe"],[106,"Client Cluj-Napoca #01 (Barbati 25-54 ani)","Male","30-44","3-Regular","Cluj-Napoca","Transilvania","Romania","Europe"],[107,"Client Tulcea #02 (Femei 25-54 ani)","Female","45-59","4-Occasional","Tulcea","Dobrogea","Romania","Europe"],[108,"Client Bacău #07 (Barbati 25-54 ani)","Male","45-59","1-VIP","Bacău","Moldova","Romania","Europe"],[109,"Client Piatra Neamț #08 (Barbati 25-54 ani)","Male","45-59","2-Loyal","Piatra Neamț","Moldova","Romania","Europe"],[110,"Client Constanța #11 (Barbati 25-54 ani)","Male","30-44","4-Occasional","Constanța","Dobrogea","Romania","Europe"],[111,"Client București #05 (Barbati 25-54 ani)","Male","30-44","2-Loyal","București","Muntenia","Romania","Europe"],[112,"Client Bacău #11 (Femei 25-54 ani)","Female","30-44","4-Occasional","Bacău","Moldova","Romania","Europe"],[113,"Client București #05 (Peste 55 ani)","Male","60-74","4-Occasional","București","Muntenia","Romania","Europe"],[114,"Client Pitești #11 (Peste 55 ani)","Female","45-59","4-Occasional","Pitești","Muntenia","Romania","Europe"],[115,"Client Târgu Mureș #08 (Femei 25-54 ani)","Female","45-59","4-Occasional","Târgu Mureș","Transilvania","Romania","Europe"],[116,"Client Buzău #04 (Peste 55 ani)","Male","60-74","4-Occasional","Buzău","Muntenia","Romania","Europe"],[117,"Client Suceava #06 (Barbati 25-54 ani)","Male","30-44","4-Occasional","Suceava","Moldova","Romania","Europe"],[118,"Client Constanța #11 (Femei 25-54 ani)","Female","30-44","3-Regular","Constanța","Dobrogea","Romania","Europe"],[119,"Client Constanța #07 (Peste 55 ani)","Female","60-74","3-Regular","Constanța","Dobrogea","Romania","Europe"],[120,"Client Ploiești #06 (Tineri 18-24 ani)","Female","19-29","3-Regular","Ploiești","Muntenia","Romania","Europe"],[121,"Client Sibiu #07 (Peste 55 ani)","Female","60-74","3-Regular","Sibiu","Transilvania","Romania","Europe"],[122,"Client Brașov #06 (Femei 25-54 ani)","Female","45-59","3-Regular","Brașov","Transilvania","Romania","Europe"],[123,"Client Piatra Neamț #08 (Femei 25-54 ani)","Female","45-59","3-Regular","Piatra Neamț","Moldova","Romania","Europe"],[124,"Client București #09 (Femei 25-54 ani)","Female","19-29","3-Regular","București","Muntenia","Romania","Europe"],[125,"Client Iași #09 (Tineri 18-24 ani)","Female","19-29","3-Regular","Iași","Moldova","Romania","Europe"]],"stores":[[0,"Online Store (#0)","Online","Online",0,2014],[1,"Romania - Transilvania (#1)","Romania","Transilvania",225,2020],[2,"Romania - Moldova (#2)","Romania","Moldova",540,2021],[3,"Romania - Muntenia (#3)","Romania","Muntenia",585,2022],[4,"Romania - Dobrogea (#4)","Romania","Dobrogea",675,2022]],"sales":[[100001,"2024-01-15","2024-01-21",1,1,1,6,211.74,139.75,6],[100001,"2024-01-15","2024-01-21",1,1,2,7,261.45,162.1,6],[100002,"2024-01-24","2024-01-29",2,1,3,7,243.81,148.72,5],[100002,"2024-01-24","2024-01-29",2,1,4,7,256.34,156.37,5],[100003,"2024-01-12","2024-01-21",3,0,1,7,244.79,161.56,9],[100003,"2024-01-12","2024-01-21",3,0,2,6,213.06,132.1,9],[100004,"2024-01-19","2024-01-28",4,0,5,6,213.0,129.93,9],[100004,"2024-01-19","2024-01-28",4,0,2,7,257.74,159.8,9],[100005,"2024-01-08","2024-01-14",5,0,3,7,262.64,160.21,6],[100006,"2024-01-15","2024-01-21",6,2,3,6,215.76,131.61,6],[100006,"2024-01-15","2024-01-21",6,2,4,6,223.44,136.3,6],[100006,"2024-01-15","2024-01-21",6,2,6,7,249.55,152.23,6],[100007,"2024-01-09","2024-01-14",7,2,3,6,215.88,131.69,5],[100007,"2024-01-09","2024-01-14",7,2,4,6,209.22,127.62,5],[100007,"2024-01-09","2024-01-14",7,2,6,7,258.3,157.56,5],[100008,"2024-01-27","2024-01-29",8,0,7,7,261.38,151.6,2],[100008,"2024-01-27","2024-01-29",8,0,8,6,214.74,141.73,2],[100009,"2024-01-23","2024-01-25",9,1,1,7,249.41,164.61,2],[100009,"2024-01-23","2024-01-25",9,1,2,7,251.58,155.98,2],[100010,"2024-02-05","2024-02-06",10,3,9,5,214.25,141.41,1],[100010,"2024-02-05","2024-02-06",10,3,10,4,164.6,93.82,1],[100011,"2024-02-07","2024-02-08",11,3,1,5,207.7,137.08,1],[100011,"2024-02-07","2024-02-08",11,3,2,4,171.64,106.42,1],[100012,"2024-02-13","2024-02-22",12,0,7,5,221.2,128.3,9],[100012,"2024-02-13","2024-02-22",12,0,8,5,216.15,142.66,9],[100013,"2024-02-12","2024-02-19",13,0,4,5,205.45,125.32,7],[100013,"2024-02-12","2024-02-19",13,0,11,4,169.96,112.17,7],[100014,"2024-02-19","2024-02-25",3,2,3,5,214.85,131.06,6],[100014,"2024-02-19","2024-02-25",3,2,4,5,206.4,125.9,6],[100014,"2024-02-19","2024-02-25",3,2,6,5,209.55,127.83,6],[100015,"2024-02-03","2024-02-11",14,0,7,5,215.75,125.13,8],[100015,"2024-02-03","2024-02-11",14,0,8,5,206.2,136.09,8],[100016,"2024-03-19","2024-03-27",15,1,1,5,218.85,144.44,8],[100016,"2024-03-19","2024-03-27",15,1,2,5,210.6,130.57,8],[100017,"2024-03-17","2024-03-21",16,0,7,5,220.25,127.74,4],[100017,"2024-03-17","2024-03-21",16,0,8,5,210.8,139.13,4],[100018,"2024-03-27","2024-04-04",17,2,3,5,209.5,127.8,8],[100018,"2024-03-27","2024-04-04",17,2,4,5,213.15,130.02,8],[100019,"2024-03-20","2024-03-26",18,0,7,5,223.8,129.8,6],[100019,"2024-03-20","2024-03-26",18,0,8,4,177.64,117.24,6],[100020,"2024-03-10","2024-03-19",19,0,1,5,218.9,144.47,9],[100020,"2024-03-10","2024-03-19",19,0,2,4,170.72,105.85,9],[100021,"2024-03-12","2024-03-16",20,0,10,5,219.35,125.03,4],[100022,"2024-03-25","2024-04-01",21,1,3,5,221.25,134.96,7],[100022,"2024-03-25","2024-04-01",21,1,4,5,213.1,129.99,7],[100022,"2024-03-25","2024-04-01",21,1,6,5,213.35,130.14,7],[100023,"2024-03-20","2024-03-24",22,3,9,5,214.6,141.64,4],[100023,"2024-03-20","2024-03-24",22,3,10,5,218.1,124.32,4],[100024,"2024-03-22","2024-03-26",23,0,7,5,219.2,127.14,4],[100025,"2024-04-12","2024-04-17",24,0,4,8,247.76,151.13,5],[100025,"2024-04-12","2024-04-17",24,0,12,8,253.76,154.79,5],[100026,"2024-04-10","2024-04-16",25,4,9,8,245.84,162.25,6],[100026,"2024-04-10","2024-04-16",25,4,10,7,231.0,131.67,6],[100027,"2024-04-27","2024-05-04",26,0,7,9,277.47,160.93,7],[100027,"2024-04-27","2024-05-04",26,0,8,8,255.12,168.38,7],[100028,"2024-04-26","2024-05-03",27,1,4,8,255.68,155.96,7],[100028,"2024-04-26","2024-05-03",27,1,10,8,257.52,146.79,7],[100029,"2024-04-26","2024-05-05",28,3,7,7,213.92,124.07,9],[100029,"2024-04-26","2024-05-05",28,3,8,8,260.64,172.02,9],[100030,"2024-04-05","2024-04-11",29,3,9,7,224.49,148.16,6],[100030,"2024-04-05","2024-04-11",29,3,10,8,244.96,139.63,6],[100031,"2024-04-15","2024-04-23",30,1,3,7,226.1,137.92,8],[100031,"2024-04-15","2024-04-23",30,1,4,8,252.0,153.72,8],[100031,"2024-04-15","2024-04-23",30,1,6,8,259.04,158.01,8],[100032,"2024-04-26","2024-04-30",31,4,13,8,255.12,158.17,4],[100032,"2024-04-26","2024-04-30",31,4,7,8,252.4,146.39,4],[100033,"2024-04-16","2024-04-23",32,2,3,8,245.84,149.96,7],[100033,"2024-04-16","2024-04-23",32,2,4,7,230.79,140.78,7],[100034,"2024-04-16","2024-04-21",8,2,7,8,247.44,143.52,5],[100034,"2024-04-16","2024-04-21",8,2,8,8,252.0,166.32,5],[100035,"2024-05-02","2024-05-08",33,2,3,6,239.82,146.29,6],[100035,"2024-05-02","2024-05-08",33,2,4,6,241.32,147.21,6],[100036,"2024-05-02","2024-05-08",5,0,1,5,200.45,132.3,6],[100036,"2024-05-02","2024-05-08",5,0,2,5,201.5,124.93,6],[100037,"2024-05-19","2024-05-26",16,1,1,5,201.65,133.09,7],[100037,"2024-05-19","2024-05-26",16,1,2,5,195.65,121.3,7],[100038,"2024-05-14","2024-05-19",34,2,3,6,235.62,143.73,5],[100038,"2024-05-14","2024-05-19",34,2,4,6,229.98,140.29,5],[100039,"2024-05-09","2024-05-13",35,3,9,5,206.2,136.09,4],[100039,"2024-05-09","2024-05-13",35,3,10,6,237.54,135.4,4],[100040,"2024-05-04","2024-05-09",36,2,9,5,207.05,136.65,5],[100040,"2024-05-04","2024-05-09",36,2,10,6,236.64,134.88,5],[100041,"2024-05-24","2024-05-26",37,4,1,6,242.52,160.06,2],[100041,"2024-05-24","2024-05-26",37,4,2,5,195.05,120.93,2],[100042,"2024-05-17","2024-05-25",38,3,1,5,198.4,130.94,8],[100043,"2024-05-25","2024-06-02",39,0,3,6,231.72,141.35,8],[100043,"2024-05-25","2024-06-02",39,0,4,6,248.16,151.38,8],[100044,"2024-05-26","2024-06-03",40,0,7,6,232.32,134.75,8],[100045,"2024-06-08","2024-06-09",11,3,7,8,284.64,165.09,1],[100045,"2024-06-08","2024-06-09",11,3,8,7,245.35,161.93,1],[100046,"2024-06-19","2024-06-21",41,1,1,6,212.82,140.46,2],[100046,"2024-06-19","2024-06-21",41,1,2,6,205.98,127.71,2],[100047,"2024-06-26","2024-07-05",42,0,9,8,280.16,184.91,9],[100047,"2024-06-26","2024-07-05",42,0,10,7,235.41,134.18,9],[100048,"2024-06-17","2024-06-22",34,2,1,8,281.44,185.75,5],[100048,"2024-06-17","2024-06-22",34,2,2,7,241.5,149.73,5],[100049,"2024-06-16","2024-06-22",43,3,5,8,280.0,170.8,6],[100050,"2024-06-10","2024-06-13",44,0,2,8,285.52,177.02,3],[100050,"2024-06-10","2024-06-13",44,0,7,7,241.15,139.87,3],[100051,"2024-06-20","2024-06-24",45,3,3,7,248.92,151.84,4],[100051,"2024-06-20","2024-06-24",45,3,4,8,276.56,168.7,4],[100051,"2024-06-20","2024-06-24",45,3,6,8,265.6,162.02,4],[100052,"2024-06-27","2024-06-29",46,0,3,6,214.14,130.63,2],[100052,"2024-06-27","2024-06-29",46,0,4,7,242.27,147.78,2],[100053,"2024-06-22","2024-06-27",47,0,1,6,198.48,131.0,5],[100053,"2024-06-22","2024-06-27",47,0,2,6,198.06,122.8,5],[100054,"2024-07-05","2024-07-07",48,4,4,6,238.44,145.45,2],[100054,"2024-07-05","2024-07-07",48,4,14,5,205.05,127.13,2],[100055,"2024-07-08","2024-07-09",13,2,7,5,208.5,120.93,1],[100055,"2024-07-08","2024-07-09",13,2,8,6,249.9,164.93,1],[100056,"2024-07-27","2024-07-31",49,3,3,6,246.06,150.1,4],[100056,"2024-07-27","2024-07-31",49,3,4,5,198.45,121.05,4],[100056,"2024-07-27","2024-07-31",49,3,6,5,195.25,119.1,4],[100057,"2024-07-02","2024-07-05",50,3,1,5,206.8,136.49,3],[100057,"2024-07-02","2024-07-05",50,3,2,6,242.76,150.51,3],[100058,"2024-07-23","2024-07-29",43,0,9,6,242.94,160.34,6],[100058,"2024-07-23","2024-07-29",43,0,10,5,207.5,118.27,6],[100059,"2024-07-05","2024-07-06",51,4,7,5,205.3,119.07,1],[100059,"2024-07-05","2024-07-06",51,4,8,5,196.2,129.49,1],[100060,"2024-08-11","2024-08-19",7,2,1,9,292.59,193.11,8],[100060,"2024-08-11","2024-08-19",7,2,2,8,262.72,162.89,8],[100061,"2024-08-18","2024-08-21",4,0,3,7,227.57,138.82,3],[100061,"2024-08-18","2024-08-21",4,0,4,8,264.32,161.24,3],[100062,"2024-08-12","2024-08-17",46,0,7,7,233.87,135.64,5],[100062,"2024-08-12","2024-08-17",46,0,8,8,269.6,177.94,5],[100063,"2024-08-15","2024-08-22",52,3,3,7,237.16,144.67,7],[100063,"2024-08-15","2024-08-22",52,3,4,9,298.53,182.1,7],[100064,"2024-08-15","2024-08-17",53,3,7,8,260.56,151.12,2],[100064,"2024-08-15","2024-08-17",53,3,8,7,234.92,155.05,2],[100065,"2024-08-24","2024-09-01",54,2,9,7,234.99,155.09,8],[100065,"2024-08-24","2024-09-01",54,2,10,7,237.16,135.18,8],[100066,"2024-09-25","2024-09-26",55,1,3,6,212.34,129.53,1],[100066,"2024-09-25","2024-09-26",55,1,4,6,214.86,131.06,1],[100067,"2024-09-25","2024-09-29",56,1,9,6,212.28,140.1,4],[100067,"2024-09-25","2024-09-29",56,1,10,7,257.95,147.03,4],[100068,"2024-09-17","2024-09-26",28,3,7,7,264.32,153.31,9],[100068,"2024-09-17","2024-09-26",28,3,8,6,215.04,141.93,9],[100069,"2024-09-06","2024-09-08",57,0,3,6,215.1,131.21,2],[100069,"2024-09-06","2024-09-08",57,0,4,6,214.08,130.59,2],[100069,"2024-09-06","2024-09-08",57,0,6,7,249.48,152.18,2],[100070,"2024-09-23","2024-09-28",17,2,3,7,264.25,161.19,5],[100070,"2024-09-23","2024-09-28",17,2,4,5,189.1,115.35,5],[100071,"2024-09-22","2024-09-28",58,2,3,7,257.32,156.97,6],[100071,"2024-09-22","2024-09-28",58,2,4,7,251.65,153.51,6],[100072,"2024-09-06","2024-09-09",25,4,9,6,223.68,147.63,3],[100072,"2024-09-06","2024-09-09",25,4,10,7,260.4,148.43,3],[100073,"2024-09-06","2024-09-09",59,3,3,6,211.68,129.12,3],[100073,"2024-09-06","2024-09-09",59,3,4,6,213.12,130.0,3],[100074,"2024-09-12","2024-09-16",60,2,9,5,177.7,117.28,4],[100074,"2024-09-12","2024-09-16",60,2,10,6,212.82,121.31,4],[100075,"2024-10-03","2024-10-08",54,0,12,6,242.04,147.64,5],[100075,"2024-10-03","2024-10-08",54,0,2,6,241.44,149.69,5],[100076,"2024-10-03","2024-10-05",61,0,9,5,197.6,130.42,2],[100076,"2024-10-03","2024-10-05",61,0,10,5,203.2,115.82,2],[100077,"2024-10-08","2024-10-09",20,3,9,6,239.04,157.77,1],[100077,"2024-10-08","2024-10-09",20,3,10,6,235.56,134.27,1],[100078,"2024-10-17","2024-10-19",62,4,7,6,244.38,141.74,2],[100078,"2024-10-17","2024-10-19",62,4,8,6,229.44,151.43,2],[100079,"2024-10-07","2024-10-15",63,0,9,6,243.9,160.97,8],[100079,"2024-10-07","2024-10-15",63,0,10,6,241.26,137.52,8],[100080,"2024-10-06","2024-10-08",64,1,9,5,191.65,126.49,2],[100080,"2024-10-06","2024-10-08",64,1,10,6,240.78,137.24,2],[100081,"2024-10-10","2024-10-11",13,2,7,6,238.56,138.36,1],[100082,"2024-10-26","2024-10-31",46,0,7,6,244.44,141.78,5],[100082,"2024-10-26","2024-10-31",46,0,8,6,234.84,154.99,5],[100083,"2024-10-14","2024-10-20",59,3,8,6,235.26,155.27,6],[100084,"2024-10-08","2024-10-15",55,0,4,5,190.25,116.05,7],[100085,"2024-11-21","2024-11-30",65,3,3,6,261.42,159.47,9],[100085,"2024-11-21","2024-11-30",65,3,4,7,294.56,179.68,9],[100086,"2024-11-11","2024-11-14",6,0,13,7,287.42,178.2,3],[100087,"2024-11-17","2024-11-25",53,0,4,6,259.68,158.4,8],[100087,"2024-11-17","2024-11-25",53,0,15,7,290.15,179.89,8],[100088,"2024-11-18","2024-11-24",66,0,7,6,254.04,147.34,6],[100088,"2024-11-18","2024-11-24",66,0,8,7,287.49,189.74,6],[100089,"2024-11-07","2024-11-12",41,1,3,7,302.12,184.29,5],[100089,"2024-11-07","2024-11-12",41,1,4,7,303.03,184.85,5],[100090,"2024-11-08","2024-11-17",12,2,3,6,243.12,148.3,9],[100090,"2024-11-08","2024-11-17",12,2,4,6,258.9,157.93,9],[100090,"2024-11-08","2024-11-17",12,2,6,6,255.96,156.14,9],[100091,"2024-11-02","2024-11-10",47,0,15,6,243.3,150.85,8],[100091,"2024-11-02","2024-11-10",47,0,13,6,254.52,157.8,8],[100092,"2024-11-02","2024-11-03",67,4,1,6,259.44,171.23,1],[100092,"2024-11-02","2024-11-03",67,4,2,7,283.99,176.07,1],[100093,"2024-11-05","2024-11-13",68,3,1,7,290.15,191.5,8],[100093,"2024-11-05","2024-11-13",68,3,2,6,258.18,160.07,8],[100094,"2024-11-10","2024-11-18",57,0,2,6,246.24,152.67,8],[100094,"2024-11-10","2024-11-18",57,0,9,7,283.64,187.2,8],[100095,"2024-11-21","2024-11-24",69,1,7,6,250.92,145.53,3],[100095,"2024-11-21","2024-11-24",69,1,8,6,257.34,169.84,3],[100096,"2024-11-22","2024-11-28",70,0,12,6,257.7,157.2,6],[100096,"2024-11-22","2024-11-28",70,0,7,6,254.94,147.87,6],[100097,"2024-11-21","2024-11-28",16,1,7,6,257.34,149.26,7],[100097,"2024-11-21","2024-11-28",16,1,8,6,261.96,172.89,7],[100098,"2024-12-22","2024-12-25",71,0,3,5,222.75,135.88,3],[100098,"2024-12-22","2024-12-25",71,0,4,6,265.2,161.77,3],[100098,"2024-12-22","2024-12-25",71,0,6,6,261.78,159.69,3],[100099,"2024-12-21","2024-12-28",72,0,7,6,269.64,156.39,7],[100099,"2024-12-21","2024-12-28",72,0,8,5,220.35,145.43,7],[100100,"2024-12-18","2024-12-20",9,1,9,6,267.18,176.34,2],[100100,"2024-12-18","2024-12-20",9,1,10,7,299.39,170.65,2],[100101,"2024-12-17","2024-12-19",62,4,7,6,266.16,154.37,2],[100101,"2024-12-17","2024-12-19",62,4,8,6,270.18,178.32,2],[100102,"2024-12-23","2025-01-01",73,1,1,6,273.84,180.73,9],[100102,"2024-12-23","2025-01-01",73,1,2,5,224.5,139.19,9],[100103,"2024-12-26","2025-01-02",74,0,9,6,258.48,170.6,7],[100103,"2024-12-26","2025-01-02",74,0,10,5,228.4,130.19,7],[100104,"2024-12-21","2024-12-23",75,1,3,6,271.56,165.65,2],[100104,"2024-12-21","2024-12-23",75,1,4,6,255.84,156.06,2],[100104,"2024-12-21","2024-12-23",75,1,6,6,265.74,162.1,2],[100105,"2024-12-14","2024-12-21",52,3,3,6,269.46,164.37,7],[100105,"2024-12-14","2024-12-21",52,3,4,5,225.05,137.28,7],[100105,"2024-12-14","2024-12-21",52,3,6,6,261.36,159.43,7],[100106,"2024-12-22","2024-12-23",60,2,1,5,223.1,147.25,1],[100106,"2024-12-22","2024-12-23",60,2,2,6,255.18,158.21,1],[100107,"2024-12-27","2025-01-04",76,4,1,7,316.89,209.15,8],[100107,"2024-12-27","2025-01-04",76,4,2,6,262.08,162.49,8],[100108,"2024-12-21","2024-12-28",45,0,1,5,219.25,144.7,7],[100108,"2024-12-21","2024-12-28",45,0,2,6,261.78,162.3,7],[100109,"2024-12-01","2024-12-07",3,2,3,5,217.45,132.64,6],[100109,"2024-12-01","2024-12-07",3,2,4,5,212.95,129.9,6],[100110,"2024-12-14","2024-12-17",6,2,3,6,274.98,167.74,3],[100110,"2024-12-14","2024-12-17",6,2,4,6,260.16,158.7,3],[100111,"2025-01-14","2025-01-17",77,3,9,5,214.75,141.73,3],[100111,"2025-01-14","2025-01-17",77,3,3,5,228.8,139.57,3],[100112,"2025-01-22","2025-01-23",78,4,8,5,218.05,143.91,1],[100112,"2025-01-22","2025-01-23",78,4,6,5,224.65,137.04,1],[100113,"2025-01-02","2025-01-06",49,3,7,4,178.08,103.29,4],[100113,"2025-01-02","2025-01-06",49,3,8,4,183.4,121.04,4],[100114,"2025-01-15","2025-01-17",15,1,1,4,177.08,116.87,2],[100114,"2025-01-15","2025-01-17",15,1,2,5,218.7,135.59,2],[100115,"2025-01-26","2025-01-28",40,0,2,5,223.35,138.48,2],[100116,"2025-01-01","2025-01-03",34,0,3,4,184.52,112.56,2],[100116,"2025-01-01","2025-01-03",34,0,4,4,181.24,110.56,2],[100117,"2025-01-05","2025-01-06",79,4,6,4,172.44,105.19,1],[100118,"2025-01-09","2025-01-16",45,3,3,4,182.4,111.26,7],[100118,"2025-01-09","2025-01-16",45,3,4,5,227.65,138.87,7],[100119,"2025-01-02","2025-01-03",80,2,1,5,215.9,142.49,1],[100119,"2025-01-02","2025-01-03",80,2,2,4,181.08,112.27,1],[100120,"2025-02-17","2025-02-22",81,0,9,6,204.18,134.76,5],[100120,"2025-02-17","2025-02-22",81,0,10,8,290.16,165.39,5],[100121,"2025-02-15","2025-02-16",82,4,9,6,216.06,142.6,1],[100121,"2025-02-15","2025-02-16",82,4,10,6,203.58,116.04,1],[100122,"2025-02-15","2025-02-21",83,0,3,8,281.52,171.73,6],[100122,"2025-02-15","2025-02-21",83,0,4,8,273.2,166.65,6],[100122,"2025-02-15","2025-02-21",83,0,6,7,247.45,150.94,6],[100123,"2025-02-11","2025-02-15",23,2,3,8,277.12,169.04,4],[100123,"2025-02-11","2025-02-15",23,2,4,7,240.03,146.42,4],[100124,"2025-02-21","2025-02-26",84,4,6,8,279.28,170.36,5],[100124,"2025-02-21","2025-02-26",84,4,5,8,281.6,171.78,5],[100125,"2025-02-14","2025-02-22",85,0,3,6,212.16,129.42,8],[100125,"2025-02-14","2025-02-22",85,0,4,6,216.66,132.16,8],[100125,"2025-02-14","2025-02-22",85,0,6,8,291.52,177.83,8],[100126,"2025-03-15","2025-03-22",86,3,3,7,234.57,143.09,7],[100126,"2025-03-15","2025-03-22",86,3,4,6,202.02,123.23,7],[100126,"2025-03-15","2025-03-22",86,3,6,7,237.44,144.84,7],[100127,"2025-03-24","2025-03-30",87,3,8,8,264.0,174.24,6],[100128,"2025-03-15","2025-03-17",88,3,1,6,203.16,134.09,2],[100128,"2025-03-15","2025-03-17",88,3,2,7,232.61,144.22,2],[100129,"2025-03-01","2025-03-07",89,4,3,8,265.76,162.11,6],[100129,"2025-03-01","2025-03-07",89,4,4,8,263.12,160.5,6],[100130,"2025-03-15","2025-03-22",90,2,3,6,205.5,125.36,7],[100130,"2025-03-15","2025-03-22",90,2,4,6,209.22,127.62,7],[100130,"2025-03-15","2025-03-22",90,2,6,8,270.48,164.99,7],[100131,"2025-03-08","2025-03-16",91,4,1,7,238.0,157.08,8],[100131,"2025-03-08","2025-03-16",91,4,2,7,238.91,148.12,8],[100132,"2025-03-06","2025-03-15",92,1,7,8,270.16,156.69,9],[100132,"2025-03-06","2025-03-15",92,1,8,6,195.42,128.98,9],[100133,"2025-03-23","2025-03-29",93,0,7,7,232.68,134.95,6],[100133,"2025-03-23","2025-03-29",93,0,8,8,274.88,181.42,6],[100134,"2025-03-21","2025-03-25",94,1,7,7,240.03,139.22,4],[100134,"2025-03-21","2025-03-25",94,1,8,8,280.32,185.01,4],[100135,"2025-04-10","2025-04-19",4,3,3,5,205.75,125.51,9],[100135,"2025-04-10","2025-04-19",4,3,4,5,207.65,126.67,9],[100136,"2025-04-24","2025-05-02",39,3,7,5,208.1,120.7,8],[100136,"2025-04-24","2025-05-02",39,3,8,6,247.38,163.27,8],[100137,"2025-04-04","2025-04-07",70,2,7,6,242.22,140.49,3],[100137,"2025-04-04","2025-04-07",70,2,8,6,243.3,160.58,3],[100138,"2025-04-26","2025-05-05",95,4,3,5,204.0,124.44,9],[100138,"2025-04-26","2025-05-05",95,4,4,6,244.5,149.14,9],[100139,"2025-04-23","2025-04-30",96,3,7,5,198.9,115.36,7],[100139,"2025-04-23","2025-04-30",96,3,8,5,199.3,131.54,7],[100140,"2025-04-15","2025-04-23",40,3,1,6,232.56,153.49,8],[100140,"2025-04-15","2025-04-23",40,3,2,5,197.25,122.3,8],[100141,"2025-04-03","2025-04-09",92,1,7,6,233.22,135.27,6],[100141,"2025-04-03","2025-04-09",92,1,8,5,199.55,131.7,6],[100142,"2025-04-03","2025-04-06",28,0,7,5,203.0,117.74,3],[100142,"2025-04-03","2025-04-06",28,0,8,6,239.34,157.96,3],[100143,"2025-04-12","2025-04-13",97,1,3,6,244.86,149.36,1],[100143,"2025-04-12","2025-04-13",97,1,4,6,239.88,146.33,1],[100143,"2025-04-12","2025-04-13",97,1,6,6,246.24,150.21,1],[100144,"2025-04-15","2025-04-20",57,0,1,5,208.1,137.35,5],[100144,"2025-04-15","2025-04-20",57,0,2,5,195.95,121.49,5],[100145,"2025-05-03","2025-05-10",98,3,2,5,200.85,124.53,7],[100146,"2025-05-11","2025-05-15",52,3,1,5,192.05,126.75,4],[100146,"2025-05-11","2025-05-15",52,3,2,5,202.85,125.77,4],[100147,"2025-05-23","2025-05-31",7,0,3,6,234.42,143.0,8],[100147,"2025-05-23","2025-05-31",7,0,4,6,234.78,143.22,8],[100148,"2025-05-23","2025-05-29",99,4,9,6,241.74,159.55,6],[100148,"2025-05-23","2025-05-29",99,4,10,5,200.7,114.4,6],[100149,"2025-05-08","2025-05-14",100,1,7,6,244.92,142.05,6],[100149,"2025-05-08","2025-05-14",100,1,6,6,244.08,148.89,6],[100150,"2025-05-06","2025-05-12",5,2,1,6,244.5,161.37,6],[100150,"2025-05-06","2025-05-12",5,2,2,6,238.26,147.72,6],[100151,"2025-05-24","2025-05-27",6,2,1,6,241.98,159.71,3],[100151,"2025-05-24","2025-05-27",6,2,2,5,200.6,124.37,3],[100152,"2025-05-25","2025-05-30",57,3,1,6,230.22,151.95,5],[100152,"2025-05-25","2025-05-30",57,3,2,6,233.16,144.56,5],[100153,"2025-05-02","2025-05-09",35,3,7,5,199.9,115.94,7],[100153,"2025-05-02","2025-05-09",35,3,8,5,192.0,126.72,7],[100154,"2025-05-12","2025-05-16",90,2,1,5,199.2,131.47,4],[100154,"2025-05-12","2025-05-16",90,2,2,6,240.42,149.06,4],[100155,"2025-06-11","2025-06-12",101,0,3,5,211.25,128.86,1],[100155,"2025-06-11","2025-06-12",101,0,4,5,211.75,129.17,1],[100155,"2025-06-11","2025-06-12",101,0,6,5,211.85,129.23,1],[100156,"2025-06-02","2025-06-06",102,2,1,6,249.06,164.38,4],[100156,"2025-06-02","2025-06-06",102,2,2,5,205.25,127.25,4],[100157,"2025-06-10","2025-06-11",10,0,9,5,203.3,134.18,1],[100157,"2025-06-10","2025-06-11",10,0,10,6,239.4,136.46,1],[100158,"2025-06-10","2025-06-13",103,0,3,6,239.52,146.11,3],[100158,"2025-06-10","2025-06-13",103,0,4,5,203.5,124.13,3],[100158,"2025-06-10","2025-06-13",103,0,6,5,209.9,128.04,3],[100159,"2025-06-13","2025-06-20",20,3,14,5,202.35,125.46,7],[100159,"2025-06-13","2025-06-20",20,3,7,5,209.35,121.42,7],[100160,"2025-06-19","2025-06-22",25,0,1,5,209.1,138.01,3],[100160,"2025-06-19","2025-06-22",25,0,2,5,203.5,126.17,3],[100161,"2025-06-17","2025-06-21",104,0,13,6,238.56,147.91,4],[100162,"2025-06-03","2025-06-11",88,3,7,5,196.8,114.14,8],[100162,"2025-06-03","2025-06-11",88,3,8,5,209.95,138.57,8],[100163,"2025-06-06","2025-06-11",105,0,3,5,211.2,128.83,5],[100163,"2025-06-06","2025-06-11",105,0,4,5,201.85,123.13,5],[100163,"2025-06-06","2025-06-11",105,0,6,5,202.35,123.43,5],[100164,"2025-07-02","2025-07-09",106,0,3,6,231.24,141.06,7],[100164,"2025-07-02","2025-07-09",106,0,4,6,224.64,137.03,7],[100165,"2025-07-22","2025-07-27",30,0,13,6,224.1,138.94,5],[100165,"2025-07-22","2025-07-27",30,0,5,6,222.18,135.53,5],[100166,"2025-07-16","2025-07-17",102,0,7,6,229.08,132.87,1],[100166,"2025-07-16","2025-07-17",102,0,8,7,259.7,171.4,1],[100167,"2025-07-22","2025-07-30",107,4,9,5,184.6,121.84,8],[100167,"2025-07-22","2025-07-30",107,4,7,6,224.58,130.26,8],[100168,"2025-07-09","2025-07-10",108,0,3,6,227.58,138.82,1],[100168,"2025-07-09","2025-07-10",108,0,10,6,227.7,129.79,1],[100169,"2025-07-13","2025-07-16",77,3,3,7,270.83,165.21,3],[100169,"2025-07-13","2025-07-16",77,3,9,7,259.98,171.59,3],[100170,"2025-08-14","2025-08-22",109,2,8,5,219.8,145.07,8],[100170,"2025-08-14","2025-08-22",109,2,11,4,174.2,114.97,8],[100171,"2025-08-14","2025-08-16",110,0,3,5,210.45,128.37,2],[100171,"2025-08-14","2025-08-16",110,0,4,5,216.55,132.1,2],[100172,"2025-08-05","2025-08-10",2,1,7,4,182.08,105.61,5],[100172,"2025-08-05","2025-08-10",2,1,8,5,222.35,146.75,5],[100173,"2025-08-19","2025-08-25",6,2,3,5,213.25,130.08,6],[100173,"2025-08-19","2025-08-25",6,2,4,5,221.0,134.81,6],[100174,"2025-08-08","2025-08-09",106,0,1,5,221.1,145.93,1],[100174,"2025-08-08","2025-08-09",106,0,2,4,174.08,107.93,1],[100175,"2025-08-20","2025-08-28",111,0,1,5,219.35,144.77,8],[100175,"2025-08-20","2025-08-28",111,0,2,5,213.25,132.22,8],[100176,"2025-09-23","2025-09-30",96,3,7,5,217.45,126.12,7],[100176,"2025-09-23","2025-09-30",96,3,8,5,215.3,142.1,7],[100177,"2025-09-01","2025-09-06",112,0,5,5,215.1,131.21,5],[100177,"2025-09-01","2025-09-06",112,0,15,5,217.2,134.66,5],[100178,"2025-09-03","2025-09-05",113,3,7,5,226.8,131.54,2],[100178,"2025-09-03","2025-09-05",113,3,8,5,229.8,151.67,2],[100179,"2025-09-09","2025-09-14",91,4,9,5,217.8,143.75,5],[100179,"2025-09-09","2025-09-14",91,4,10,5,217.35,123.89,5],[100180,"2025-09-11","2025-09-19",114,3,7,5,216.9,125.8,8],[100180,"2025-09-11","2025-09-19",114,3,8,5,220.85,145.76,8],[100181,"2025-09-05","2025-09-07",115,0,1,4,170.88,112.78,2],[100181,"2025-09-05","2025-09-07",115,0,2,4,180.44,111.87,2],[100182,"2025-09-24","2025-09-29",34,2,3,5,221.05,134.84,5],[100182,"2025-09-24","2025-09-29",34,2,4,5,230.1,140.36,5],[100183,"2025-09-19","2025-09-27",8,2,3,4,181.12,110.48,8],[100183,"2025-09-19","2025-09-27",8,2,4,4,170.6,104.07,8],[100183,"2025-09-19","2025-09-27",8,2,6,4,184.0,112.24,8],[100184,"2025-09-08","2025-09-09",116,0,7,5,215.0,124.7,1],[100184,"2025-09-08","2025-09-09",116,0,8,5,226.6,149.56,1],[100185,"2025-10-18","2025-10-21",117,2,3,7,268.59,163.84,3],[100185,"2025-10-18","2025-10-21",117,2,4,6,230.88,140.84,3],[100186,"2025-10-02","2025-10-06",26,0,7,6,225.42,130.74,4],[100186,"2025-10-02","2025-10-06",26,0,8,6,229.26,151.31,4],[100187,"2025-10-25","2025-10-30",46,2,3,5,192.0,117.12,5],[100187,"2025-10-25","2025-10-30",46,2,4,6,239.58,146.14,5],[100188,"2025-10-23","2025-10-30",78,0,3,7,262.92,160.38,7],[100188,"2025-10-23","2025-10-30",78,0,4,6,235.08,143.4,7],[100189,"2025-10-23","2025-10-30",55,1,3,5,198.8,121.27,7],[100189,"2025-10-23","2025-10-30",55,1,4,5,186.9,114.01,7],[100190,"2025-10-15","2025-10-18",58,2,14,7,270.55,167.74,3],[100190,"2025-10-15","2025-10-18",58,2,4,5,191.05,116.54,3],[100191,"2025-10-26","2025-10-29",12,2,3,6,223.08,136.08,3],[100191,"2025-10-26","2025-10-29",12,2,4,5,196.7,119.99,3],[100192,"2025-10-10","2025-10-17",27,1,9,6,233.94,154.4,7],[100192,"2025-10-10","2025-10-17",27,1,10,6,231.18,131.77,7],[100193,"2025-10-10","2025-10-19",100,0,3,6,238.92,145.74,9],[100193,"2025-10-10","2025-10-19",100,0,4,5,189.4,115.53,9],[100194,"2025-10-23","2025-10-28",57,0,1,6,228.36,150.72,5],[100194,"2025-10-23","2025-10-28",57,0,2,5,196.4,121.77,5],[100195,"2025-11-06","2025-11-11",40,0,9,9,300.24,198.16,5],[100195,"2025-11-06","2025-11-11",40,0,10,8,270.56,154.22,5],[100196,"2025-11-23","2025-11-28",118,4,1,9,288.0,190.08,5],[100196,"2025-11-23","2025-11-28",118,4,2,8,268.64,166.56,5],[100197,"2025-11-24","2025-12-02",63,1,9,10,339.0,223.74,8],[100197,"2025-11-24","2025-12-02",63,1,10,8,255.44,145.6,8],[100198,"2025-11-13","2025-11-18",2,1,15,9,302.94,187.82,5],[100199,"2025-11-01","2025-11-06",88,3,1,9,288.36,190.32,5],[100199,"2025-11-01","2025-11-06",88,3,2,9,305.46,189.39,5],[100200,"2025-11-09","2025-11-16",119,4,3,10,321.6,196.18,7],[100200,"2025-11-09","2025-11-16",119,4,4,10,332.7,202.95,7],[100201,"2025-11-06","2025-11-13",10,3,7,9,291.69,169.18,7],[100201,"2025-11-06","2025-11-13",10,3,8,10,340.3,224.6,7],[100202,"2025-11-05","2025-11-14",77,3,7,10,335.9,194.82,9],[100202,"2025-11-05","2025-11-14",77,3,8,11,350.46,231.3,9],[100203,"2025-11-03","2025-11-12",120,3,9,10,321.4,212.12,9],[100203,"2025-11-03","2025-11-12",120,3,10,10,320.8,182.86,9],[100204,"2025-11-24","2025-12-03",4,0,3,9,286.38,174.69,9],[100204,"2025-11-24","2025-12-03",4,0,4,10,324.5,197.94,9],[100204,"2025-11-24","2025-12-03",4,0,6,9,308.7,188.31,9],[100205,"2025-11-10","2025-11-11",121,1,3,10,318.5,194.28,1],[100205,"2025-11-10","2025-11-11",121,1,4,9,298.89,182.32,1],[100205,"2025-11-10","2025-11-11",121,1,6,10,325.6,198.62,1],[100206,"2025-11-06","2025-11-11",62,4,3,11,365.2,222.77,5],[100206,"2025-11-06","2025-11-11",62,4,4,9,286.74,174.91,5],[100207,"2025-11-14","2025-11-21",21,0,4,9,289.08,176.34,7],[100208,"2025-12-07","2025-12-10",122,1,1,9,304.56,201.01,3],[100208,"2025-12-07","2025-12-10",122,1,2,10,347.1,215.2,3],[100209,"2025-12-17","2025-12-25",111,3,3,10,336.7,205.39,8],[100209,"2025-12-17","2025-12-25",111,3,4,9,320.04,195.22,8],[100210,"2025-12-02","2025-12-09",82,4,7,10,340.1,197.26,7],[100210,"2025-12-02","2025-12-09",82,4,8,8,268.16,176.99,7],[100211,"2025-12-03","2025-12-05",123,0,9,8,271.44,179.15,2],[100211,"2025-12-03","2025-12-05",123,0,10,9,307.08,175.04,2],[100212,"2025-12-22","2025-12-29",108,0,3,10,339.2,206.91,7],[100212,"2025-12-22","2025-12-29",108,0,4,9,312.84,190.83,7],[100213,"2025-12-17","2025-12-21",13,0,3,9,312.3,190.5,4],[100213,"2025-12-17","2025-12-21",13,0,4,9,301.5,183.91,4],[100214,"2025-12-25","2026-01-03",59,3,3,8,269.84,164.6,9],[100214,"2025-12-25","2026-01-03",59,3,4,9,307.8,187.76,9],[100215,"2025-12-05","2025-12-08",124,0,9,9,321.66,212.3,3],[100215,"2025-12-05","2025-12-08",124,0,10,9,302.85,172.62,3],[100216,"2025-12-12","2025-12-19",108,2,1,8,285.52,188.44,7],[100216,"2025-12-12","2025-12-19",108,2,2,9,311.49,193.12,7],[100217,"2025-12-23","2025-12-30",101,0,4,9,315.54,192.48,7],[100217,"2025-12-23","2025-12-30",101,0,6,10,336.7,205.39,7],[100218,"2025-12-27","2026-01-01",109,2,3,10,352.0,214.72,5],[100218,"2025-12-27","2026-01-01",109,2,4,9,300.87,183.53,5],[100219,"2025-12-09","2025-12-16",56,1,1,9,306.72,202.44,7],[100219,"2025-12-09","2025-12-16",56,1,2,9,319.32,197.98,7],[100220,"2025-12-21","2025-12-27",125,2,9,8,277.28,183.0,6],[100220,"2025-12-21","2025-12-27",125,2,10,8,268.16,152.85,6]],"geo":{"Sibiu, Transilvania":[45.7983,24.1256],"Brașov, Transilvania":[45.6427,25.5887],"Piatra Neamț, Moldova":[46.9275,26.3708],"Buzău, Muntenia":[45.15,26.8333],"Suceava, Moldova":[47.6635,26.2732],"Bacău, Moldova":[46.567,26.9146],"Iași, Moldova":[47.1585,27.6014],"Cluj-Napoca, Transilvania":[46.7712,23.6236],"Ploiești, Muntenia":[44.9462,26.0254],"București, Muntenia":[44.4268,26.1025],"Târgu Mureș, Transilvania":[46.5386,24.5514],"Tulcea, Dobrogea":[45.1786,28.8053],"Pitești, Muntenia":[44.8565,24.8692],"Constanța, Dobrogea":[44.1598,28.6348]}};
+const COLORS = ["#0f4c81","#0d9488","#d97706","#15803d","#6d28d9","#b91c1c","#0284c7","#475569"];
+let currentPage = "overview";
+let decompSel = { state: null, segment: null, category: null };
+let geoExpanded = new Set();
+let prodExpanded = new Set();
+let leafletMap = null;
+
+const prodMap = new Map(BI.products.map(p => [p[0], {key:p[0], name:p[1], brand:p[2], cat:p[3], subcat:p[4], tier:p[5], price:p[6], cost:p[7]}]));
+const custMap = new Map(BI.customers.map(c => [pKey(c[0]), {key:c[0], name:c[1], gender:c[2], ageGroup:c[3], seg:c[4], city:c[5], state:c[6], country:c[7], continent:c[8]||"Global"}]));
+function pKey(k) { return k; }
+const storeMap = new Map(BI.stores.map(s => [s[0], {key:s[0], label:s[1], country:s[2], state:s[3], sqm:s[4], openYear:s[5]}]));
+
+function fmtNum(v, cur="") {
+  if (v === null || v === undefined || isNaN(v)) return "n/a";
+  const a = Math.abs(v);
+  let s = a >= 1e6 ? (v/1e6).toFixed(2)+"M" : (a >= 1e4 ? (v/1e3).toFixed(1)+"K" : (a > 0 && a < 100 ? v.toLocaleString("en-US", {maximumFractionDigits:2}) : v.toLocaleString("en-US", {maximumFractionDigits:0})));
+  return cur ? s + " " + cur : s;
+}
+function fmtPct(v) {
+  if (v === null || v === undefined || isNaN(v)) return "n/a";
+  return (v >= 0 ? "+" : "") + (v * 100).toFixed(1) + "%";
+}
+function esc(s) {
+  return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+}
+function showTip(ev, html) {
+  const t = document.getElementById("bi-tooltip");
+  t.innerHTML = html; t.style.display = "block";
+  t.style.left = Math.min(window.innerWidth - 230, ev.clientX + 14) + "px";
+  t.style.top = Math.max(10, ev.clientY - 28) + "px";
+}
+function hideTip() { document.getElementById("bi-tooltip").style.display = "none"; }
+
+function fillSelect(id, opts, val) {
+  const el = document.getElementById(id);
+  el.innerHTML = opts.map(o => `<option value="${esc(o)}">${esc(o)}</option>`).join("");
+  el.value = opts.includes(val) ? val : opts[0];
+}
+
+function initControls() {
+  document.getElementById("nav-dataset-title").textContent = BI.dataset;
+  document.getElementById("meta-lines").textContent = BI.sales.length.toLocaleString();
+  const years = ["(all)", ...Array.from(new Set(BI.sales.map(s => s[1].slice(0,4)))).sort()];
+  const cats = ["(all)", ...Array.from(new Set(BI.products.map(p => p[3]))).sort()];
+  const states = ["(all)", ...Array.from(new Set(BI.customers.map(c => c[6]))).sort()];
+  const segs = ["(all)", ...Array.from(new Set(BI.customers.map(c => c[4]))).sort()];
+  const ini = BI.initialSlicers;
+  fillSelect("sl-year", years, ini.year);
+  fillSelect("sl-quarter", ["(all)","Q1","Q2","Q3","Q4"], ini.quarter);
+  fillSelect("sl-category", cats, ini.category);
+  fillSelect("sl-state", states, ini.state);
+  fillSelect("sl-segment", segs, ini.segment);
+  fillSelect("sl-channel", ["(all)","Online","In-store"], ini.channel);
+  fillSelect("sl-currency", BI.currencies, ini.currency);
+  document.getElementById("sl-agg").value = (ini.aggMode === "AVERAGE") ? "AVERAGE" : "SUM";
+  document.getElementById("sl-growth").value = ini.growthTarget;
+  document.getElementById("sl-price").value = ini.priceDelta;
+}
+
+function resetSlicers() {
+  ["sl-year","sl-quarter","sl-category","sl-state","sl-segment","sl-channel"].forEach(id => document.getElementById(id).value = "(all)");
+  document.getElementById("sl-currency").value = BI.baseCurrency;
+  document.getElementById("sl-agg").value = "SUM";
+  document.getElementById("sl-growth").value = 10;
+  document.getElementById("sl-price").value = 0;
+  decompSel = { state: null, segment: null, category: null };
+  onSlicerChange();
+}
+
+function getSlicers() {
+  return {
+    year: document.getElementById("sl-year").value,
+    quarter: document.getElementById("sl-quarter").value,
+    category: document.getElementById("sl-category").value,
+    state: document.getElementById("sl-state").value,
+    segment: document.getElementById("sl-segment").value,
+    channel: document.getElementById("sl-channel").value,
+    currency: document.getElementById("sl-currency").value,
+    aggMode: document.getElementById("sl-agg").value,
+    growth: parseFloat(document.getElementById("sl-growth").value) / 100.0,
+    priceDelta: parseFloat(document.getElementById("sl-price").value) / 100.0,
+  };
+}
+
+function fxRate(cur, dateStr) {
+  if (cur === BI.baseCurrency) return 1.0;
+  const base = BI.fxPerUsd[cur] / BI.fxPerUsd[BI.baseCurrency];
+  const tCur = Date.parse(dateStr + "T00:00:00Z");
+  const tMin = Date.parse((BI.fxMinDate || (BI.minYear + "-01-01")) + "T00:00:00Z");
+  const dayIdx = Math.round((tCur - tMin) / 86400000);
+  const off = (BI.fxOffsets && Object.prototype.hasOwnProperty.call(BI.fxOffsets, cur)) ? BI.fxOffsets[cur] : 0;
+  return Math.round(base * (1.0 + 0.018 * Math.sin(dayIdx / 29.0 + off)) * 1e6) / 1e6;
+}
+
+function computeModel() {
+  const sl = getSlicers();
+  document.getElementById("lbl-growth").textContent = "+" + Math.round(sl.growth*100) + "%";
+  document.getElementById("lbl-price").textContent = (sl.priceDelta>=0?"+":"") + Math.round(sl.priceDelta*100) + "%";
+
+  const pMult = 1.0 + sl.priceDelta;
+  const allYmRev = new Map();
+  const delivYmRev = new Map();
+  const dimRows = [];
+
+  for (const s of BI.sales) {
+    const p = prodMap.get(s[5]);
+    const c = custMap.get(s[3]);
+    const ch = s[4] === 0 ? "Online" : "In-store";
+    if (sl.category !== "(all)" && p.cat !== sl.category) continue;
+    if (sl.state !== "(all)" && c.state !== sl.state) continue;
+    if (sl.segment !== "(all)" && c.seg !== sl.segment) continue;
+    if (sl.channel !== "(all)" && ch !== sl.channel) continue;
+    const fx = fxRate(sl.currency, s[1]);
+    const rev = s[7] * pMult * fx;
+    const cost = s[8] * fx;
+    const ym = s[1].slice(0,7);
+    const dym = s[2].slice(0,7);
+    allYmRev.set(ym, (allYmRev.get(ym) || 0) + rev);
+    delivYmRev.set(dym, (delivYmRev.get(dym) || 0) + rev);
+    dimRows.push({ s, p, c, ch, rev, cost, ym });
+  }
+
+  const rows = [];
+  for (const r of dimRows) {
+    const yr = r.ym.slice(0,4);
+    const mo = parseInt(r.ym.slice(5,7), 10);
+    const q = "Q" + (Math.floor((mo - 1) / 3) + 1);
+    if (sl.year !== "(all)" && yr !== sl.year) continue;
+    if (sl.quarter !== "(all)" && q !== sl.quarter) continue;
+    rows.push(r);
+  }
+
+  let totRev=0, totCost=0, units=0, onlineRev=0, instoreRev=0, onLines=0, onTime=0, sumDeliv=0, maxDeliv=0;
+  const orders = new Map(), custSet = new Set(), storeSet = new Set();
+  const catRev = new Map(), subRev = new Map(), stateRev = new Map(), segRev = new Map();
+  const prodAgg = new Map(), custAgg = new Map(), storeAgg = new Map(), ymAgg = new Map();
+  const ageGen = new Map(), buckets = new Map([["01-03 zile",0],["04-06 zile",0],["07-09 zile",0],["10+ zile",0]]);
+  const tierCat = new Map(), geoAgg = new Map();
+
+  for (const r of rows) {
+    const { s, p, c, ch, rev, cost, ym } = r;
+    const prof = rev - cost;
+    const ddays = s[9];
+    totRev += rev; totCost += cost; units += s[6];
+    orders.set(s[0], (orders.get(s[0]) || 0) + rev);
+    custSet.add(c.key);
+    sumDeliv += ddays; if (ddays > maxDeliv) maxDeliv = ddays;
+    const bk = ddays <= 3 ? "01-03 zile" : (ddays <= 6 ? "04-06 zile" : (ddays <= 9 ? "07-09 zile" : "10+ zile"));
+    buckets.set(bk, buckets.get(bk) + 1);
+
+    if (s[4] === 0) { onlineRev += rev; onLines++; if (ddays <= 7) onTime++; }
+    else { instoreRev += rev; storeSet.add(s[4]); }
+
+    catRev.set(p.cat, (catRev.get(p.cat)||0) + rev);
+    subRev.set(p.subcat, (subRev.get(p.subcat)||0) + rev);
+    stateRev.set(c.state, (stateRev.get(c.state)||0) + rev);
+    segRev.set(c.seg, (segRev.get(c.seg)||0) + rev);
+
+    const pa = prodAgg.get(p.key) || { p, rev:0, prof:0, qty:0, byYm: new Map() };
+    pa.rev += rev; pa.prof += prof; pa.qty += s[6];
+    pa.byYm.set(ym, (pa.byYm.get(ym)||0) + rev);
+    prodAgg.set(p.key, pa);
+
+    const ca = custAgg.get(c.key) || { c, rev:0, prof:0, lines:0 };
+    ca.rev += rev; ca.prof += prof; ca.lines++;
+    custAgg.set(c.key, ca);
+
+    const sa = storeAgg.get(s[4]) || { st: storeMap.get(s[4]), rev:0, prof:0, lines:0 };
+    sa.rev += rev; sa.prof += prof; sa.lines++;
+    storeAgg.set(s[4], sa);
+
+    const ya = ymAgg.get(ym) || { rev:0, prof:0, online:0, instore:0 };
+    ya.rev += rev; ya.prof += prof;
+    if (s[4]===0) ya.online += rev; else ya.instore += rev;
+    ymAgg.set(ym, ya);
+
+    const agKey = c.ageGroup + "|" + c.gender;
+    if (!ageGen.has(agKey)) ageGen.set(agKey, new Set());
+    ageGen.get(agKey).add(c.key);
+
+    const tcKey = p.cat + "|" + p.tier;
+    tierCat.set(tcKey, (tierCat.get(tcKey)||0) + rev);
+
+    const loc = c.city !== c.state ? (c.city + ", " + c.state) : c.state;
+    const ga = geoAgg.get(loc) || { rev:0, lines:0, state:c.state };
+    ga.rev += rev; ga.lines++;
+    geoAgg.set(loc, ga);
+  }
+
+  const allYms = Array.from(allYmRev.keys()).sort();
+  const selYms = Array.from(ymAgg.keys()).sort();
+  let ytdByYr = {};
+  const monthly = [];
+  for (let i=0; i<allYms.length; i++) {
+    const ym = allYms[i], yr = ym.slice(0,4), mo = ym.slice(5,7);
+    const v = allYmRev.get(ym) || 0;
+    ytdByYr[yr] = (ytdByYr[yr]||0) + v;
+    const pyYm = (parseInt(yr,10)-1) + "-" + mo;
+    const py = allYmRev.has(pyYm) ? allYmRev.get(pyYm) : null;
+    const prev = i > 0 ? allYmRev.get(allYms[i-1]) : null;
+    let r3 = 0; for (let j=Math.max(0,i-2); j<=i; j++) r3 += allYmRev.get(allYms[j]);
+    if (ymAgg.has(ym)) {
+      const ya = ymAgg.get(ym);
+      monthly.push({
+        ym, rev: ya.rev, prof: ya.prof, online: ya.online, instore: ya.instore,
+        ytd: ytdByYr[yr], py, prev, r3, deliv: delivYmRev.get(ym)||0,
+        mom: (prev && prev>0) ? (v-prev)/prev : null
+      });
+    }
+  }
+
+  let pySum = 0, hasPy = false;
+  for (const ym of selYms) {
+    const pyYm = (parseInt(ym.slice(0,4),10)-1) + "-" + ym.slice(5,7);
+    if (allYmRev.has(pyYm)) { hasPy = true; pySum += allYmRev.get(pyYm); }
+  }
+  const baseTarget = (hasPy && pySum > 0) ? pySum : (totRev * 0.92);
+  const revTarget = baseTarget * (1.0 + sl.growth);
+  const hit = totRev >= revTarget;
+  const lastM = monthly.length ? monthly[monthly.length-1] : {};
+  let vipCnt = 0; custSet.forEach(k => { if (custMap.get(k).seg === "1-VIP") vipCnt++; });
+  let sqmSum = 0; storeSet.forEach(k => { sqmSum += (storeMap.get(k)?.sqm || 0); });
+  if (!sqmSum) BI.stores.forEach(s => { if (s[0]!==0) sqmSum += s[4]; });
+
+  return {
+    sl, rows, totRev, totCost, totProf: totRev-totCost,
+    margin: totRev ? (totRev-totCost)/totRev : 0,
+    units, ordersCnt: orders.size, linesCnt: rows.length,
+    aov: orders.size ? totRev/orders.size : 0,
+    custCnt: custSet.size, vipCnt,
+    avgRevCust: custSet.size ? totRev/custSet.size : 0,
+    ytd: lastM.ytd || totRev, r3m: lastM.r3 || totRev,
+    mom: lastM.mom, yoy: (hasPy && pySum>0) ? (totRev-pySum)/pySum : null,
+    pySum: hasPy ? pySum : null,
+    onlineRev, instoreRev, onlineShare: totRev ? onlineRev/totRev : 0,
+    revM2: sqmSum ? instoreRev/sqmSum : 0, activeStores: storeSet.size,
+    avgDeliv: rows.length ? sumDeliv/rows.length : 0, maxDeliv,
+    onTimePct: onLines ? onTime/onLines : (rows.length ? (buckets.get("01-03 zile")+buckets.get("04-06 zile"))/rows.length : 0),
+    revTarget, targetGap: totRev - revTarget, hit,
+    monthly,
+    byCat: Array.from(catRev.entries()).sort((a,b)=>b[1]-a[1]),
+    bySub: Array.from(subRev.entries()).sort((a,b)=>b[1]-a[1]),
+    byState: Array.from(stateRev.entries()).sort((a,b)=>b[1]-a[1]),
+    bySeg: Array.from(segRev.entries()).sort((a,b)=>a[0].localeCompare(b[0])),
+    prods: Array.from(prodAgg.values()).sort((a,b)=>b.rev-a.rev),
+    custs: Array.from(custAgg.values()).sort((a,b)=>b.rev-a.rev),
+    stores: Array.from(storeAgg.values()).sort((a,b)=>b.rev-a.rev),
+    ageGen, buckets, tierCat, geoAgg
+  };
+}
+
+/* --- SVG Visual Primitives --- */
+function svgLineChart(items, seriesDefs, h=245) {
+  if (!items.length) return "<div class='v-hint'>Fără date în selecția curentă.</div>";
+  const w=620, padL=56, padR=18, padT=18, padB=42;
+  let maxV = 1;
+  seriesDefs.forEach(sd => items.forEach(it => { const v = it[sd.key]; if (v!==null && v>maxV) maxV=v; }));
+  const xAt = i => padL + (items.length===1 ? (w-padL-padR)/2 : i*(w-padL-padR)/(items.length-1));
+  const yAt = v => padT + (h-padT-padB)*(1 - (v||0)/maxV);
+  let grid = "";
+  for (let g=0; g<=4; g++) {
+    const gv = maxV*g/4, gy = yAt(gv);
+    grid += `<line x1="${padL}" y1="${gy}" x2="${w-padR}" y2="${gy}" stroke="#e2e8f0" stroke-dasharray="3,3"/>`;
+    grid += `<text x="${padL-6}" y="${gy+4}" text-anchor="end" font-size="10" fill="#627d98">${fmtNum(gv)}</text>`;
+  }
+  let paths = "", dots = "", leg = "";
+  seriesDefs.forEach((sd, si) => {
+    const pts = items.map((it,i) => it[sd.key]!==null ? `${xAt(i).toFixed(1)},${yAt(it[sd.key]).toFixed(1)}` : null).filter(Boolean);
+    if (!pts.length) return;
+    if (sd.area) {
+      paths += `<polygon points="${xAt(0)},${h-padB} ${pts.join(' ')} ${xAt(items.length-1)},${h-padB}" fill="${sd.color}" fill-opacity="0.12"/>`;
+    }
+    paths += `<polyline fill="none" stroke="${sd.color}" stroke-width="${sd.dash?'2':'2.5'}" ${sd.dash?'stroke-dasharray="5,4"':''} points="${pts.join(' ')}"/>`;
+    items.forEach((it,i) => {
+      if (it[sd.key]===null) return;
+      const tip = esc(`<b>${it.ym}</b><br>${sd.label}: ${fmtNum(it[sd.key])}`);
+      dots += `<circle cx="${xAt(i).toFixed(1)}" cy="${yAt(it[sd.key]).toFixed(1)}" r="3.6" fill="${sd.color}" onmousemove="showTip(event,'${tip}')" onmouseout="hideTip()"/>`;
+    });
+    leg += `<span style="margin-right:12px;font-size:0.76rem;color:#334e68;"><span style="display:inline-block;width:10px;height:10px;background:${sd.color};border-radius:2px;margin-right:4px;"></span>${esc(sd.label)}</span>`;
+  });
+  const step = Math.max(1, Math.ceil(items.length / 9));
+  let xlbls = "";
+  items.forEach((it,i) => {
+    if (i % step === 0 || i === items.length-1)
+      xlbls += `<text x="${xAt(i)}" y="${h-14}" text-anchor="middle" font-size="10" fill="#486581">${esc(it.ym)}</text>`;
+  });
+  return `<div>${leg}</div><svg viewBox="0 0 ${w} ${h}" style="width:100%;height:auto;">${grid}${paths}${dots}${xlbls}</svg>`;
+}
+
+function svgBarChart(pairs, cur="", horiz=false, clickFilterKey=null) {
+  if (!pairs.length) return "<div class='v-hint'>Fără date.</div>";
+  const top = pairs.slice(0, 10);
+  const maxV = Math.max(...top.map(p => Math.abs(p[1])), 1);
+  if (horiz) {
+    const h = Math.max(190, top.length * 26 + 24), w = 560, padL = 155, padR = 72;
+    let rows = "";
+    top.forEach((p, i) => {
+      const y = 12 + i * 25, bw = Math.max(2, (Math.abs(p[1]) / maxV) * (w - padL - padR));
+      const clk = clickFilterKey ? `onclick="applyQuickFilter('${clickFilterKey}','${esc(p[0])}')" style="cursor:pointer"` : "";
+      rows += `<g ${clk} onmousemove="showTip(event,'<b>${esc(p[0])}</b>: ${fmtNum(p[1],cur)}')" onmouseout="hideTip()">
+        <text x="${padL-8}" y="${y+13}" text-anchor="end" font-size="11" fill="#102a43">${esc(p[0].slice(0,22))}</text>
+        <rect x="${padL}" y="${y+2}" width="${bw}" height="16" rx="3" fill="${COLORS[i%COLORS.length]}"/>
+        <text x="${padL+bw+6}" y="${y+13}" font-size="10.5" font-weight="600" fill="#334e68">${fmtNum(p[1],cur)}</text>
+      </g>`;
+    });
+    return `<svg viewBox="0 0 ${w} ${h}" style="width:100%;height:auto;">${rows}</svg>`;
+  }
+  const w=560, h=240, padL=52, padR=16, padT=20, padB=52;
+  const slot = (w - padL - padR) / top.length;
+  let bars = "";
+  top.forEach((p, i) => {
+    const bh = Math.max(2, (Math.abs(p[1]) / maxV) * (h - padT - padB));
+    const x = padL + i * slot + slot * 0.16, bw = slot * 0.68, y = h - padB - bh;
+    const col = p[2] || COLORS[i % COLORS.length];
+    const clk = clickFilterKey ? `onclick="applyQuickFilter('${clickFilterKey}','${esc(p[0])}')" style="cursor:pointer"` : "";
+    bars += `<g ${clk} onmousemove="showTip(event,'<b>${esc(p[0])}</b>: ${fmtNum(p[1],cur)}')" onmouseout="hideTip()">
+      <rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="3" fill="${col}"/>
+      <text x="${x+bw/2}" y="${y-4}" text-anchor="middle" font-size="9.5" font-weight="600" fill="#102a43">${fmtNum(p[1])}</text>
+      <text x="${x+bw/2}" y="${h-padB+14}" text-anchor="end" transform="rotate(-24 ${x+bw/2} ${h-padB+14})" font-size="10" fill="#334e68">${esc(p[0].slice(0,15))}</text>
+    </g>`;
+  });
+  return `<svg viewBox="0 0 ${w} ${h}" style="width:100%;height:auto;">${bars}</svg>`;
+}
+
+function svgDonut(pairs, cur="") {
+  const nz = pairs.filter(p => p[1] > 0);
+  if (!nz.length) return "<div class='v-hint'>Fără date.</div>";
+  const tot = nz.reduce((a,b)=>a+b[1], 0) || 1;
+  let acc = 0, arcs = "", leg = "";
+  const cx=115, cy=110, r=82, ir=48;
+  nz.forEach((p, i) => {
+    const frac = p[1] / tot;
+    const a0 = acc * 2 * Math.PI - Math.PI/2;
+    acc += frac;
+    const a1 = acc * 2 * Math.PI - Math.PI/2;
+    const large = frac > 0.5 ? 1 : 0;
+    const col = COLORS[i % COLORS.length];
+    if (frac >= 0.999) {
+      arcs += `<circle cx="${cx}" cy="${cy}" r="${(r+ir)/2}" fill="none" stroke="${col}" stroke-width="${r-ir}"/>`;
+    } else {
+      const x0=cx+r*Math.cos(a0), y0=cy+r*Math.sin(a0), x1=cx+r*Math.cos(a1), y1=cy+r*Math.sin(a1);
+      const ix0=cx+ir*Math.cos(a1), iy0=cy+ir*Math.sin(a1), ix1=cx+ir*Math.cos(a0), iy1=cy+ir*Math.sin(a0);
+      const d = `M ${x0} ${y0} A ${r} ${r} 0 ${large} 1 ${x1} ${y1} L ${ix0} ${iy0} A ${ir} ${ir} 0 ${large} 0 ${ix1} ${iy1} Z`;
+      arcs += `<path d="${d}" fill="${col}" stroke="#fff" stroke-width="1.5" onmousemove="showTip(event,'<b>${esc(p[0])}</b>: ${fmtNum(p[1],cur)} (${(frac*100).toFixed(1)}%)')" onmouseout="hideTip()"/>`;
+    }
+    leg += `<div style="display:flex;justify-content:space-between;font-size:0.79rem;margin-bottom:5px;gap:8px;">
+      <span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${col};margin-right:6px;"></span>${esc(p[0])}</span>
+      <b>${(frac*100).toFixed(1)}%</b></div>`;
+  });
+  arcs += `<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="13" font-weight="800" fill="#0f2942">${fmtNum(tot)}</text>
+           <text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="10" fill="#627d98">${esc(cur)}</text>`;
+  return `<div style="display:flex;align-items:center;gap:14px;"><svg viewBox="0 0 230 220" style="width:215px;flex-shrink:0;">${arcs}</svg><div style="flex:1;">${leg}</div></div>`;
+}
+
+function applyQuickFilter(kind, val) {
+  const id = { category:"sl-category", state:"sl-state", segment:"sl-segment", channel:"sl-channel" }[kind];
+  if (!id) return;
+  const el = document.getElementById(id);
+  el.value = (el.value === val) ? "(all)" : val;
+  onSlicerChange();
+}
+
+function openDrillModal(prodKey) {
+  const m = computeModel();
+  const pa = m.prods.find(x => x.p.key === prodKey);
+  if (!pa) return;
+  const p = pa.p, cur = m.sl.currency;
+  const ymPairs = Array.from(pa.byYm.entries()).sort((a,b)=>a[0].localeCompare(b[0])).map(([ym,rev]) => ({ym, rev}));
+  document.getElementById("drill-content").innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:12px;">
+      <div>
+        <div style="font-size:0.75rem;font-weight:800;color:#0d9488;text-transform:uppercase;">Details Products • Drillthrough</div>
+        <h2 style="margin:3px 0 0;color:#0f2942;">${esc(p.name)}</h2>
+        <div style="font-size:0.83rem;color:#627d98;">Categorie: <b>${esc(p.cat)}</b> &nbsp;|&nbsp; Subcategorie/Brand: <b>${esc(p.subcat)}</b> &nbsp;|&nbsp; Tier: <b>${esc(p.tier)}</b></div>
+      </div>
+      <button class="reset-btn" onclick="closeDrillModal()">✕ Închide</button>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px;">
+      <div class="kpi-card"><div class="kpi-lbl">Venit Produs</div><div class="kpi-val">${fmtNum(pa.rev, cur)}</div></div>
+      <div class="kpi-card teal"><div class="kpi-lbl">Profit Produs</div><div class="kpi-val">${fmtNum(pa.prof, cur)}</div></div>
+      <div class="kpi-card amber"><div class="kpi-lbl">Marjă %</div><div class="kpi-val">${(pa.rev?pa.prof/pa.rev*100:0).toFixed(1)}%</div></div>
+      <div class="kpi-card green"><div class="kpi-lbl">Unități Vândute</div><div class="kpi-val">${pa.qty.toLocaleString()}</div></div>
+    </div>
+    <div class="visual-card">${svgLineChart(ymPairs, [{key:"rev", label:"Venit Lunar ("+cur+")", color:"#0f4c81", area:true}], 210)}</div>
+  `;
+  document.getElementById("drill-modal").style.display = "flex";
+}
+function closeDrillModal() { document.getElementById("drill-modal").style.display = "none"; }
+
+/* --- Color Saturation (Power BI Choropleth / Heat Ramp: Coral -> Amber -> Teal) --- */
+function satColor(ratio) {
+  const t = Math.max(0, Math.min(1, ratio));
+  // Low (#ef6c6c coral-rose) -> Mid (#d99b52) -> High (#0d9488 Power BI teal)
+  const r = Math.round(239 * (1 - t) + 13 * t);
+  const g = Math.round(108 * (1 - t) + 148 * t);
+  const b = Math.round(108 * (1 - t) + 136 * t);
+  return `rgb(${r},${g},${b})`;
+}
+
+function toggleHier(kind, id) {
+  const set = kind === "geo" ? geoExpanded : prodExpanded;
+  if (set.has(id)) set.delete(id); else set.add(id);
+  renderPage(computeModel());
+}
+function expandAllHier(kind, expand) {
+  const m = computeModel();
+  const set = kind === "geo" ? geoExpanded : prodExpanded;
+  set.clear();
+  if (expand) {
+    if (kind === "geo") {
+      m.rows.forEach(r => {
+        const k1 = r.c.continent;
+        const k2 = k1 + "||" + r.c.country;
+        const k3 = k2 + "||" + r.c.state;
+        set.add(k1); set.add(k2); set.add(k3);
+      });
+    } else {
+      m.prods.forEach(pa => {
+        set.add(pa.p.cat);
+        set.add(pa.p.cat + "||" + pa.p.subcat);
+      });
+    }
+  }
+  renderPage(m);
+}
+
+/* --- Map Renderer (Leaflet online + SVG Geo Bubble fallback offline, Power BI Color Saturation) --- */
+function renderGeoMap(m, hostId) {
+  const isAvg = m.sl.aggMode === "AVERAGE";
+  const pts = [];
+  m.geoAgg.forEach((v, loc) => {
+    const coords = BI.geo[loc] || BI.geo[v.state];
+    const metricVal = isAvg ? (v.rev / Math.max(1, v.lines)) : v.rev;
+    if (coords) pts.push({ loc, lat: coords[0], lon: coords[1], rev: v.rev, val: metricVal, lines: v.lines, state: v.state });
+  });
+  const host = document.getElementById(hostId);
+  if (!host) return;
+  if (!pts.length) { host.innerHTML = "<div class='v-hint'>Nu există coordonate geografice mapate pentru selecție.</div>"; return; }
+  const maxR = Math.max(...pts.map(p=>p.val), 1);
+  const minR = Math.min(...pts.map(p=>p.val), 0);
+  const spanR = Math.max(maxR - minR, 1e-6);
+  const satLegend = `<div style="display:flex;align-items:center;gap:8px;margin-top:7px;font-size:0.74rem;color:#486581;">
+    <span>Color Saturation (${m.sl.aggMode}): <b>${fmtNum(minR, m.sl.currency)}</b></span>
+    <div style="flex:1;height:8px;border-radius:4px;background:linear-gradient(90deg, rgb(239,108,108) 0%, rgb(126,128,122) 50%, rgb(13,148,136) 100%);"></div>
+    <span><b>${fmtNum(maxR, m.sl.currency)}</b></span>
+  </div>`;
+
+  if (typeof L !== "undefined") {
+    host.innerHTML = `<div id="bi-leaflet-map"></div>${satLegend}`;
+    leafletMap = L.map("bi-leaflet-map");
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+      attribution: "Tiles &copy; Esri", maxZoom: 17
+    }).addTo(leafletMap);
+    const bounds = [];
+    pts.forEach(p => {
+      bounds.push([p.lat, p.lon]);
+      const ratio = (p.val - minR) / spanR;
+      const rad = 8 + 18 * Math.sqrt(p.val / maxR);
+      const col = satColor(ratio);
+      const mk = L.circleMarker([p.lat, p.lon], { radius: rad, fillColor: col, color: "#0f2942", weight: 1.5, fillOpacity: 0.84 }).addTo(leafletMap);
+      mk.bindTooltip(`<b>${esc(p.loc)}</b><br>${m.sl.aggMode} Venit: ${fmtNum(p.val, m.sl.currency)}<br>Total SUM: ${fmtNum(p.rev, m.sl.currency)} (${p.lines} linii)`);
+      mk.on("click", () => applyQuickFilter("state", p.state));
+    });
+    if (bounds.length === 1) leafletMap.setView(bounds[0], 7);
+    else leafletMap.fitBounds(bounds, { padding: [30, 30], maxZoom: 8 });
+    return;
+  }
+  // Offline pure-SVG coordinate map fallback with Color Saturation
+  const lats = pts.map(p=>p.lat), lons = pts.map(p=>p.lon);
+  const minLat=Math.min(...lats)-0.8, maxLat=Math.max(...lats)+0.8, minLon=Math.min(...lons)-1.0, maxLon=Math.max(...lons)+1.0;
+  const w=540, h=255;
+  let circles = "";
+  pts.forEach(p => {
+    const x = 35 + (p.lon - minLon) / Math.max(0.1, maxLon - minLon) * (w - 70);
+    const y = h - 30 - (p.lat - minLat) / Math.max(0.1, maxLat - minLat) * (h - 60);
+    const ratio = (p.val - minR) / spanR;
+    const r = 7 + 17 * Math.sqrt(p.val / maxR);
+    const col = satColor(ratio);
+    circles += `<circle cx="${x}" cy="${y}" r="${r}" fill="${col}" fill-opacity="0.82" stroke="#0f2942" stroke-width="1.4"
+      onclick="applyQuickFilter('state','${esc(p.state)}')" style="cursor:pointer"
+      onmousemove="showTip(event,'<b>${esc(p.loc)}</b><br>${m.sl.aggMode}: ${fmtNum(p.val,m.sl.currency)} (${p.lines} linii)')" onmouseout="hideTip()"/>
+      <text x="${x}" y="${y-r-3}" text-anchor="middle" font-size="9.5" fill="#102a43">${esc(p.loc.split(',')[0])}</text>`;
+  });
+  host.innerHTML = `<svg viewBox="0 0 ${w} ${h}" style="width:100%;background:#eef6fb;border-radius:8px;">${circles}</svg>${satLegend}`;
+}
+
+/* --- Page Renderers --- */
+function renderKPIStrip(m) {
+  const cur = m.sl.currency;
+  const isAvg = m.sl.aggMode === "AVERAGE";
+  const denom = Math.max(1, m.linesCnt);
+  const dispRev = isAvg ? (m.totRev / denom) : m.totRev;
+  const dispProf = isAvg ? (m.totProf / denom) : m.totProf;
+  const dispTarg = isAvg ? (m.revTarget / denom) : m.revTarget;
+  const dispGap = dispRev - dispTarg;
+  const deltaSub = isAvg
+    ? `SUM Total: ${fmtNum(m.totRev, cur)}`
+    : (m.yoy !== null ? `YoY: ${fmtPct(m.yoy)}` : (m.mom !== null ? `MoM: ${fmtPct(m.mom)}` : `YTD: ${fmtNum(m.ytd, cur)}`));
+  const cards = [
+    { cls:"", lbl:isAvg?"Avg Revenue / Linie [AVG]":"Total Revenue [SUM]", val:fmtNum(dispRev, cur), sub:deltaSub },
+    { cls:"teal", lbl:isAvg?"Avg Profit / Linie [AVG]":"Total Profit [SUM]", val:fmtNum(dispProf, cur), sub:`Marjă: ${(m.margin*100).toFixed(1)}%` },
+    { cls:"amber", lbl:"Orders & AOV", val:m.ordersCnt.toLocaleString(), sub:`AOV/Cmd: ${fmtNum(m.aov, cur)}` },
+    { cls:"", lbl:"Active Customers", val:m.custCnt.toLocaleString(), sub:`VIP: ${m.vipCnt} | Avg/Cl: ${fmtNum(m.avgRevCust)}` },
+    { cls:"teal", lbl:"Online Share %", val:(m.onlineShare*100).toFixed(1)+"%", sub:`On-time: ${(m.onTimePct*100).toFixed(1)}%` },
+    { cls:m.hit?"green":"red", lbl:`Target [${m.sl.aggMode}] (+${Math.round(m.sl.growth*100)}%)`, val:fmtNum(dispTarg, cur), sub:`Gap: ${dispGap>=0?"+":""}${fmtNum(dispGap)}` },
+  ];
+  document.getElementById("kpi-strip").innerHTML = cards.map(c =>
+    `<div class="kpi-card ${c.cls}"><div class="kpi-lbl">${c.lbl}</div><div class="kpi-val">${c.val}</div><div class="kpi-sub">${c.sub}</div></div>`
+  ).join("");
+
+  const gb = document.getElementById("goal-badge");
+  gb.textContent = (m.hit ? "▲ Target atins" : "▼ Sub target") + ` (${m.sl.currency} • ${m.sl.aggMode})`;
+  gb.style.background = m.hit ? "#dcfce7" : "#fee2e2";
+  gb.style.color = m.hit ? "#15803d" : "#b91c1c";
+}
+
+function renderPage(m) {
+  const cur = m.sl.currency;
+  const cv = document.getElementById("page-canvas");
+  const titles = {
+    overview: ["Overview — Performanță Generală", ` Perioada ${m.sl.year==='(all)'?(BI.minYear+'–'+BI.maxYear):m.sl.year} • ${m.linesCnt.toLocaleString()} linii tranzacții active`],
+    time: ["Time & Trends — Inteligență Temporală", "YTD, Same Period Last Year, Rolling 3M și Waterfall Variație Lunară"],
+    products: ["Products & Analiză Pareto ABC", "Clasificare ABC (80% / 95%), Price Tiers, Marjă vs. Preț & Drillthrough"],
+    customers: ["Customers — Segmente RFM/VIP & Arbore de Descompunere", "Click pe nodurile arborelui pentru analiză ierarhică"],
+    stores: ["Stores & Channels — Retail Fizic vs. Online", `Venit / m²: ${fmtNum(m.revM2, cur)}/m² • Magazine active: ${m.activeStores}`],
+    online: ["Online Orders & Logistică Livrare", `Medie livrare: ${m.avgDeliv.toFixed(1)} zile • Maxim: ${m.maxDeliv} zile`],
+    scenarios: ["Scenarios & Multi-Currency (What-If)", "Ajustează sliderele Growth Target % și Preț Δ % din panoul drept"]
+  };
+  document.getElementById("page-heading").textContent = titles[currentPage][0];
+  document.getElementById("page-subheading").textContent = titles[currentPage][1];
+
+  if (currentPage === "overview") {
+    cv.innerHTML = `
+      <div class="grid-3">
+        <div class="visual-card"><div class="v-title">Evoluție Venit Lunar &amp; Profit (${cur})</div>
+          ${svgLineChart(m.monthly, [
+            {key:"rev", label:"Total Revenue", color:"#0f4c81", area:true},
+            {key:"prof", label:"Total Profit", color:"#0d9488"}
+          ])}
+        </div>
+        <div class="visual-card"><div class="v-title">Venit pe Categorie <span class="v-hint">(click pt. filtru)</span></div>
+          ${svgBarChart(m.byCat, cur, false, "category")}
+        </div>
+      </div>
+      <div class="grid-3">
+        <div class="visual-card"><div class="v-title">Distribuție Geografică Vânzări <span class="v-hint">(click pe bulină = filtru)</span></div>
+          <div id="map-host"></div>
+        </div>
+        <div class="visual-card"><div class="v-title">Structură Venit pe Segmente Clienți</div>
+          ${svgDonut(m.bySeg, cur)}
+        </div>
+      </div>`;
+    renderGeoMap(m, "map-host");
+  }
+  else if (currentPage === "time") {
+    const wf = [];
+    for (let i=1; i<m.monthly.length; i++) {
+      const d = m.monthly[i].rev - m.monthly[i-1].rev;
+      wf.push([m.monthly[i].ym, d, d>=0 ? "#15803d" : "#b91c1c"]);
+    }
+    let pivRows = "";
+    const byYrQ = new Map();
+    m.rows.forEach(r => {
+      const yr = r.ym.slice(0,4), q = "Q" + (Math.floor((parseInt(r.ym.slice(5,7),10)-1)/3)+1);
+      const k = yr + "|" + q; byYrQ.set(k, (byYrQ.get(k)||0) + r.rev);
+    });
+    const yrs = Array.from(new Set(m.rows.map(r=>r.ym.slice(0,4)))).sort();
+    const maxCell = Math.max(...Array.from(byYrQ.values()), 1);
+    yrs.forEach(yr => {
+      let totY = 0, tds = "";
+      ["Q1","Q2","Q3","Q4"].forEach(q => {
+        const v = byYrQ.get(yr+"|"+q) || 0; totY += v;
+        const alpha = (0.06 + 0.34 * (v / maxCell)).toFixed(2);
+        tds += `<td style="background:rgba(13,148,136,${v?alpha:0});font-weight:600;">${v?fmtNum(v,cur):"-"}</td>`;
+      });
+      pivRows += `<tr><td><b>${yr}</b></td>${tds}<td><b>${fmtNum(totY,cur)}</b></td></tr>`;
+    });
+    cv.innerHTML = `
+      <div class="visual-card full"><div class="v-title">Venit Lunar vs. Rolling 3M Sum &amp; Same Period Last Year (${cur})</div>
+        ${svgLineChart(m.monthly, [
+          {key:"rev", label:"Venit Lunar", color:"#0f4c81", area:true},
+          {key:"r3", label:"Rolling 3M", color:"#d97706", dash:true},
+          {key:"py", label:"Same Period PY", color:"#64748b", dash:true}
+        ], 235)}
+      </div>
+      <div class="grid-2">
+        <div class="visual-card"><div class="v-title">Waterfall Variație Lunară Δ Venit (MoM)</div>
+          ${svgBarChart(wf.slice(-10), cur)}
+        </div>
+        <div class="visual-card"><div class="v-title">Matrice Pivot An × Trimestru (Heat Formatting)</div>
+          <div class="tbl-scroll"><table class="bi-tbl">
+            <thead><tr><th>An</th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th><th>Total An</th></tr></thead>
+            <tbody>${pivRows}</tbody>
+          </table></div>
+        </div>
+      </div>`;
+  }
+  else if (currentPage === "products") {
+    // Pareto ABC SVG
+    const subTot = m.bySub.reduce((a,b)=>a+b[1],0) || 1;
+    let cum = 0;
+    const abcItems = m.bySub.slice(0,12).map(([sc, rv]) => {
+      cum += rv; const cp = cum / subTot;
+      return { sc, rv, cp, cls: cp<=0.80?"A":(cp<=0.95?"B":"C") };
+    });
+    const w=620, h=235, pL=52, pR=44, pT=18, pB=54;
+    const maxR = Math.max(...abcItems.map(x=>x.rv), 1);
+    const slot = (w-pL-pR)/Math.max(1,abcItems.length);
+    let bars="", pts=[];
+    abcItems.forEach((it,i) => {
+      const bh = (it.rv/maxR)*(h-pT-pB), x = pL+i*slot+slot*0.16, bw = slot*0.68, y = h-pB-bh;
+      const col = it.cls==="A"?"#0f4c81":(it.cls==="B"?"#0d9488":"#d97706");
+      bars += `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="3" fill="${col}"
+        onmousemove="showTip(event,'<b>${esc(it.sc)}</b> [Clasa ${it.cls}]<br>Venit: ${fmtNum(it.rv,cur)}<br>Cumulat: ${(it.cp*100).toFixed(1)}%')" onmouseout="hideTip()"/>
+        <text x="${x+bw/2}" y="${h-pB+13}" text-anchor="end" transform="rotate(-24 ${x+bw/2} ${h-pB+13})" font-size="9.5" fill="#334e68">${esc(it.sc.slice(0,14))}</text>`;
+      pts.push(`${(x+bw/2).toFixed(1)},${(pT+(h-pT-pB)*(1-it.cp)).toFixed(1)}`);
+    });
+    const y80 = pT + (h-pT-pB)*0.20;
+    const paretoSvg = `<svg viewBox="0 0 ${w} ${h}" style="width:100%;height:auto;">
+      <line x1="${pL}" y1="${y80}" x2="${w-pR}" y2="${y80}" stroke="#15803d" stroke-dasharray="4,3"/>
+      <text x="${w-pR+4}" y="${y80+3}" font-size="9.5" fill="#15803d">80% (A)</text>
+      ${bars}
+      <polyline fill="none" stroke="#b91c1c" stroke-width="2.3" points="${pts.join(' ')}"/>
+    </svg>`;
+
+    const pTot = m.prods.reduce((a,b)=>a+b.rev,0) || 1;
+    const isAvg = m.sl.aggMode === "AVERAGE";
+    // OLAP Product Hierarchy: Category -> Subcategory -> Product with [+] / [-] expand/collapse
+    const catTree = new Map();
+    m.rows.forEach(r => {
+      const cN = catTree.get(r.p.cat) || { rev:0, prof:0, qty:0, lines:0, subs:new Map() };
+      cN.rev += r.rev; cN.prof += (r.rev - r.cost); cN.qty += r.s[6]; cN.lines++;
+      const sN = cN.subs.get(r.p.subcat) || { rev:0, prof:0, qty:0, lines:0, prods:new Map() };
+      sN.rev += r.rev; sN.prof += (r.rev - r.cost); sN.qty += r.s[6]; sN.lines++;
+      const pN = sN.prods.get(r.p.key) || { p:r.p, rev:0, prof:0, qty:0, lines:0 };
+      pN.rev += r.rev; pN.prof += (r.rev - r.cost); pN.qty += r.s[6]; pN.lines++;
+      sN.prods.set(r.p.key, pN);
+      cN.subs.set(r.p.subcat, sN);
+      catTree.set(r.p.cat, cN);
+    });
+    let prodHierRows = "";
+    Array.from(catTree.entries()).sort((a,b)=>b[1].rev-a[1].rev).forEach(([catName, cN]) => {
+      const cOpen = prodExpanded.has(catName);
+      const cVal = isAvg ? cN.rev/Math.max(1,cN.lines) : cN.rev;
+      const cPrf = isAvg ? cN.prof/Math.max(1,cN.lines) : cN.prof;
+      prodHierRows += `<tr style="background:#f8fafc;font-weight:700;" onclick="toggleHier('prod','${esc(catName)}')">
+        <td><span style="display:inline-block;width:18px;text-align:center;border:1px solid #94a3b8;border-radius:3px;margin-right:6px;background:#fff;font-size:0.74rem;">${cOpen?"−":"+"}</span>${esc(catName)}</td>
+        <td>Categorie</td><td>${cN.qty.toLocaleString()}</td><td>${fmtNum(cVal,cur)}</td>
+        <td>${fmtNum(cPrf,cur)} (${(cN.rev?cN.prof/cN.rev*100:0).toFixed(1)}%)</td><td>${(cN.rev/pTot*100).toFixed(1)}%</td></tr>`;
+      if (cOpen) {
+        Array.from(cN.subs.entries()).sort((a,b)=>b[1].rev-a[1].rev).forEach(([subName, sN]) => {
+          const sId = catName + "||" + subName;
+          const sOpen = prodExpanded.has(sId);
+          const sVal = isAvg ? sN.rev/Math.max(1,sN.lines) : sN.rev;
+          const sPrf = isAvg ? sN.prof/Math.max(1,sN.lines) : sN.prof;
+          prodHierRows += `<tr style="background:#ffffff;font-weight:600;" onclick="toggleHier('prod','${esc(sId)}')">
+            <td style="padding-left:28px;"><span style="display:inline-block;width:17px;text-align:center;border:1px solid #cbd5e1;border-radius:3px;margin-right:6px;background:#f8fafc;font-size:0.73rem;">${sOpen?"−":"+"}</span>${esc(subName)}</td>
+            <td>Subcategorie</td><td>${sN.qty.toLocaleString()}</td><td>${fmtNum(sVal,cur)}</td>
+            <td>${fmtNum(sPrf,cur)} (${(sN.rev?sN.prof/sN.rev*100:0).toFixed(1)}%)</td><td>${(sN.rev/Math.max(1e-6,cN.rev)*100).toFixed(1)}% din cat.</td></tr>`;
+          if (sOpen) {
+            Array.from(sN.prods.values()).sort((a,b)=>b.rev-a.rev).slice(0,25).forEach(pN => {
+              const pVal = isAvg ? pN.rev/Math.max(1,pN.lines) : pN.rev;
+              const pPrf = isAvg ? pN.prof/Math.max(1,pN.lines) : pN.prof;
+              prodHierRows += `<tr onclick="openDrillModal(${pN.p.key})" title="Click pt. Details Drillthrough">
+                <td style="padding-left:54px;">🔹 ${esc(pN.p.name.slice(0,38))}</td>
+                <td>${esc(pN.p.tier)}</td><td>${pN.qty.toLocaleString()}</td><td>${fmtNum(pVal,cur)}</td>
+                <td>${fmtNum(pPrf,cur)} (${(pN.rev?pN.prof/pN.rev*100:0).toFixed(1)}%)</td><td>${(pN.rev/Math.max(1e-6,sN.rev)*100).toFixed(1)}% din subcat.</td></tr>`;
+            });
+          }
+        });
+      }
+    });
+
+    let pCum = 0, pRows = "";
+    const topPMax = m.prods.length ? m.prods[0].rev : 1;
+    m.prods.slice(0, 30).forEach(pa => {
+      pCum += pa.rev; const cp = pCum / pTot;
+      const cls = cp<=0.80?"A":(cp<=0.95?"B":"C");
+      const bw = Math.round(pa.rev / topPMax * 100);
+      pRows += `<tr onclick="openDrillModal(${pa.p.key})" title="Click pentru Details Drillthrough">
+        <td><b>${esc(pa.p.name.slice(0,34))}</b></td>
+        <td>${esc(pa.p.cat)}</td>
+        <td>${esc(pa.p.tier)}</td>
+        <td>${pa.qty.toLocaleString()}</td>
+        <td class="bar-cell"><div class="bar-fill" style="width:${bw}%"></div><span class="bar-txt">${fmtNum(pa.rev,cur)}</span></td>
+        <td>${(pa.rev?pa.prof/pa.rev*100:0).toFixed(1)}%</td>
+        <td><span class="abc-pill abc-${cls}">${cls} (${(cp*100).toFixed(0)}%)</span></td>
+      </tr>`;
+    });
+
+    cv.innerHTML = `
+      <div class="grid-2">
+        <div class="visual-card"><div class="v-title">Pareto ABC pe Subcategorii / Branduri</div>${paretoSvg}</div>
+        <div class="visual-card"><div class="v-title">Structură Venit pe Price Tiers</div>
+          ${svgDonut(["1-Budget","2-Mid","3-Premium","4-Luxury"].map(t => [
+            t, m.prods.filter(x=>x.p.tier===t).reduce((a,b)=>a+b.rev,0)
+          ]), cur)}
+        </div>
+      </div>
+      <div class="visual-card full">
+        <div class="v-title">
+          <span>Matrice OLAP Ierarhie Produse [+/−]: Categorie → Subcategorie → Produs (${m.sl.aggMode})</span>
+          <span>
+            <button class="reset-btn" onclick="expandAllHier('prod',true)">+ Expand All</button>
+            <button class="reset-btn" onclick="expandAllHier('prod',false)">− Collapse All</button>
+          </span>
+        </div>
+        <div class="tbl-scroll"><table class="bi-tbl">
+          <thead><tr><th>Ierarhie Produs (Click +/−)</th><th>Nivel / Tier</th><th>Unități</th><th>Venit [${m.sl.aggMode}]</th><th>Profit [${m.sl.aggMode}] &amp; Marjă</th><th>% Părinte (1→*)</th></tr></thead>
+          <tbody>${prodHierRows}</tbody>
+        </table></div>
+      </div>
+      <div class="visual-card full"><div class="v-title">Tabel Produse ABC <span class="v-hint">💡 Click pe orice produs pentru fereastra Details Drillthrough</span></div>
+        <div class="tbl-scroll"><table class="bi-tbl">
+          <thead><tr><th>Produs</th><th>Categorie</th><th>Price Tier</th><th>Unități</th><th>Venit</th><th>Marjă %</th><th>Clasă ABC</th></tr></thead>
+          <tbody>${pRows}</tbody>
+        </table></div>
+      </div>`;
+  }
+  else if (currentPage === "customers") {
+    const isAvg = m.sl.aggMode === "AVERAGE";
+    // OLAP Geographic Hierarchy (Continent -> Country -> State/Region -> City) with direct 1 -> * Fact_Sales link
+    const geoTree = new Map();
+    m.rows.forEach(r => {
+      const g1 = r.c.continent || "Global";
+      const n1 = geoTree.get(g1) || { rev:0, prof:0, lines:0, kids:new Map() };
+      n1.rev += r.rev; n1.prof += (r.rev - r.cost); n1.lines++;
+      const n2 = n1.kids.get(r.c.country) || { rev:0, prof:0, lines:0, kids:new Map() };
+      n2.rev += r.rev; n2.prof += (r.rev - r.cost); n2.lines++;
+      const n3 = n2.kids.get(r.c.state) || { rev:0, prof:0, lines:0, kids:new Map() };
+      n3.rev += r.rev; n3.prof += (r.rev - r.cost); n3.lines++;
+      const n4 = n3.kids.get(r.c.city) || { rev:0, prof:0, lines:0 };
+      n4.rev += r.rev; n4.prof += (r.rev - r.cost); n4.lines++;
+      n3.kids.set(r.c.city, n4);
+      n2.kids.set(r.c.state, n3);
+      n1.kids.set(r.c.country, n2);
+      geoTree.set(g1, n1);
+    });
+    const gTot = Math.max(1e-6, m.totRev);
+    let geoHierRows = "";
+    Array.from(geoTree.entries()).sort((a,b)=>b[1].rev-a[1].rev).forEach(([cont, n1]) => {
+      const o1 = geoExpanded.has(cont);
+      geoHierRows += `<tr style="background:#f1f5f9;font-weight:700;" onclick="toggleHier('geo','${esc(cont)}')">
+        <td><span style="display:inline-block;width:18px;text-align:center;border:1px solid #94a3b8;border-radius:3px;margin-right:6px;background:#fff;font-size:0.74rem;">${o1?"−":"+"}</span>🌍 ${esc(cont)}</td>
+        <td>1. Continent</td><td>${n1.lines}</td><td>${fmtNum(isAvg?n1.rev/n1.lines:n1.rev, cur)}</td>
+        <td>${fmtNum(isAvg?n1.prof/n1.lines:n1.prof, cur)}</td><td>${(n1.rev/gTot*100).toFixed(1)}% din Total</td></tr>`;
+      if (o1) {
+        Array.from(n1.kids.entries()).sort((a,b)=>b[1].rev-a[1].rev).forEach(([ctry, n2]) => {
+          const id2 = cont + "||" + ctry;
+          const o2 = geoExpanded.has(id2);
+          geoHierRows += `<tr style="background:#f8fafc;font-weight:600;" onclick="toggleHier('geo','${esc(id2)}')">
+            <td style="padding-left:24px;"><span style="display:inline-block;width:17px;text-align:center;border:1px solid #cbd5e1;border-radius:3px;margin-right:6px;background:#fff;font-size:0.73rem;">${o2?"−":"+"}</span>🏳️ ${esc(ctry)}</td>
+            <td>2. Țară</td><td>${n2.lines}</td><td>${fmtNum(isAvg?n2.rev/n2.lines:n2.rev, cur)}</td>
+            <td>${fmtNum(isAvg?n2.prof/n2.lines:n2.prof, cur)}</td><td>${(n2.rev/Math.max(1e-6,n1.rev)*100).toFixed(1)}% din cont.</td></tr>`;
+          if (o2) {
+            Array.from(n2.kids.entries()).sort((a,b)=>b[1].rev-a[1].rev).forEach(([st, n3]) => {
+              const id3 = id2 + "||" + st;
+              const o3 = geoExpanded.has(id3);
+              geoHierRows += `<tr onclick="toggleHier('geo','${esc(id3)}')">
+                <td style="padding-left:48px;"><span style="display:inline-block;width:16px;text-align:center;border:1px solid #cbd5e1;border-radius:3px;margin-right:6px;background:#f8fafc;font-size:0.72rem;">${o3?"−":"+"}</span>📍 <b>${esc(st)}</b></td>
+                <td>3. Regiune / Stat</td><td>${n3.lines}</td><td>${fmtNum(isAvg?n3.rev/n3.lines:n3.rev, cur)}</td>
+                <td>${fmtNum(isAvg?n3.prof/n3.lines:n3.prof, cur)}</td><td>${(n3.rev/Math.max(1e-6,n2.rev)*100).toFixed(1)}% din țară</td></tr>`;
+              if (o3) {
+                Array.from(n3.kids.entries()).sort((a,b)=>b[1].rev-a[1].rev).slice(0,20).forEach(([cty, n4]) => {
+                  geoHierRows += `<tr style="color:#334e68;" onclick="applyQuickFilter('state','${esc(st)}')">
+                    <td style="padding-left:72px;">• ${esc(cty)}</td>
+                    <td>4. Oraș</td><td>${n4.lines}</td><td>${fmtNum(isAvg?n4.rev/n4.lines:n4.rev, cur)}</td>
+                    <td>${fmtNum(isAvg?n4.prof/n4.lines:n4.prof, cur)}</td><td>${(n4.rev/Math.max(1e-6,n3.rev)*100).toFixed(1)}% din stat</td></tr>`;
+                });
+              }
+            });
+          }
+        });
+      }
+    });
+
+    // Interactive Decomposition Tree: Total -> State -> Segment -> Category
+    const stList = m.byState.slice(0, 8);
+    const activeSt = decompSel.state || (stList[0] ? stList[0][0] : null);
+    const rSt = m.rows.filter(r => !activeSt || r.c.state === activeSt);
+    const segMap = new Map(); rSt.forEach(r => segMap.set(r.c.seg, (segMap.get(r.c.seg)||0)+r.rev));
+    const segList = Array.from(segMap.entries()).sort((a,b)=>b[1]-a[1]);
+    const activeSeg = decompSel.segment || (segList[0] ? segList[0][0] : null);
+    const rSeg = rSt.filter(r => !activeSeg || r.c.seg === activeSeg);
+    const catM = new Map(); rSeg.forEach(r => catM.set(r.p.cat, (catM.get(r.p.cat)||0)+r.rev));
+    const catList = Array.from(catM.entries()).sort((a,b)=>b[1]-a[1]);
+
+    const mkNodes = (arr, maxV, sel, key) => arr.map(([k,v]) => `
+      <div class="decomp-node ${sel===k?'sel':''}" onclick="decompSel.${key}='${esc(k)}';renderPage(computeModel())">
+        <div style="display:flex;justify-content:space-between;"><b>${esc(k)}</b><span>${fmtNum(v)}</span></div>
+        <div class="decomp-bar"><div style="width:${Math.round(v/Math.max(1,maxV)*100)}%"></div></div>
+      </div>`).join("");
+
+    let cRows = "";
+    m.custs.slice(0, 20).forEach(ca => {
+      cRows += `<tr><td><b>${esc(ca.c.name)}</b></td><td>${esc(ca.c.seg)}</td><td>${esc(ca.c.state)}</td>
+        <td>${esc(ca.c.ageGroup)} (${esc(ca.c.gender)})</td><td>${ca.lines}</td><td><b>${fmtNum(ca.rev,cur)}</b></td></tr>`;
+    });
+
+    cv.innerHTML = `
+      <div class="visual-card full">
+        <div class="v-title">
+          <span>Ierarhie Geografică OLAP [+/−]: Continent → Țară → Regiune/Stat → Oraș <span class="v-hint" style="color:#15803d;font-weight:700;">✔ Relație directă 1 → * către Fact_Sales (fără repetiție carteziană DimGeography)</span></span>
+          <span>
+            <button class="reset-btn" onclick="expandAllHier('geo',true)">+ Expand All</button>
+            <button class="reset-btn" onclick="expandAllHier('geo',false)">− Collapse All</button>
+          </span>
+        </div>
+        <div class="tbl-scroll"><table class="bi-tbl">
+          <thead><tr><th>Ierarhie Geografică (Click +/−)</th><th>Nivel OLAP</th><th>Tranzacții</th><th>Venit [${m.sl.aggMode}]</th><th>Profit [${m.sl.aggMode}]</th><th>Roll-up Părinte</th></tr></thead>
+          <tbody>${geoHierRows}</tbody>
+        </table></div>
+      </div>
+      <div class="visual-card full"><div class="v-title">Decomposition Tree — Descompunere Ierarhică Venit (${cur})</div>
+        <div class="decomp-wrap">
+          <div class="decomp-col"><div class="decomp-col-hdr">1. Total Analizat</div>
+            <div class="decomp-node sel"><b>Total Revenue</b><div>${fmtNum(m.totRev,cur)}</div></div>
+          </div>
+          <div class="decomp-col"><div class="decomp-col-hdr">2. Regiune / Stat</div>
+            ${mkNodes(stList, stList[0]?.[1]||1, activeSt, "state")}
+          </div>
+          <div class="decomp-col"><div class="decomp-col-hdr">3. Segment (${esc(activeSt||'-')})</div>
+            ${mkNodes(segList, segList[0]?.[1]||1, activeSeg, "segment")}
+          </div>
+          <div class="decomp-col"><div class="decomp-col-hdr">4. Categorie (${esc(activeSeg||'-')})</div>
+            ${mkNodes(catList, catList[0]?.[1]||1, null, "category")}
+          </div>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="visual-card"><div class="v-title">Top Regiuni după Clienți &amp; Venit</div>${svgBarChart(m.byState, cur, true, "state")}</div>
+        <div class="visual-card"><div class="v-title">Top 20 Clienți (Lifetime &amp; Segment VIP)</div>
+          <div class="tbl-scroll"><table class="bi-tbl">
+            <thead><tr><th>Client</th><th>Segment</th><th>Regiune</th><th>Profil</th><th>Linii</th><th>Venit</th></tr></thead>
+            <tbody>${cRows}</tbody>
+          </table></div>
+        </div>
+      </div>`;
+  }
+  else if (currentPage === "stores") {
+    const phys = m.stores.filter(s => s.st && s.st.key !== 0);
+    let sRows = "";
+    m.stores.forEach(sa => {
+      if (!sa.st) return;
+      const m2 = sa.st.sqm > 0 ? fmtNum(sa.rev / sa.st.sqm, cur) : "-";
+      sRows += `<tr><td><b>${esc(sa.st.label)}</b></td><td>${sa.st.sqm} m²</td><td>${sa.st.openYear}</td>
+        <td>${sa.lines}</td><td><b>${fmtNum(sa.rev,cur)}</b></td><td>${m2}</td></tr>`;
+    });
+    cv.innerHTML = `
+      <div class="grid-2">
+        <div class="visual-card"><div class="v-title">Online vs. In-store — Evoluție Lunară (${cur})</div>
+          ${svgLineChart(m.monthly, [
+            {key:"instore", label:"In-store Revenue", color:"#0f4c81", area:true},
+            {key:"online", label:"Online Revenue", color:"#0d9488"}
+          ])}
+        </div>
+        <div class="visual-card"><div class="v-title">Top Magazine Fizice după Venit (${cur})</div>
+          ${svgBarChart(phys.map(s=>[s.st.state, s.rev]), cur, true, "state")}
+        </div>
+      </div>
+      <div class="visual-card full"><div class="v-title">Performanță Magazine &amp; Canale (Revenue per m²)</div>
+        <div class="tbl-scroll"><table class="bi-tbl">
+          <thead><tr><th>Magazin / Canal</th><th>Suprafață</th><th>An Deschidere</th><th>Linii</th><th>Venit</th><th>Venit / m²</th></tr></thead>
+          <tbody>${sRows}</tbody>
+        </table></div>
+      </div>`;
+  }
+  else if (currentPage === "online") {
+    const pct = Math.min(100, Math.max(0, m.onTimePct * 100));
+    const ang = Math.PI * (1 - pct / 100);
+    const gx = 120 + 82 * Math.cos(ang), gy = 115 - 82 * Math.sin(ang);
+    const gaugeSvg = `<svg viewBox="0 0 240 140" style="width:260px;margin:0 auto;display:block;">
+      <path d="M 38 115 A 82 82 0 0 1 202 115" fill="none" stroke="#e2e8f0" stroke-width="18" stroke-linecap="round"/>
+      <path d="M 38 115 A 82 82 0 0 1 ${gx.toFixed(1)} ${gy.toFixed(1)}" fill="none" stroke="${pct>=75?'#15803d':'#d97706'}" stroke-width="18" stroke-linecap="round"/>
+      <text x="120" y="102" text-anchor="middle" font-size="24" font-weight="800" fill="#0f2942">${pct.toFixed(1)}%</text>
+      <text x="120" y="122" text-anchor="middle" font-size="10.5" fill="#627d98">Livrări la timp (&le; 7 zile)</text>
+    </svg>`;
+    cv.innerHTML = `
+      <div class="grid-2">
+        <div class="visual-card"><div class="v-title">Gauge KPI: On-Time Delivery %</div>${gaugeSvg}</div>
+        <div class="visual-card"><div class="v-title">Comenzi pe Intervale de Livrare (Delivery Bucket)</div>
+          ${svgBarChart(Array.from(m.buckets.entries()), "linii")}
+        </div>
+      </div>
+      <div class="visual-card full"><div class="v-title">Venit după Order Date vs. Delivery Date (USERELATIONSHIP)</div>
+        ${svgLineChart(m.monthly, [
+          {key:"rev", label:"După Order Date", color:"#0f4c81", area:true},
+          {key:"deliv", label:"După Delivery Date", color:"#6d28d9", dash:true}
+        ])}
+      </div>`;
+  }
+  else {
+    const revInBase = m.totRev / (BI.fxPerUsd[cur] / BI.fxPerUsd[BI.baseCurrency]);
+    const fxPairs = BI.currencies.map(c => [c, revInBase * (BI.fxPerUsd[c] / BI.fxPerUsd[BI.baseCurrency])]);
+    const baseT = m.revTarget / (1 + m.sl.growth);
+    const scenPairs = [0,10,20,30,40].map(g => [`Target +${g}%`, baseT*(1+g/100), m.totRev >= baseT*(1+g/100) ? "#15803d" : "#b91c1c"]);
+    cv.innerHTML = `
+      <div class="grid-2">
+        <div class="visual-card"><div class="v-title">Simulare Praguri Growth Target vs. Venit Realizat (${cur})</div>
+          ${svgBarChart([["Realizat", m.totRev, "#0f4c81"], ...scenPairs], cur)}
+        </div>
+        <div class="visual-card"><div class="v-title">Conversie Multi-Currency a Venitului Selectat</div>
+          ${svgBarChart(fxPairs, "")}
+        </div>
+      </div>`;
+  }
+}
+
+function switchPage(p) {
+  currentPage = p;
+  document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.page === p));
+  onSlicerChange();
+}
+
+function onSlicerChange() {
+  const m = computeModel();
+  const sl = m.sl;
+  const act = [];
+  if (sl.year!=="(all)") act.push("An: "+sl.year);
+  if (sl.quarter!=="(all)") act.push("Trim: "+sl.quarter);
+  if (sl.category!=="(all)") act.push("Cat: "+sl.category);
+  if (sl.state!=="(all)") act.push("Regiune: "+sl.state);
+  if (sl.segment!=="(all)") act.push("Seg: "+sl.segment);
+  if (sl.channel!=="(all)") act.push("Canal: "+sl.channel);
+  act.push("Monedă: "+sl.currency);
+  act.push("Agregare KPI: "+sl.aggMode);
+  document.getElementById("active-filters").innerHTML = "<b>Context activ:</b><br>" + act.join(" • ");
+  renderKPIStrip(m);
+  renderPage(m);
+}
+
+initControls();
+onSlicerChange();
+</script>
+</body>
+</html>
