@@ -202,7 +202,7 @@ Open any deliverable directly without needing to run Python first:
 | [samples/vanzari_vinuri_tema2.csv](samples/vanzari_vinuri_tema2.csv) | `446 × 9` | Romanian wine sales (`RON`), synthetic customer profiles, regional RO hubs, PDF/HTML/Power BI showcase |
 | [samples/AusWineSales.csv](samples/AusWineSales.csv) | `187 × 4` | **Forecast** (Holt-Winters seasonality) + automatic wide-to-long Star Schema melting (`Red`, `Sparkling`, `Sweetwhite`) |
 | [samples/evenimente_vinuri.csv](samples/evenimente_vinuri.csv) | `7 × 2` | Time-series event annotations overlay (`2024–2025` campaign milestones) |
-| [samples/EU27_2023_Merged_Data.xlsx](samples/EU27_2023_Merged_Data.xlsx) | `27 × 8` | Macroeconomic clustering, EU-27 choropleth / geo mapping (`HDI`, inflation, poverty risk, welfare regimes) |
+
 
 ---
 
